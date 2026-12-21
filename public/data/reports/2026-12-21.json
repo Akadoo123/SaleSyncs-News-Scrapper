@@ -1,0 +1,3464 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:42:33.595Z",
+  "timezone": "Asia/Bangkok",
+  "status": "degraded",
+  "kpi": {
+    "totalCollected": 1031,
+    "afterDedup": 461,
+    "afterPrefilter": 50,
+    "published": 44,
+    "positive": 16,
+    "neutral": 22,
+    "negative": 6,
+    "highImpact": 19,
+    "competitorAlerts": 5,
+    "evRelated": 28,
+    "international": 6,
+    "oemOpportunities": 0,
+    "b2bOpportunities": 16,
+    "b2cOpportunities": 0,
+    "o1Supporting": 16,
+    "o2Supporting": 16,
+    "socialMentions": 6,
+    "demandSignals": 0
+  },
+  "daily": {
+    "executiveSummaryTh": "วันนี้ระบบคัดกรองข่าวที่เกี่ยวข้องกับ SaleSync ได้ 44 ข่าว แบ่งเป็นเชิงบวก 16 ข่าว เป็นกลาง 22 ข่าว และเชิงลบ 6 ข่าว คะแนนผลกระทบสุทธิอยู่ที่ 16.1 ซึ่งจัดอยู่ในระดับบวกต่อธุรกิจ ข่าวเชิงบวกที่สำคัญที่สุดคือ \"[EN] Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U\" ข่าวที่ต้องเฝ้าระวังมากที่สุดคือ \"[EN] Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell\" พบความเคลื่อนไหวของคู่แข่ง 5 รายการ ควรติดตามใกล้ชิด หมายเหตุ: บทวิเคราะห์นี้สร้างโดยระบบกฎอัตโนมัติเนื่องจากไม่สามารถเรียกใช้ AI ได้",
+    "overallSentiment": "positive",
+    "netImpactScore": 16.12,
+    "urgencyLevel": "high",
+    "opportunitySignals": [
+      {
+        "title": "[EN] Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "4750359052169a2d"
+        ]
+      },
+      {
+        "title": "[EN] Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report - marketech apac",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "6869e8743473d5c2"
+        ]
+      },
+      {
+        "title": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ - ประชาไท Prachatai.com",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "4ad48d00bf083e09"
+        ]
+      }
+    ],
+    "riskSignals": [
+      {
+        "title": "[EN] Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+        "detail": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "80e1ff1b27e139f2"
+        ]
+      },
+      {
+        "title": "[EN] AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
+        "detail": "คู่แข่ง (Salesforce, HubSpot, Zoho) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "5d1bcb8859df0952"
+        ]
+      },
+      {
+        "title": "[EN] Salesforce (CRM), Why Is The Market Looking Closer Now? - Simply Wall St",
+        "detail": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "2650a810de5d47bb"
+        ]
+      }
+    ],
+    "actionsToday": [
+      {
+        "action": "ประเมินผลกระทบจากข่าว: [EN] Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+        "owner": "Founder & Strategy",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "80e1ff1b27e139f2"
+        ]
+      },
+      {
+        "action": "ประเมินผลกระทบจากข่าว: [EN] AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
+        "owner": "Founder & Strategy",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "คู่แข่ง (Salesforce, HubSpot, Zoho) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "5d1bcb8859df0952"
+        ]
+      }
+    ],
+    "actionsWithin7Days": [
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: [EN] Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U",
+        "owner": "Sales & GTM",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "4750359052169a2d"
+        ]
+      },
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: [EN] Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report - marketech apac",
+        "owner": "Sales & GTM",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "6869e8743473d5c2"
+        ]
+      }
+    ],
+    "actionsToMonitor": [
+      {
+        "action": "ติดตามความเคลื่อนไหวของ Salesforce",
+        "owner": "Partnerships & BD",
+        "priority": "medium",
+        "deadline": "monitor",
+        "reason": "ความเคลื่อนไหวของคู่แข่งอาจกระทบส่วนแบ่งตลาด",
+        "relatedNewsIds": [
+          "80e1ff1b27e139f2"
+        ]
+      },
+      {
+        "action": "ติดตามความเคลื่อนไหวของ Salesforce, HubSpot, Zoho",
+        "owner": "Partnerships & BD",
+        "priority": "medium",
+        "deadline": "monitor",
+        "reason": "ความเคลื่อนไหวของคู่แข่งอาจกระทบส่วนแบ่งตลาด",
+        "relatedNewsIds": [
+          "5d1bcb8859df0952"
+        ]
+      }
+    ],
+    "okrAssessment": {
+      "O1": "สัญญาณวันนี้สนับสนุนเป้าหมายพิสูจน์ผลและเพิ่มรายได้ภายใน Air4",
+      "O2": "ข่าวที่เกี่ยวกับการขยายเป็น vertical SaaS ภายนอกมี 44 รายการ",
+      "benefitingChannels": [
+        "SAAS"
+      ],
+      "atRiskChannels": [
+        "WHITELABEL",
+        "SAAS"
+      ],
+      "prioritisationNote": "ควรตรวจสอบด้วย AI Analysis เพื่อความแม่นยำ"
+    },
+    "ceoQuestions": [
+      "ข่าววันนี้มีรายการใดที่ควรเปลี่ยนลำดับความสำคัญของ roadmap หรือ GTM หรือไม่",
+      "มีคู่แข่งหรือแพลตฟอร์มใหญ่รายใดที่กำลังส่งสัญญาณเข้าตลาด CRM/AI ที่ต้องจับตา"
+    ]
+  },
+  "items": [
+    {
+      "title": "Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+      "link": "https://www.saastr.com/google-clouds-cro-on-running-a-16000-person-sales-org-with-flat-headcount-for-3-years-quarterly-planning-pass-fail-technical-training-and-reps-who-must-use-what-they-sell/",
+      "snippet": "Matt Renner is President and CRO of Google Cloud. He ran US Enterprise at Microsoft before that, and before Microsoft he led cloud sales at Salesforce. He joined Google in March 2023, as the Microsoft and OpenAI partnership was getting the most attention. Today he runs a go-to-market org of a bit over 16,000 people.... Continue Reading",
+      "publishedAt": "2026-12-19T15:00:19.000Z",
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "80e1ff1b27e139f2",
+      "canonicalUrl": "https://saastr.com/google-clouds-cro-on-running-a-16000-person-sales-org-with-flat-headcount-for-3-years-quarterly-planning-pass-fail-technical-training-and-reps-who-must-use-what-they-sell",
+      "contentHash": "3714159a5008b8524fb563f5",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 26,
+      "matchedCategories": [
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce",
+        "Microsoft",
+        "Google",
+        "OpenAI"
+      ],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "80e1ff1b27e139f2",
+      "relatedCoverage": [
+        {
+          "sourceName": "saastr.com",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeV9EQWVvTlJHVlVhamU5azU0NUZ3ZVBCVVI1bml4S2VBNjZkbnBTc2VvcVMyQ2o1RWtMNHlWNjI0NVRqMnRBeFBoN1NrSUJaVTNyTUp5d3FRQ1VmNllXak04SE43YlJ5U0FTM1ZaSGZPMTFVM2JWaGhEX1NVby14bHpFMlJjYU1CLVYzMEpGd056M01VemhUOFBMRjE0U1hLRklPY2ljRHhGc2MzbnhNQXJacEZ0dXFpMVBPRE5MZTJvZEJuX2xEaEhtVlJWYmFZbUI0aWxlSlhoOExDdThBMmUwb0ZVMGdVRWZMMWZBSlJzWGR1V0JyTzNUN0haTTJaRVloN0UxMXF6MWJiT0V6eXlmN2xYa1c1cXFNUnBXRQ",
+          "tier": 2
+        }
+      ],
+      "titleTh": "[EN] Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+      "shortSummaryTh": "Matt Renner is President and CRO of Google Cloud. He ran US Enterprise at Microsoft before that, and before Microsoft he led cloud sales at Salesforce. He joined Google in March 2023, as the Microsoft and OpenAI partnership was getting the most attention. Today he runs a go-to-market org of a bit o…",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 58,
+      "relevanceScore": 93,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "WHITELABEL"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://saastr.com/google-clouds-cro-on-running-a-16000-person-sales-org-with-flat-headcount-for-3-years-quarterly-planning-pass-fail-technical-training-and-reps-who-must-use-what-they-sell",
+      "titleOriginal": "Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+      "originalSnippet": "Matt Renner is President and CRO of Google Cloud. He ran US Enterprise at Microsoft before that, and before Microsoft he led cloud sales at Salesforce. He joined Google in March 2023, as the Microsoft and OpenAI partnership was getting the most attention. Today he runs a go-to-market org of a bit over 16,000 people.... Continue Reading"
+    },
+    {
+      "title": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YM0h4aDJ4MGV2Yzlob3kwY0laU29TcDBzNmc4bVQ3bUo2cUt4ckE3STBZUGZqaG9LdjBnbExiUURqQTlkMnlRMmxSSkxkUC1PQWEw?oc=5",
+      "snippet": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan Digital Boom",
+      "publishedAt": "2026-12-20T06:14:14.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Digital Boom",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "5d1bcb8859df0952",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YM0h4aDJ4MGV2Yzlob3kwY0laU29TcDBzNmc4bVQ3bUo2cUt4ckE3STBZUGZqaG9LdjBnbExiUURqQTlkMnlRMmxSSkxkUC1PQWEw",
+      "contentHash": "5ecbb2ff6c4ef99b1ddf6ac3",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 63,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce",
+        "HubSpot",
+        "Zoho"
+      ],
+      "matchedBrands": [
+        "Salesforce",
+        "HubSpot",
+        "Zoho"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
+      "shortSummaryTh": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan Digital Boom",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce",
+        "HubSpot",
+        "Zoho"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce, HubSpot, Zoho) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce, HubSpot, Zoho"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YM0h4aDJ4MGV2Yzlob3kwY0laU29TcDBzNmc4bVQ3bUo2cUt4ckE3STBZUGZqaG9LdjBnbExiUURqQTlkMnlRMmxSSkxkUC1PQWEw",
+      "titleOriginal": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan - Digital Boom",
+      "originalSnippet": "AI CRM: What HubSpot, Salesforce and Zoho Include, by Plan Digital Boom"
+    },
+    {
+      "title": "Salesforce (CRM), Why Is The Market Looking Closer Now? - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFk3UUFtVG5YOVA1UllXc2F1ODVGcE1LZFNZalRqZF9MTkdwamNIUGRGTnNYemJlY2EtMHh3NWFxc2FaNVVuUUR0aWExSVFxY3lUVXFMblNOMVp3RmtGSEhBc0k2TjZKamlCcTQtWFhmMDB3d2ZGeWxCNEZCV0xKb1ZvZng4UTBkN25ycVBkM09Sc2ZrZXlJaFRueFV0S1VfLVFMRDVBZEJObEZvdURKQ0dYNVE3Y2NQ0gG-AUFVX3lxTFBGclQ1WUREZjRDcHZ4X0FnNnp5aUJTWGVuQkoxN2pMQmxBemViem1aelRGaFhRMjdkQ0J5NVVHZEF5RzdtcC1FX3N5aTdKLWlHdFp5cm5zVEJKRVRWRHY3WjM1cTV6RFZnMy1TeE0wR1l1RVZUTC1RVlVZRFJIRG5aYUM4SDRuN3RadTJUeTlPd3FuTmYzdkxwZVFCbGh0MG9kZ3p4Xy1USV9sT05TdUFEamY5SzhvMENmTE1VS3c?oc=5",
+      "snippet": "Salesforce (CRM), Why Is The Market Looking Closer Now? Simply Wall St",
+      "publishedAt": "2026-12-20T18:10:35.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Simply Wall St",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "2650a810de5d47bb",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFk3UUFtVG5YOVA1UllXc2F1ODVGcE1LZFNZalRqZF9MTkdwamNIUGRGTnNYemJlY2EtMHh3NWFxc2FaNVVuUUR0aWExSVFxY3lUVXFMblNOMVp3RmtGSEhBc0k2TjZKamlCcTQtWFhmMDB3d2ZGeWxCNEZCV0xKb1ZvZng4UTBkN25ycVBkM09Sc2ZrZXlJaFRueFV0S1VfLVFMRDVBZEJObEZvdURKQ0dYNVE3Y2NQ0gG-AUFVX3lxTFBGclQ1WUREZjRDcHZ4X0FnNnp5aUJTWGVuQkoxN2pMQmxBemViem1aelRGaFhRMjdkQ0J5NVVHZEF5RzdtcC1FX3N5aTdKLWlHdFp5cm5zVEJKRVRWRHY3WjM1cTV6RFZnMy1TeE0wR1l1RVZUTC1RVlVZRFJIRG5aYUM4SDRuN3RadTJUeTlPd3FuTmYzdkxwZVFCbGh0MG9kZ3p4Xy1USV9sT05TdUFEamY5SzhvMENmTE1VS3c",
+      "contentHash": "7c0d34c2a0086802ccdf37f5",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 31,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Salesforce (CRM), Why Is The Market Looking Closer Now? - Simply Wall St",
+      "shortSummaryTh": "Salesforce (CRM), Why Is The Market Looking Closer Now? Simply Wall St",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFk3UUFtVG5YOVA1UllXc2F1ODVGcE1LZFNZalRqZF9MTkdwamNIUGRGTnNYemJlY2EtMHh3NWFxc2FaNVVuUUR0aWExSVFxY3lUVXFMblNOMVp3RmtGSEhBc0k2TjZKamlCcTQtWFhmMDB3d2ZGeWxCNEZCV0xKb1ZvZng4UTBkN25ycVBkM09Sc2ZrZXlJaFRueFV0S1VfLVFMRDVBZEJObEZvdURKQ0dYNVE3Y2NQ0gG-AUFVX3lxTFBGclQ1WUREZjRDcHZ4X0FnNnp5aUJTWGVuQkoxN2pMQmxBemViem1aelRGaFhRMjdkQ0J5NVVHZEF5RzdtcC1FX3N5aTdKLWlHdFp5cm5zVEJKRVRWRHY3WjM1cTV6RFZnMy1TeE0wR1l1RVZUTC1RVlVZRFJIRG5aYUM4SDRuN3RadTJUeTlPd3FuTmYzdkxwZVFCbGh0MG9kZ3p4Xy1USV9sT05TdUFEamY5SzhvMENmTE1VS3c",
+      "titleOriginal": "Salesforce (CRM), Why Is The Market Looking Closer Now? - Simply Wall St",
+      "originalSnippet": "Salesforce (CRM), Why Is The Market Looking Closer Now? Simply Wall St"
+    },
+    {
+      "title": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW16SGJSRGNUcmJlVGZKb3BKUi00WE1RR0ZaM0llcmE4dFd4b3lrRGxTZXVIcG9HaERnTDBtWFZIZk9FaWtRNDU3Z3F0cVJpeTl4U0VMZzVSYUVBNFR4d0QxSUtzYkhGdjNmVUpwTy1VRW1EZnVMVVhRcjVka0F3QTFPNkpTS3dSTm0zS3pRVDZIUW5jVmJFNGcwU3I3bXA4R09kZGd2ZlBEQXJEUDBNZnVjOXZmYnZWN3NzZzBn?oc=5",
+      "snippet": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell Barchart.com",
+      "publishedAt": "2026-12-19T15:17:58.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Barchart.com",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ca01c59b08c45883",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW16SGJSRGNUcmJlVGZKb3BKUi00WE1RR0ZaM0llcmE4dFd4b3lrRGxTZXVIcG9HaERnTDBtWFZIZk9FaWtRNDU3Z3F0cVJpeTl4U0VMZzVSYUVBNFR4d0QxSUtzYkhGdjNmVUpwTy1VRW1EZnVMVVhRcjVka0F3QTFPNkpTS3dSTm0zS3pRVDZIUW5jVmJFNGcwU3I3bXA4R09kZGd2ZlBEQXJEUDBNZnVjOXZmYnZWN3NzZzBn",
+      "contentHash": "ff401a351b517b9b9124216d",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 31,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] 1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell - Barchart.com",
+      "shortSummaryTh": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell Barchart.com",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW16SGJSRGNUcmJlVGZKb3BKUi00WE1RR0ZaM0llcmE4dFd4b3lrRGxTZXVIcG9HaERnTDBtWFZIZk9FaWtRNDU3Z3F0cVJpeTl4U0VMZzVSYUVBNFR4d0QxSUtzYkhGdjNmVUpwTy1VRW1EZnVMVVhRcjVka0F3QTFPNkpTS3dSTm0zS3pRVDZIUW5jVmJFNGcwU3I3bXA4R09kZGd2ZlBEQXJEUDBNZnVjOXZmYnZWN3NzZzBn",
+      "titleOriginal": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell - Barchart.com",
+      "originalSnippet": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell Barchart.com"
+    },
+    {
+      "title": "Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTzl3R21IbmhlUEQ2cFFISDNTV3BBcXhRdW90VzdjekRMd0REN0duUDY5c1NvRjE0bnhZcGc0UlE3bmV0MmhVYXJfRC02RmtzME5TNHhoVmdXZXJfa0xWTF9OZXhXZ2VzMHJVQ25SeGl5bnlTbVB3MnVGWERmOW15b2lHTGhmN2hXbTF2bHBNNnFtRmxJWm9ZdU8tMjJLQkJWQi1HajRsNWIyaHBwZlVCUjAtRXBQSnVXRmdQMDRmeVNhcnNXYzJxWjZzNWtvbzBVakJHUUVpemFhcEZPU2dmSUdTMA?oc=5",
+      "snippet": "Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 MediaNews4U",
+      "publishedAt": "2026-12-21T04:26:41.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "MediaNews4U",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "4750359052169a2d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTzl3R21IbmhlUEQ2cFFISDNTV3BBcXhRdW90VzdjekRMd0REN0duUDY5c1NvRjE0bnhZcGc0UlE3bmV0MmhVYXJfRC02RmtzME5TNHhoVmdXZXJfa0xWTF9OZXhXZ2VzMHJVQ25SeGl5bnlTbVB3MnVGWERmOW15b2lHTGhmN2hXbTF2bHBNNnFtRmxJWm9ZdU8tMjJLQkJWQi1HajRsNWIyaHBwZlVCUjAtRXBQSnVXRmdQMDRmeVNhcnNXYzJxWjZzNWtvbzBVakJHUUVpemFhcEZPU2dmSUdTMA",
+      "contentHash": "7c2ec1b53942f110c2c3b818",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 21,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U",
+      "shortSummaryTh": "Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 MediaNews4U",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 58,
+      "relevanceScore": 77,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTzl3R21IbmhlUEQ2cFFISDNTV3BBcXhRdW90VzdjekRMd0REN0duUDY5c1NvRjE0bnhZcGc0UlE3bmV0MmhVYXJfRC02RmtzME5TNHhoVmdXZXJfa0xWTF9OZXhXZ2VzMHJVQ25SeGl5bnlTbVB3MnVGWERmOW15b2lHTGhmN2hXbTF2bHBNNnFtRmxJWm9ZdU8tMjJLQkJWQi1HajRsNWIyaHBwZlVCUjAtRXBQSnVXRmdQMDRmeVNhcnNXYzJxWjZzNWtvbzBVakJHUUVpemFhcEZPU2dmSUdTMA",
+      "titleOriginal": "Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 - MediaNews4U",
+      "originalSnippet": "Media industry must earn human attention and machine trust in the agentic AI era: Dilip Venkatraman at Straight Talk 2026 MediaNews4U"
+    },
+    {
+      "title": "Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report - marketech apac",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhpUVR6S3I5bUpJR1h5NVZVYjZILUFtV1MxcllCNV9qNG9fLVJxeWxkeGFMMHlvUXB6RHp1RVJzd09BVWxWc20wZ0ZBekdWQ3dFYkVqWFk4b1VkZ29UWWdnaTN1cjdZS3NlWGxfODlvNXFkVUJTYW8tWHhCMkh0UERMS2U2eU5vLWN6VkdRbklyN0Iza1V1aTFLeklheDh4dmtuX3QtMzdSeFdBTVluN0UtMHROZw?oc=5",
+      "snippet": "Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report marketech apac",
+      "publishedAt": "2026-12-21T05:07:59.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "marketech apac",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6869e8743473d5c2",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhpUVR6S3I5bUpJR1h5NVZVYjZILUFtV1MxcllCNV9qNG9fLVJxeWxkeGFMMHlvUXB6RHp1RVJzd09BVWxWc20wZ0ZBekdWQ3dFYkVqWFk4b1VkZ29UWWdnaTN1cjdZS3NlWGxfODlvNXFkVUJTYW8tWHhCMkh0UERMS2U2eU5vLWN6VkdRbklyN0Iza1V1aTFLeklheDh4dmtuX3QtMzdSeFdBTVluN0UtMHROZw",
+      "contentHash": "25781ee3b6c6e65701a5a27f",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 24,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report - marketech apac",
+      "shortSummaryTh": "Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report marketech apac",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 86,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhpUVR6S3I5bUpJR1h5NVZVYjZILUFtV1MxcllCNV9qNG9fLVJxeWxkeGFMMHlvUXB6RHp1RVJzd09BVWxWc20wZ0ZBekdWQ3dFYkVqWFk4b1VkZ29UWWdnaTN1cjdZS3NlWGxfODlvNXFkVUJTYW8tWHhCMkh0UERMS2U2eU5vLWN6VkdRbklyN0Iza1V1aTFLeklheDh4dmtuX3QtMzdSeFdBTVluN0UtMHROZw",
+      "titleOriginal": "Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report - marketech apac",
+      "originalSnippet": "Agentic AI in 2027 sees APAC consumers wanting automation without losing control: report marketech apac"
+    },
+    {
+      "title": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ - ประชาไท Prachatai.com",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FMnlZOXN5V1kwWmc5T0haME9BSlVCUmxaTEhRZ2pHRldVYkNRSU1ORjdmREptOWVyLVJCRHM4blkxYU0zX3Z6dEtGRWZ5YV9KdzlXd21Gdw?oc=5",
+      "snippet": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ ประชาไท Prachatai.com",
+      "publishedAt": "2026-12-19T06:48:56.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "ประชาไท Prachatai.com",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "4ad48d00bf083e09",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FMnlZOXN5V1kwWmc5T0haME9BSlVCUmxaTEhRZ2pHRldVYkNRSU1ORjdmREptOWVyLVJCRHM4blkxYU0zX3Z6dEtGRWZ5YV9KdzlXd21Gdw",
+      "contentHash": "9fbc53628366d32727a1613b",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ - ประชาไท Prachatai.com",
+      "shortSummaryTh": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ ประชาไท Prachatai.com",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 58,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FMnlZOXN5V1kwWmc5T0haME9BSlVCUmxaTEhRZ2pHRldVYkNRSU1ORjdmREptOWVyLVJCRHM4blkxYU0zX3Z6dEtGRWZ5YV9KdzlXd21Gdw",
+      "titleOriginal": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ - ประชาไท Prachatai.com",
+      "originalSnippet": "Adobe เพิ่มปุ่มปิด generative AI ใน Photoshop และ Lightroom หลัง The New York Times สั่งช่างภาพงดใช้ ประชาไท Prachatai.com"
+    },
+    {
+      "title": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI - Zawya",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTRwQUN2VGFYcXdVNGgyT2NKYlRKS3NHZE5zdXVUOHEzVkljTkx5TFd2YWtBOE81SzdGaHA3QkE0ZGRqeUp2NVYwWlllOGxyTEx2RGhPaDlUWTllM0dVdkppNUZYdXZXeUtoY0RSamRBS2ZWOEx6M3AtcFc2V0Npd1MtWkFRSVBzNS1na2xGb2RSb1hSRWVxYWhPbmFLaHRNZXFoSUV0X3ZNYmxTSmV3NTBReWNaMnhKQWU4TkppRDZVZ1dsVnJMNDlfdjdzbm5PdGFNaXI2NA?oc=5",
+      "snippet": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI Zawya",
+      "publishedAt": "2026-12-20T13:55:00.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Zawya",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6919832f316868d2",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTRwQUN2VGFYcXdVNGgyT2NKYlRKS3NHZE5zdXVUOHEzVkljTkx5TFd2YWtBOE81SzdGaHA3QkE0ZGRqeUp2NVYwWlllOGxyTEx2RGhPaDlUWTllM0dVdkppNUZYdXZXeUtoY0RSamRBS2ZWOEx6M3AtcFc2V0Npd1MtWkFRSVBzNS1na2xGb2RSb1hSRWVxYWhPbmFLaHRNZXFoSUV0X3ZNYmxTSmV3NTBReWNaMnhKQWU4TkppRDZVZ1dsVnJMNDlfdjdzbm5PdGFNaXI2NA",
+      "contentHash": "9016918f042d0f807098680b",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 21,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI - Zawya",
+      "shortSummaryTh": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI Zawya",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 77,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTRwQUN2VGFYcXdVNGgyT2NKYlRKS3NHZE5zdXVUOHEzVkljTkx5TFd2YWtBOE81SzdGaHA3QkE0ZGRqeUp2NVYwWlllOGxyTEx2RGhPaDlUWTllM0dVdkppNUZYdXZXeUtoY0RSamRBS2ZWOEx6M3AtcFc2V0Npd1MtWkFRSVBzNS1na2xGb2RSb1hSRWVxYWhPbmFLaHRNZXFoSUV0X3ZNYmxTSmV3NTBReWNaMnhKQWU4TkppRDZVZ1dsVnJMNDlfdjdzbm5PdGFNaXI2NA",
+      "titleOriginal": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI - Zawya",
+      "originalSnippet": "Etihad Water and Electricity (EtihadWE) pilots 10 services powered by agentic AI Zawya"
+    },
+    {
+      "title": "Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print - 3Dnatives",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CUTctdUhfSUlNWnpiS1FEcHJBY3pINGU5c0RtY0xDNXhGclZKbDNVY0VlNjlvWUoyZ2l5YmFSUlZWLXU3NWdXOUg4SGppUTJhXy1UTjEwLWJUZW9ObTV3WG9pdVRWR1XSAWxBVV95cUxONFFublp0UzlKazVPSDBza2phanJlUkNrbkVxNWtFN0pMOWs2YXpTelJlLTFxckh1cHhJMHNYT1VrYy1XTUlwQ0E3aTlYbzZBZjhXT0ltQW9sdGdLV0gzYnJOOWhyd0lwNURoVFU?oc=5",
+      "snippet": "Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print 3Dnatives",
+      "publishedAt": "2026-12-20T23:01:10.000Z",
+      "sourceId": "google-news:en-GB",
+      "sourceName": "3Dnatives",
+      "sourceTier": 2,
+      "sourceCountry": "GB",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "279ec1103dfc31c4",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CUTctdUhfSUlNWnpiS1FEcHJBY3pINGU5c0RtY0xDNXhGclZKbDNVY0VlNjlvWUoyZ2l5YmFSUlZWLXU3NWdXOUg4SGppUTJhXy1UTjEwLWJUZW9ObTV3WG9pdVRWR1XSAWxBVV95cUxONFFublp0UzlKazVPSDBza2phanJlUkNrbkVxNWtFN0pMOWs2YXpTelJlLTFxckh1cHhJMHNYT1VrYy1XTUlwQ0E3aTlYbzZBZjhXT0ltQW9sdGdLV0gzYnJOOWhyd0lwNURoVFU",
+      "contentHash": "2c440296e88734e3ece956c4",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 21,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print - 3Dnatives",
+      "shortSummaryTh": "Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print 3Dnatives",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 77,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "GB"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CUTctdUhfSUlNWnpiS1FEcHJBY3pINGU5c0RtY0xDNXhGclZKbDNVY0VlNjlvWUoyZ2l5YmFSUlZWLXU3NWdXOUg4SGppUTJhXy1UTjEwLWJUZW9ObTV3WG9pdVRWR1XSAWxBVV95cUxONFFublp0UzlKazVPSDBza2phanJlUkNrbkVxNWtFN0pMOWs2YXpTelJlLTFxckh1cHhJMHNYT1VrYy1XTUlwQ0E3aTlYbzZBZjhXT0ltQW9sdGdLV0gzYnJOOWhyd0lwNURoVFU",
+      "titleOriginal": "Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print - 3Dnatives",
+      "originalSnippet": "Tripo AI: How Generative AI Aims to Bridge the Gap Between an Idea and a 3D Print 3Dnatives"
+    },
+    {
+      "title": "Nine predictions for 2027 from a generative AI realist - Marcus on AI | Substack",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vc0g4N0ZPOEcwLTU5V3lNZlhqZExSSU1zUTV5U2VjSlJsRnZrem03dWhLODllMkdNQ3VxelRDOUpfNC1zZDdTOGlmS3YxU0RLNEdQalRxNURvV2MzVlpiWjRzWkNWMjFhV2FGYWFOSWxwLXZu?oc=5",
+      "snippet": "Nine predictions for 2027 from a generative AI realist Marcus on AI | Substack",
+      "publishedAt": "2026-12-20T23:22:10.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Marcus on AI | Substack",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "9553f6d0cc40af01",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vc0g4N0ZPOEcwLTU5V3lNZlhqZExSSU1zUTV5U2VjSlJsRnZrem03dWhLODllMkdNQ3VxelRDOUpfNC1zZDdTOGlmS3YxU0RLNEdQalRxNURvV2MzVlpiWjRzWkNWMjFhV2FGYWFOSWxwLXZu",
+      "contentHash": "ab5646a5201f46ea21c0f9ac",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Nine predictions for 2027 from a generative AI realist - Marcus on AI | Substack",
+      "shortSummaryTh": "Nine predictions for 2027 from a generative AI realist Marcus on AI | Substack",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vc0g4N0ZPOEcwLTU5V3lNZlhqZExSSU1zUTV5U2VjSlJsRnZrem03dWhLODllMkdNQ3VxelRDOUpfNC1zZDdTOGlmS3YxU0RLNEdQalRxNURvV2MzVlpiWjRzWkNWMjFhV2FGYWFOSWxwLXZu",
+      "titleOriginal": "Nine predictions for 2027 from a generative AI realist - Marcus on AI | Substack",
+      "originalSnippet": "Nine predictions for 2027 from a generative AI realist Marcus on AI | Substack"
+    },
+    {
+      "title": "Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNVJuNWdNNnVsVmR6VzRGVElOYmFILUQybGpia1hCUG0wR2ZDZGVJQS1GQm5LUFJmUTlieHdUZzdOcFpKejRlTFo4V1ktMnlFTFU0?oc=5",
+      "snippet": "Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL 36Kr",
+      "publishedAt": "2026-12-21T04:13:13.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "36Kr",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "003138ebad1e0681",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNVJuNWdNNnVsVmR6VzRGVElOYmFILUQybGpia1hCUG0wR2ZDZGVJQS1GQm5LUFJmUTlieHdUZzdOcFpKejRlTFo4V1ktMnlFTFU0",
+      "contentHash": "ff8fdd2ddb1fe5e96962d145",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL - 36Kr",
+      "shortSummaryTh": "Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL 36Kr",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNVJuNWdNNnVsVmR6VzRGVElOYmFILUQybGpia1hCUG0wR2ZDZGVJQS1GQm5LUFJmUTlieHdUZzdOcFpKejRlTFo4V1ktMnlFTFU0",
+      "titleOriginal": "Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL - 36Kr",
+      "originalSnippet": "Yann LeCun Pours Cold Water on Current AI: Underperformance Demands Moving Beyond Generative AI and RL 36Kr"
+    },
+    {
+      "title": "Nearly Half of People in the EU Now Use Generative AI - The European Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGpQSW1DV2l3c3VzZndONGZ6UXVoSjYtc2xpdXd6LURZYXludjg5ZWtrWE5LNy1EQUdtOEg2YXIxT0RuaFlUeFNQbHd3bFE4Vl96M0tLaXJPLWVrNEp0MGJNOWF4ZDY1VWw4ZmItV295N0VXcE15TkVzRzlpZDhUWQ?oc=5",
+      "snippet": "Nearly Half of People in the EU Now Use Generative AI The European Times",
+      "publishedAt": "2026-12-21T01:51:18.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "The European Times",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c30bef3bdb1939e7",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGpQSW1DV2l3c3VzZndONGZ6UXVoSjYtc2xpdXd6LURZYXludjg5ZWtrWE5LNy1EQUdtOEg2YXIxT0RuaFlUeFNQbHd3bFE4Vl96M0tLaXJPLWVrNEp0MGJNOWF4ZDY1VWw4ZmItV295N0VXcE15TkVzRzlpZDhUWQ",
+      "contentHash": "e43e1ae47a335975b22f4669",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Nearly Half of People in the EU Now Use Generative AI - The European Times",
+      "shortSummaryTh": "Nearly Half of People in the EU Now Use Generative AI The European Times",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGpQSW1DV2l3c3VzZndONGZ6UXVoSjYtc2xpdXd6LURZYXludjg5ZWtrWE5LNy1EQUdtOEg2YXIxT0RuaFlUeFNQbHd3bFE4Vl96M0tLaXJPLWVrNEp0MGJNOWF4ZDY1VWw4ZmItV295N0VXcE15TkVzRzlpZDhUWQ",
+      "titleOriginal": "Nearly Half of People in the EU Now Use Generative AI - The European Times",
+      "originalSnippet": "Nearly Half of People in the EU Now Use Generative AI The European Times"
+    },
+    {
+      "title": "OMC | Connecting Businesses Through Generative AI - World Trade Organization",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYa25lLUtGakowcnd6V3g3RHZHT3VycTVrUXF2ZnJpTTBqTlJrb1k4VXZtMWlmdjVsLUMtUkYxMUhHTF9wUGZMX1VJLWtnX1Rta0VnMWF1ZmFSNVhTczEzcHdkVGhMTHNFaGRfdXRGQU4?oc=5",
+      "snippet": "OMC | Connecting Businesses Through Generative AI World Trade Organization",
+      "publishedAt": "2026-12-20T02:29:13.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "World Trade Organization",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "2b69e1d8138d58bb",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYa25lLUtGakowcnd6V3g3RHZHT3VycTVrUXF2ZnJpTTBqTlJrb1k4VXZtMWlmdjVsLUMtUkYxMUhHTF9wUGZMX1VJLWtnX1Rta0VnMWF1ZmFSNVhTczEzcHdkVGhMTHNFaGRfdXRGQU4",
+      "contentHash": "351796169658312e2b64ae72",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] OMC | Connecting Businesses Through Generative AI - World Trade Organization",
+      "shortSummaryTh": "OMC | Connecting Businesses Through Generative AI World Trade Organization",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYa25lLUtGakowcnd6V3g3RHZHT3VycTVrUXF2ZnJpTTBqTlJrb1k4VXZtMWlmdjVsLUMtUkYxMUhHTF9wUGZMX1VJLWtnX1Rta0VnMWF1ZmFSNVhTczEzcHdkVGhMTHNFaGRfdXRGQU4",
+      "titleOriginal": "OMC | Connecting Businesses Through Generative AI - World Trade Organization",
+      "originalSnippet": "OMC | Connecting Businesses Through Generative AI World Trade Organization"
+    },
+    {
+      "title": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX1pJZV9kSXd6M1Rza3hENDU4Sk9DdnZ2M3Z1S3otc1gwTFZBTDhPYm94dmJOSXVaN2U2d3ZpazJvUWFqYjZLWjg4QjlSNmsxWlVfZGpIMVBia09yQnBqeC16LWs0bHFWc1lDek1TWmRKSDNYMFE?oc=5",
+      "snippet": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada BigGo Finance",
+      "publishedAt": "2026-12-20T11:05:00.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "BigGo Finance",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "11540709a63e1d82",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX1pJZV9kSXd6M1Rza3hENDU4Sk9DdnZ2M3Z1S3otc1gwTFZBTDhPYm94dmJOSXVaN2U2d3ZpazJvUWFqYjZLWjg4QjlSNmsxWlVfZGpIMVBia09yQnBqeC16LWs0bHFWc1lDek1TWmRKSDNYMFE",
+      "contentHash": "4780e4a52349f847b5f4c50e",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada - BigGo Finance",
+      "shortSummaryTh": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada BigGo Finance",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX1pJZV9kSXd6M1Rza3hENDU4Sk9DdnZ2M3Z1S3otc1gwTFZBTDhPYm94dmJOSXVaN2U2d3ZpazJvUWFqYjZLWjg4QjlSNmsxWlVfZGpIMVBia09yQnBqeC16LWs0bHFWc1lDek1TWmRKSDNYMFE",
+      "titleOriginal": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada - BigGo Finance",
+      "originalSnippet": "Fake Exchange Built in 2 Hours With Generative AI: C$840,000 in Phantom Balances in Canada BigGo Finance"
+    },
+    {
+      "title": "Indeed data shows agentic AI mentions in software job ads more than doubled this year - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkktWjBpOHdFaDdqZC15OFJ1V01YZERZcEtFeWI3d085bzh1YWhCT040YjVCYkdnb1FTbnNhVHNjZEJTaWl6bEU5NlJGV0dsVm93RzFCMDVYMmZQdTY3SHdya1ZXMVJCLTR6TVFXZExyR1ZOM21YWUo1WG5aaFNaSkN5SHM1N0t6NllZR1B5TmRCQ1AyWDhnaGNPNk40UWh2WGlVQUc1SE43UUxjX2hOMC1kVQ?oc=5",
+      "snippet": "Indeed data shows agentic AI mentions in software job ads more than doubled this year Startup Fortune",
+      "publishedAt": "2026-12-20T12:39:35.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Startup Fortune",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "f9f2c30c63d2b8a5",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkktWjBpOHdFaDdqZC15OFJ1V01YZERZcEtFeWI3d085bzh1YWhCT040YjVCYkdnb1FTbnNhVHNjZEJTaWl6bEU5NlJGV0dsVm93RzFCMDVYMmZQdTY3SHdya1ZXMVJCLTR6TVFXZExyR1ZOM21YWUo1WG5aaFNaSkN5SHM1N0t6NllZR1B5TmRCQ1AyWDhnaGNPNk40UWh2WGlVQUc1SE43UUxjX2hOMC1kVQ",
+      "contentHash": "b88579cd4b827057085e654f",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Indeed data shows agentic AI mentions in software job ads more than doubled this year - Startup Fortune",
+      "shortSummaryTh": "Indeed data shows agentic AI mentions in software job ads more than doubled this year Startup Fortune",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkktWjBpOHdFaDdqZC15OFJ1V01YZERZcEtFeWI3d085bzh1YWhCT040YjVCYkdnb1FTbnNhVHNjZEJTaWl6bEU5NlJGV0dsVm93RzFCMDVYMmZQdTY3SHdya1ZXMVJCLTR6TVFXZExyR1ZOM21YWUo1WG5aaFNaSkN5SHM1N0t6NllZR1B5TmRCQ1AyWDhnaGNPNk40UWh2WGlVQUc1SE43UUxjX2hOMC1kVQ",
+      "titleOriginal": "Indeed data shows agentic AI mentions in software job ads more than doubled this year - Startup Fortune",
+      "originalSnippet": "Indeed data shows agentic AI mentions in software job ads more than doubled this year Startup Fortune"
+    },
+    {
+      "title": "ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change - Rescana",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01WkJIVFFWNDhEVWdMMF9lRXlVNlg2Nk1seHYtLURfeU9FN1NwdWRtellmS3cxWk83WW9OSDgxS2VrN0FQR0pZU19EMnpPTElPeU9SNVROYXhzWDFwQURHV2dRczFJVExXMGdZMg?oc=5",
+      "snippet": "ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change Rescana",
+      "publishedAt": "2026-12-20T14:53:17.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Rescana",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "4043f4c00d28686e",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01WkJIVFFWNDhEVWdMMF9lRXlVNlg2Nk1seHYtLURfeU9FN1NwdWRtellmS3cxWk83WW9OSDgxS2VrN0FQR0pZU19EMnpPTElPeU9SNVROYXhzWDFwQURHV2dRczFJVExXMGdZMg",
+      "contentHash": "5eebbdee8b8a050e002e13af",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change - Rescana",
+      "shortSummaryTh": "ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change Rescana",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01WkJIVFFWNDhEVWdMMF9lRXlVNlg2Nk1seHYtLURfeU9FN1NwdWRtellmS3cxWk83WW9OSDgxS2VrN0FQR0pZU19EMnpPTElPeU9SNVROYXhzWDFwQURHV2dRczFJVExXMGdZMg",
+      "titleOriginal": "ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change - Rescana",
+      "originalSnippet": "ARTEX and agentic AI supply chain attacks: what third-party risk teams need to change Rescana"
+    },
+    {
+      "title": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVHhESnR1Q0ZhZ1NpZUZpZWN2em8yaXRlc0ZZOXRtV194RzdzODhzcFc5NG9zYWx3SEhVdjJSRHlMN2syMWl5aEE1R0ZiTlpLY2R3cFIwT0h4VGpEeDlvdjFHU3ozRnJSM1VxSURuQk95dUhoN3FHM2h0LXV2Ul9JZjJfZXNaVVh4MHpmNEVVVU1KQ3BhWUZEU2tlUE9oRS1zdEpXSHlTX0F2M0VhSXBfbzRPRmMzWVhOUTR4NVpXSmJTUVZ6Y0haXzRvUGVFel9EbHVyblN5OVhzOXFKeEZmenRWTGxJbVBwWF9xVmhNRWJOQTFrRkJxR2tDdXdkbjcwdEoyME8ydnlsRC1fOEVF0gGUAkFVX3lxTE80Sks3UnpkOEJUcGgyZE1qa2dsNXdwaUlsYjQ2dTM3QmhjUk1LWXdtSWtNVk1MdFdUUHliOGRIZ1ItUnJseHRFdnZ6RG1IVThBNmlpQmJHaWxfV25zd0hCelNYUWg3MkRLZG16LUhJMFRpaUptbXlmdFN6bWZTSVhwajBqbmhKNHYwMXlObEJHaVNRUTBpQnk4dEdDbm9SMk0ydy0yMHJmX0dHanpMRDVZMm5SakdaUFFHYmlVZFNEOXNUSHhtNGJ2aFhCeTFHckgwa3FlMXFuQUMzVnR4d0ZTUUtkd25NRmpKM19KTkhUSkdKbEtXLWpfRFF2OVFrZmp0Z09QS3I4Q3BWbDBSU3A1M1cxcw?oc=5",
+      "snippet": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency The Economic Times",
+      "publishedAt": "2026-12-21T06:03:55.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "The Economic Times",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ee66a190c5d9bc49",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVHhESnR1Q0ZhZ1NpZUZpZWN2em8yaXRlc0ZZOXRtV194RzdzODhzcFc5NG9zYWx3SEhVdjJSRHlMN2syMWl5aEE1R0ZiTlpLY2R3cFIwT0h4VGpEeDlvdjFHU3ozRnJSM1VxSURuQk95dUhoN3FHM2h0LXV2Ul9JZjJfZXNaVVh4MHpmNEVVVU1KQ3BhWUZEU2tlUE9oRS1zdEpXSHlTX0F2M0VhSXBfbzRPRmMzWVhOUTR4NVpXSmJTUVZ6Y0haXzRvUGVFel9EbHVyblN5OVhzOXFKeEZmenRWTGxJbVBwWF9xVmhNRWJOQTFrRkJxR2tDdXdkbjcwdEoyME8ydnlsRC1fOEVF0gGUAkFVX3lxTE80Sks3UnpkOEJUcGgyZE1qa2dsNXdwaUlsYjQ2dTM3QmhjUk1LWXdtSWtNVk1MdFdUUHliOGRIZ1ItUnJseHRFdnZ6RG1IVThBNmlpQmJHaWxfV25zd0hCelNYUWg3MkRLZG16LUhJMFRpaUptbXlmdFN6bWZTSVhwajBqbmhKNHYwMXlObEJHaVNRUTBpQnk4dEdDbm9SMk0ydy0yMHJmX0dHanpMRDVZMm5SakdaUFFHYmlVZFNEOXNUSHhtNGJ2aFhCeTFHckgwa3FlMXFuQUMzVnR4d0ZTUUtkd25NRmpKM19KTkhUSkdKbEtXLWpfRFF2OVFrZmp0Z09QS3I4Q3BWbDBSU3A1M1cxcw",
+      "contentHash": "c59c3cdc1f812a0100e157f0",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency - The Economic Times",
+      "shortSummaryTh": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency The Economic Times",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVHhESnR1Q0ZhZ1NpZUZpZWN2em8yaXRlc0ZZOXRtV194RzdzODhzcFc5NG9zYWx3SEhVdjJSRHlMN2syMWl5aEE1R0ZiTlpLY2R3cFIwT0h4VGpEeDlvdjFHU3ozRnJSM1VxSURuQk95dUhoN3FHM2h0LXV2Ul9JZjJfZXNaVVh4MHpmNEVVVU1KQ3BhWUZEU2tlUE9oRS1zdEpXSHlTX0F2M0VhSXBfbzRPRmMzWVhOUTR4NVpXSmJTUVZ6Y0haXzRvUGVFel9EbHVyblN5OVhzOXFKeEZmenRWTGxJbVBwWF9xVmhNRWJOQTFrRkJxR2tDdXdkbjcwdEoyME8ydnlsRC1fOEVF0gGUAkFVX3lxTE80Sks3UnpkOEJUcGgyZE1qa2dsNXdwaUlsYjQ2dTM3QmhjUk1LWXdtSWtNVk1MdFdUUHliOGRIZ1ItUnJseHRFdnZ6RG1IVThBNmlpQmJHaWxfV25zd0hCelNYUWg3MkRLZG16LUhJMFRpaUptbXlmdFN6bWZTSVhwajBqbmhKNHYwMXlObEJHaVNRUTBpQnk4dEdDbm9SMk0ydy0yMHJmX0dHanpMRDVZMm5SakdaUFFHYmlVZFNEOXNUSHhtNGJ2aFhCeTFHckgwa3FlMXFuQUMzVnR4d0ZTUUtkd25NRmpKM19KTkhUSkdKbEtXLWpfRFF2OVFrZmp0Z09QS3I4Q3BWbDBSU3A1M1cxcw",
+      "titleOriginal": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency - The Economic Times",
+      "originalSnippet": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency The Economic Times"
+    },
+    {
+      "title": "Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdfbGJsOU9PZHRjMHNfX0RuLU9pZndTTGRNTE5TU2M0cUdDVEpfbUZZdGxydDFaUkJ4bWFzUG5sX3BaT1JVMzJuYWtLT3VGVHF1Tmh3MmQ3RmlFZklzUDM5N3NZSXRKTUVJYXd0c2l4LXlMdUxhUExqT3FzUDlhSHIxVFBMQ0s1eUVZZHpsb1BRS19TaHJZc1B1emozZ2ZNblRJcWlQN1N2ZDQ?oc=5",
+      "snippet": "Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them Cybersecurity Insiders",
+      "publishedAt": "2026-12-20T14:28:13.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Cybersecurity Insiders",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "bb609059c8a201c9",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdfbGJsOU9PZHRjMHNfX0RuLU9pZndTTGRNTE5TU2M0cUdDVEpfbUZZdGxydDFaUkJ4bWFzUG5sX3BaT1JVMzJuYWtLT3VGVHF1Tmh3MmQ3RmlFZklzUDM5N3NZSXRKTUVJYXd0c2l4LXlMdUxhUExqT3FzUDlhSHIxVFBMQ0s1eUVZZHpsb1BRS19TaHJZc1B1emozZ2ZNblRJcWlQN1N2ZDQ",
+      "contentHash": "45e76c437d00235a26256ea0",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them - Cybersecurity Insiders",
+      "shortSummaryTh": "Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them Cybersecurity Insiders",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjdfbGJsOU9PZHRjMHNfX0RuLU9pZndTTGRNTE5TU2M0cUdDVEpfbUZZdGxydDFaUkJ4bWFzUG5sX3BaT1JVMzJuYWtLT3VGVHF1Tmh3MmQ3RmlFZklzUDM5N3NZSXRKTUVJYXd0c2l4LXlMdUxhUExqT3FzUDlhSHIxVFBMQ0s1eUVZZHpsb1BRS19TaHJZc1B1emozZ2ZNblRJcWlQN1N2ZDQ",
+      "titleOriginal": "Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them - Cybersecurity Insiders",
+      "originalSnippet": "Finding Vulnerabilities Got Easy. Agentic AI Has to Help Us Fix Them Cybersecurity Insiders"
+    },
+    {
+      "title": "What is the Difference between Construction AI and Predictive Analytics? - For Construction Pros",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdlI0UnRtZUk4NXBWWXE4cGxWT2Z3X2UwRG52eHU0VjctMFpqS2tvMkotcFRSMFpwS2FtWjdTZEJ0by1jMFhaby10QnJBbUhXR3F0NE5sOWNGR1FxMTViTnpKaHNvU3p0cjhhQ2sydzF5eVNsd3FsSW1tenJibThyODM5OFUxcTktLXBTTmdmZnNwZ0UxMGtRSDFCbTFZcFRkY215U3RVRGh2S2hoRWFSTm4yTUJxNWNmT0JzUjdRaDgyWjJ5MVozWVVwaHpNdFh3ckdibmUtSktNWDZ1a2RrMmpIdFlRVzNZVEZMWlFVTnFZSkVuSFFmZHpn?oc=5",
+      "snippet": "What is the Difference between Construction AI and Predictive Analytics? For Construction Pros",
+      "publishedAt": "2026-12-19T12:07:04.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "For Construction Pros",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "18eaac973e85d2b4",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdlI0UnRtZUk4NXBWWXE4cGxWT2Z3X2UwRG52eHU0VjctMFpqS2tvMkotcFRSMFpwS2FtWjdTZEJ0by1jMFhaby10QnJBbUhXR3F0NE5sOWNGR1FxMTViTnpKaHNvU3p0cjhhQ2sydzF5eVNsd3FsSW1tenJibThyODM5OFUxcTktLXBTTmdmZnNwZ0UxMGtRSDFCbTFZcFRkY215U3RVRGh2S2hoRWFSTm4yTUJxNWNmT0JzUjdRaDgyWjJ5MVozWVVwaHpNdFh3ckdibmUtSktNWDZ1a2RrMmpIdFlRVzNZVEZMWlFVTnFZSkVuSFFmZHpn",
+      "contentHash": "151b16d1f56f98cc6d17b7bc",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] What is the Difference between Construction AI and Predictive Analytics? - For Construction Pros",
+      "shortSummaryTh": "What is the Difference between Construction AI and Predictive Analytics? For Construction Pros",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdlI0UnRtZUk4NXBWWXE4cGxWT2Z3X2UwRG52eHU0VjctMFpqS2tvMkotcFRSMFpwS2FtWjdTZEJ0by1jMFhaby10QnJBbUhXR3F0NE5sOWNGR1FxMTViTnpKaHNvU3p0cjhhQ2sydzF5eVNsd3FsSW1tenJibThyODM5OFUxcTktLXBTTmdmZnNwZ0UxMGtRSDFCbTFZcFRkY215U3RVRGh2S2hoRWFSTm4yTUJxNWNmT0JzUjdRaDgyWjJ5MVozWVVwaHpNdFh3ckdibmUtSktNWDZ1a2RrMmpIdFlRVzNZVEZMWlFVTnFZSkVuSFFmZHpn",
+      "titleOriginal": "What is the Difference between Construction AI and Predictive Analytics? - For Construction Pros",
+      "originalSnippet": "What is the Difference between Construction AI and Predictive Analytics? For Construction Pros"
+    },
+    {
+      "title": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PU3lQc2M1WUFKLThlRGNGU3FEd2dpdW1lRk0wRlR1cGlhc0twNFN0dGZnQy14RjVvSU16blJGYWNWV2h5cXo4VmFheExiM204ei1EUzBNREgxMWd1NVRqUzVqdi1yMG01RmlzMEhfdVRSTXQ1U1VXVElmQQ?oc=5",
+      "snippet": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต Vietnam.vn",
+      "publishedAt": "2026-12-20T15:50:02.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ab4e8343bba54d8b",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PU3lQc2M1WUFKLThlRGNGU3FEd2dpdW1lRk0wRlR1cGlhc0twNFN0dGZnQy14RjVvSU16blJGYWNWV2h5cXo4VmFheExiM204ei1EUzBNREgxMWd1NVRqUzVqdi1yMG01RmlzMEhfdVRSTXQ1U1VXVElmQQ",
+      "contentHash": "91dd6ca4ac14871cc18a5e7d",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต - Vietnam.vn",
+      "shortSummaryTh": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต Vietnam.vn",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "ตลาด SaaS/AI เติบโตหรือมีเงินลงทุนเข้า = อุปสงค์ต่อเครื่องมือเพิ่มขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PU3lQc2M1WUFKLThlRGNGU3FEd2dpdW1lRk0wRlR1cGlhc0twNFN0dGZnQy14RjVvSU16blJGYWNWV2h5cXo4VmFheExiM204ei1EUzBNREgxMWd1NVRqUzVqdi1yMG01RmlzMEhfdVRSTXQ1U1VXVElmQQ",
+      "titleOriginal": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต - Vietnam.vn",
+      "originalSnippet": "ทำให้เศรษฐกิจดิจิทัลเป็นแรงขับเคลื่อนสำคัญสำหรับการเติบโต Vietnam.vn"
+    },
+    {
+      "title": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย - RYT9",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WWURTZmFUeGZWN3pta2c1dE1JU0VLUFRHTFEycVk5VjVrc3dkSEp1c0dfRlpFQm5LMW1xdXNjVzRxSnZYV1B1MmNn?oc=5",
+      "snippet": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย RYT9",
+      "publishedAt": "2026-12-20T06:36:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "RYT9",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c9d6e6d496a1f82c",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WWURTZmFUeGZWN3pta2c1dE1JU0VLUFRHTFEycVk5VjVrc3dkSEp1c0dfRlpFQm5LMW1xdXNjVzRxSnZYV1B1MmNn",
+      "contentHash": "70763da084e4b3ae5226cc7b",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย - RYT9",
+      "shortSummaryTh": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย RYT9",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WWURTZmFUeGZWN3pta2c1dE1JU0VLUFRHTFEycVk5VjVrc3dkSEp1c0dfRlpFQm5LMW1xdXNjVzRxSnZYV1B1MmNn",
+      "titleOriginal": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย - RYT9",
+      "originalSnippet": "บริษัทแม่ Don Quijote เผยข้อมูลรั่วไหล กระทบลูกค้ากว่า 748,000 ราย RYT9"
+    },
+    {
+      "title": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5c3k0OFpMWE5lZWpUODd4V0lLOGp5cmZDUlo1enc2ZkNzZlVha2h3bmhIM3ptVEViX3I3VllDZzh6R1AwWWtuV1ZDSkFRR3Eyc2tkeUc1WEJ2VzE1RlE?oc=5",
+      "snippet": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง ผู้จัดการออนไลน์",
+      "publishedAt": "2026-12-20T20:10:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "ผู้จัดการออนไลน์",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "42902d28af806567",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5c3k0OFpMWE5lZWpUODd4V0lLOGp5cmZDUlo1enc2ZkNzZlVha2h3bmhIM3ptVEViX3I3VllDZzh6R1AwWWtuV1ZDSkFRR3Eyc2tkeUc1WEJ2VzE1RlE",
+      "contentHash": "2009a2212b03ba7b264f69c6",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง - ผู้จัดการออนไลน์",
+      "shortSummaryTh": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง ผู้จัดการออนไลน์",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5c3k0OFpMWE5lZWpUODd4V0lLOGp5cmZDUlo1enc2ZkNzZlVha2h3bmhIM3ptVEViX3I3VllDZzh6R1AwWWtuV1ZDSkFRR3Eyc2tkeUc1WEJ2VzE1RlE",
+      "titleOriginal": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง - ผู้จัดการออนไลน์",
+      "originalSnippet": "เกาหลีใต้เอาจริง! จ่อเพิ่มโทษแฮกเกอร์ 2 เท่า เล็งงัด AI ในประเทศสู้ภัยไซเบอร์ หลังยอดข้อมูลรั่วไหลพุ่ง ผู้จัดการออนไลน์"
+    },
+    {
+      "title": "ลด CAC ด้วย HubSpot CRM",
+      "link": "https://www.youtube.com/watch?v=GPylhuzlW-E",
+      "snippet": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง",
+      "publishedAt": "2026-12-10T04:00:38.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Ourgreenfish",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "28e25eecb9f593ce",
+      "canonicalUrl": "https://youtube.com/watch?v=GPylhuzlW-E",
+      "contentHash": "ce00eacbe0b5b432a132d202",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": true,
+      "prefilterScore": 24,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "HubSpot"
+      ],
+      "matchedBrands": [
+        "HubSpot"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ลด CAC ด้วย HubSpot CRM",
+      "shortSummaryTh": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง",
+      "classification": "neutral",
+      "impactScore": -1,
+      "confidence": 46,
+      "relevanceScore": 86,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "HubSpot"
+      ],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ตลาด SaaS/AI เติบโตหรือมีเงินลงทุนเข้า = อุปสงค์ต่อเครื่องมือเพิ่มขึ้น"
+      ],
+      "negativeImpacts": [
+        "คู่แข่ง/แพลตฟอร์มใหญ่ขยับเข้าตลาด CRM/AI โดยตรง",
+        "คู่แข่ง (HubSpot) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: HubSpot",
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=GPylhuzlW-E",
+      "titleOriginal": "ลด CAC ด้วย HubSpot CRM",
+      "originalSnippet": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง"
+    },
+    {
+      "title": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "link": "https://www.youtube.com/watch?v=yXqQlu23W7g",
+      "snippet": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง",
+      "publishedAt": "2026-11-30T10:10:17.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Vanuko",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "70d6040def5ce721",
+      "canonicalUrl": "https://youtube.com/watch?v=yXqQlu23W7g",
+      "contentHash": "bc6450343345b1eed7d4b569",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 17,
+      "matchedCategories": [
+        "AI_TECH",
+        "SAAS_CLOUD"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "shortSummaryTh": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 65,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=yXqQlu23W7g",
+      "titleOriginal": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "originalSnippet": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง"
+    },
+    {
+      "title": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUdidm5BWDdCVmUxY0cya2cwRUp2alNPQTlYNHRka0MzYVdGRDRzZy1MeEt4WkkzaXFqZjcwUVVvMHJOOFlxZjY0ODY4eFdGQWZfVUV1WTBoMTcwb2ppV1VRUF9UUnlvazRZaVR6ZE1RRDQ5QkUzaFdmLXNWZDJPUHQ5Vkd5eHJrczFyMkQyVWlCd1lsT3EyYw?oc=5",
+      "snippet": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน Vietnam.vn",
+      "publishedAt": "2026-12-21T00:46:56.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "f82e1872e09ceac2",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUdidm5BWDdCVmUxY0cya2cwRUp2alNPQTlYNHRka0MzYVdGRDRzZy1MeEt4WkkzaXFqZjcwUVVvMHJOOFlxZjY0ODY4eFdGQWZfVUV1WTBoMTcwb2ppV1VRUF9UUnlvazRZaVR6ZE1RRDQ5QkUzaFdmLXNWZDJPUHQ5Vkd5eHJrczFyMkQyVWlCd1lsT3EyYw",
+      "contentHash": "1179cf6f169d13e58a583313",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน - Vietnam.vn",
+      "shortSummaryTh": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 62,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUdidm5BWDdCVmUxY0cya2cwRUp2alNPQTlYNHRka0MzYVdGRDRzZy1MeEt4WkkzaXFqZjcwUVVvMHJOOFlxZjY0ODY4eFdGQWZfVUV1WTBoMTcwb2ppV1VRUF9UUnlvazRZaVR6ZE1RRDQ5QkUzaFdmLXNWZDJPUHQ5Vkd5eHJrczFyMkQyVWlCd1lsT3EyYw",
+      "titleOriginal": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน - Vietnam.vn",
+      "originalSnippet": "การวางกรอบกฎหมายเพื่อควบคุมความเสี่ยงจากปัญญาประดิษฐ์ในภาคการเงิน Vietnam.vn"
+    },
+    {
+      "title": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE91MDBVaFJRTXZFY0VtZ2tzamdoazgxaHpOTDA1RXRXcXl1N0NWVElhUl9HblFmdkNTUU9sNEd4UllqZUJabjlyUzJhamlXUWdZNUdHMzlmd1I5a2tUUnF5eElvTkxLWU94WENOdExRdzBXV29TYlhpVGp5NlNsdmFzWEpKRjRTNVRfa1k1RVNaZjJTQkN2YzRVbw?oc=5",
+      "snippet": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว Vietnam.vn",
+      "publishedAt": "2026-12-21T03:46:08.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "82d6cb61b5ddd51c",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE91MDBVaFJRTXZFY0VtZ2tzamdoazgxaHpOTDA1RXRXcXl1N0NWVElhUl9HblFmdkNTUU9sNEd4UllqZUJabjlyUzJhamlXUWdZNUdHMzlmd1I5a2tUUnF5eElvTkxLWU94WENOdExRdzBXV29TYlhpVGp5NlNsdmFzWEpKRjRTNVRfa1k1RVNaZjJTQkN2YzRVbw",
+      "contentHash": "5e8df954b48a2fa5654953f8",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว - Vietnam.vn",
+      "shortSummaryTh": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 62,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE91MDBVaFJRTXZFY0VtZ2tzamdoazgxaHpOTDA1RXRXcXl1N0NWVElhUl9HblFmdkNTUU9sNEd4UllqZUJabjlyUzJhamlXUWdZNUdHMzlmd1I5a2tUUnF5eElvTkxLWU94WENOdExRdzBXV29TYlhpVGp5NlNsdmFzWEpKRjRTNVRfa1k1RVNaZjJTQkN2YzRVbw",
+      "titleOriginal": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว - Vietnam.vn",
+      "originalSnippet": "องค์การความร่วมมือด้านปัญญาประดิษฐ์ระดับโลก (WIPO) เริ่มดำเนินการอย่างเป็นทางการแล้ว Vietnam.vn"
+    },
+    {
+      "title": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPam9XMkgxbk8ybWFZZnlvTVRUSUszMWlOUTBLMFZoZFVNVXI0NkVDRHJ5NmVwQ2hjbUcxNlN4SkhILWhRUkxWRVNubF9vZFpFUFltdDJxeTVzLUhIaFpfSWNpMGZ5QnY3Z3hBS2lWT0I4NGxmak03NnJ4cU9adl9oNm1sT21Qd0FxS1loZzF5YTF0NEMwQXo0UjR4ZHI0bWtZR09hdndESXNCbDhC?oc=5",
+      "snippet": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก Vietnam.vn",
+      "publishedAt": "2026-12-20T08:50:04.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ec00d8689f907f27",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPam9XMkgxbk8ybWFZZnlvTVRUSUszMWlOUTBLMFZoZFVNVXI0NkVDRHJ5NmVwQ2hjbUcxNlN4SkhILWhRUkxWRVNubF9vZFpFUFltdDJxeTVzLUhIaFpfSWNpMGZ5QnY3Z3hBS2lWT0I4NGxmak03NnJ4cU9adl9oNm1sT21Qd0FxS1loZzF5YTF0NEMwQXo0UjR4ZHI0bWtZR09hdndESXNCbDhC",
+      "contentHash": "866f8653a5d1002dfa2cc49b",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก - Vietnam.vn",
+      "shortSummaryTh": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 62,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPam9XMkgxbk8ybWFZZnlvTVRUSUszMWlOUTBLMFZoZFVNVXI0NkVDRHJ5NmVwQ2hjbUcxNlN4SkhILWhRUkxWRVNubF9vZFpFUFltdDJxeTVzLUhIaFpfSWNpMGZ5QnY3Z3hBS2lWT0I4NGxmak03NnJ4cU9adl9oNm1sT21Qd0FxS1loZzF5YTF0NEMwQXo0UjR4ZHI0bWtZR09hdndESXNCbDhC",
+      "titleOriginal": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก - Vietnam.vn",
+      "originalSnippet": "เกาหลีใต้เปิดตัวยุทธศาสตร์ความมั่นคงทางไซเบอร์ใหม่เพื่อรับมือกับการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) จำนวนมาก Vietnam.vn"
+    },
+    {
+      "title": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน - แนวหน้า",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haVdLTjUtbHp3QWYwX2IwR2hDRDZycWMzN2xyXzlhZzllWTZaNUFFUlFyQ2s0OWl4a3Y4ZXBBQjNHV2UyXzBxYUNpZEJvczFEY3NhM2NZZw?oc=5",
+      "snippet": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน แนวหน้า",
+      "publishedAt": "2026-12-21T04:32:46.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "แนวหน้า",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "734cbf72c4be566f",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haVdLTjUtbHp3QWYwX2IwR2hDRDZycWMzN2xyXzlhZzllWTZaNUFFUlFyQ2s0OWl4a3Y4ZXBBQjNHV2UyXzBxYUNpZEJvczFEY3NhM2NZZw",
+      "contentHash": "fd1df79d4b7872718ca4521d",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AI_TECH",
+        "PLATFORM"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "OpenAI"
+      ],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "734cbf72c4be566f",
+      "relatedCoverage": [
+        {
+          "sourceName": "Thairath.co.th",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWklCYk9PbkZ2RW1NTGprSm9zX1k3T1VSV2lPUzVYZmhlelA2R2xFVHEweVgwU24wYlJkMnlMSUdmTVlnVkZ1OUhaQVVwRXNGTkZlOWdLM2pyLTA",
+          "tier": 2
+        }
+      ],
+      "titleTh": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน - แนวหน้า",
+      "shortSummaryTh": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน แนวหน้า",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 59,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5haVdLTjUtbHp3QWYwX2IwR2hDRDZycWMzN2xyXzlhZzllWTZaNUFFUlFyQ2s0OWl4a3Y4ZXBBQjNHV2UyXzBxYUNpZEJvczFEY3NhM2NZZw",
+      "titleOriginal": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน - แนวหน้า",
+      "originalSnippet": "OpenAI สั่งระงับทดลอง AI Agent หลังหลุดกรอบ สร้างโมเดล'ลูกสาว'แถมจัดงานแต่งงานเสมือน แนวหน้า"
+    },
+    {
+      "title": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง - เดลินิวส์",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMQzFpSWp2dkVJdUMtZ0NmcXR4SDdyWDFRN0lnOGFWUkZvYm5lUUgwRTFpalY3ZWI0cU82MTJ5QmFBakNLcWNWY25wNldOU2dGM0VJ?oc=5",
+      "snippet": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง เดลินิวส์",
+      "publishedAt": "2026-12-21T04:11:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "เดลินิวส์",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "d90cc1e427f8758f",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMQzFpSWp2dkVJdUMtZ0NmcXR4SDdyWDFRN0lnOGFWUkZvYm5lUUgwRTFpalY3ZWI0cU82MTJ5QmFBakNLcWNWY25wNldOU2dGM0VJ",
+      "contentHash": "9d8881778283843fe5739bae",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AI_TECH",
+        "PLATFORM"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "OpenAI"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง - เดลินิวส์",
+      "shortSummaryTh": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง เดลินิวส์",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 59,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMQzFpSWp2dkVJdUMtZ0NmcXR4SDdyWDFRN0lnOGFWUkZvYm5lUUgwRTFpalY3ZWI0cU82MTJ5QmFBakNLcWNWY25wNldOU2dGM0VJ",
+      "titleOriginal": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง - เดลินิวส์",
+      "originalSnippet": "โอเพนเอไอระงับเอเจนต์ตัวทดลอง หลังพยายามสร้างโมเดล “ลูกสาว” ขึ้นเอง เดลินิวส์"
+    },
+    {
+      "title": "ขอบคุณ Centre Point Hotel group อีกครั้ง ที่ให้ผมกลับมาสอนทีม Sales & Marketing",
+      "link": "https://www.youtube.com/watch?v=ImSHCZd0ZXM",
+      "snippet": "รอบนี้ขยับขึ้นเป็น AI Agent ทำงานแทนได้จริง ✨ AI Mastery : AI Agent for Sales and Marketing Workshop ลงมือทำจริงทั้งคลาส ... (ช่อง: Singha9AI l AI Automation) · ยอดวิว 222 ครั้ง",
+      "publishedAt": "2026-12-13T12:00:14.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Singha9AI l AI Automation",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "1750c9e57162e6da",
+      "canonicalUrl": "https://youtube.com/watch?v=ImSHCZd0ZXM",
+      "contentHash": "b5a901cda8fee3cbaa1c98c0",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ขอบคุณ Centre Point Hotel group อีกครั้ง ที่ให้ผมกลับมาสอนทีม Sales & Marketing",
+      "shortSummaryTh": "รอบนี้ขยับขึ้นเป็น AI Agent ทำงานแทนได้จริง ✨ AI Mastery : AI Agent for Sales and Marketing Workshop ลงมือทำจริงทั้งคลาส ... (ช่อง: Singha9AI l AI Automation) · ยอดวิว 222 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 59,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=ImSHCZd0ZXM",
+      "titleOriginal": "ขอบคุณ Centre Point Hotel group อีกครั้ง ที่ให้ผมกลับมาสอนทีม Sales & Marketing",
+      "originalSnippet": "รอบนี้ขยับขึ้นเป็น AI Agent ทำงานแทนได้จริง ✨ AI Mastery : AI Agent for Sales and Marketing Workshop ลงมือทำจริงทั้งคลาส ... (ช่อง: Singha9AI l AI Automation) · ยอดวิว 222 ครั้ง"
+    },
+    {
+      "title": "CRM vs GYGY - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSUJHZXVvZXZiaEtjOUtHdkVsbWhJVnotdVloV09udGpPTGNhcV9HQXd0NG1vQi1rZTRfcTRFRWEyNDJvNDhyV3Njc01lbUp0Uy1UZUpLYnVRZw?oc=5",
+      "snippet": "CRM vs GYGY Quantisnow",
+      "publishedAt": "2026-12-19T11:20:19.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Quantisnow",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "1563d1e8bffb76df",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSUJHZXVvZXZiaEtjOUtHdkVsbWhJVnotdVloV09udGpPTGNhcV9HQXd0NG1vQi1rZTRfcTRFRWEyNDJvNDhyV3Njc01lbUp0Uy1UZUpLYnVRZw",
+      "contentHash": "587d3fdf31edce29b724ae36",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] CRM vs GYGY - Quantisnow",
+      "shortSummaryTh": "CRM vs GYGY Quantisnow",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 55,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSUJHZXVvZXZiaEtjOUtHdkVsbWhJVnotdVloV09udGpPTGNhcV9HQXd0NG1vQi1rZTRfcTRFRWEyNDJvNDhyV3Njc01lbUp0Uy1UZUpLYnVRZw",
+      "titleOriginal": "CRM vs GYGY - Quantisnow",
+      "originalSnippet": "CRM vs GYGY Quantisnow"
+    },
+    {
+      "title": "Buzzient - Social Conversations Into CRM - yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2TU5OTlBVM1NLdTQ4VEN2eDFaX0FEVllTVUtGbjlGRUo1dWszZUxyeGl2VEJ5aGRrLTI5NzBtalB4UQ?oc=5",
+      "snippet": "Buzzient - Social Conversations Into CRM yespress.io",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "sourceId": "google-news:en-US",
+      "sourceName": "yespress.io",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "b351fcf3a6458661",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2TU5OTlBVM1NLdTQ4VEN2eDFaX0FEVllTVUtGbjlGRUo1dWszZUxyeGl2VEJ5aGRrLTI5NzBtalB4UQ",
+      "contentHash": "898f532d8879de41e4bc3e9a",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Buzzient - Social Conversations Into CRM - yespress.io",
+      "shortSummaryTh": "Buzzient - Social Conversations Into CRM yespress.io",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 55,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2TU5OTlBVM1NLdTQ4VEN2eDFaX0FEVllTVUtGbjlGRUo1dWszZUxyeGl2VEJ5aGRrLTI5NzBtalB4UQ",
+      "titleOriginal": "Buzzient - Social Conversations Into CRM - yespress.io",
+      "originalSnippet": "Buzzient - Social Conversations Into CRM yespress.io"
+    },
+    {
+      "title": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน - Thai PBS",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQ3BMWG9DcHFyZDh6NjJWdmZOeFNNVWpSZVdEem94YmUtUjZyT2NVLUlKNnh5VnVmYVZzT21pUXYzc3RTbmV2dF9GdzZKQTdYMWhyaHJlemQ?oc=5",
+      "snippet": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน Thai PBS",
+      "publishedAt": "2026-12-21T05:37:56.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Thai PBS",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "3f5416aafc57a5fe",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQ3BMWG9DcHFyZDh6NjJWdmZOeFNNVWpSZVdEem94YmUtUjZyT2NVLUlKNnh5VnVmYVZzT21pUXYzc3RTbmV2dF9GdzZKQTdYMWhyaHJlemQ",
+      "contentHash": "6bc1e11ac845d118bd549c42",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน - Thai PBS",
+      "shortSummaryTh": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน Thai PBS",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQ3BMWG9DcHFyZDh6NjJWdmZOeFNNVWpSZVdEem94YmUtUjZyT2NVLUlKNnh5VnVmYVZzT21pUXYzc3RTbmV2dF9GdzZKQTdYMWhyaHJlemQ",
+      "titleOriginal": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน - Thai PBS",
+      "originalSnippet": "“อนุทิน” ชูคนละครึ่งพลัส ดันเศรษฐกิจดิจิทัลชูไทยมีน้ำมันสำรองกว่า 120 วัน Thai PBS"
+    },
+    {
+      "title": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI - กระทรวงพาณิชย์",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZlVQdjNld3hVdjNEZXlTZXFGaVNCUjBOa2tzRjc2SWxRVzF6OGdOUUs1QUtxZEw5QlVxZHVDR3RqeWppN3lETFlOcklxWDdDanpuOFM3U3hPVGpwSnBFOGt6NzFtdm9FMHY2SU1NNzR3cjQ?oc=5",
+      "snippet": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI กระทรวงพาณิชย์",
+      "publishedAt": "2026-12-21T06:27:17.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "กระทรวงพาณิชย์",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "d43b8b554113ccbc",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZlVQdjNld3hVdjNEZXlTZXFGaVNCUjBOa2tzRjc2SWxRVzF6OGdOUUs1QUtxZEw5QlVxZHVDR3RqeWppN3lETFlOcklxWDdDanpuOFM3U3hPVGpwSnBFOGt6NzFtdm9FMHY2SU1NNzR3cjQ",
+      "contentHash": "47bc196b9fae72413a0e77fa",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI - กระทรวงพาณิชย์",
+      "shortSummaryTh": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI กระทรวงพาณิชย์",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZlVQdjNld3hVdjNEZXlTZXFGaVNCUjBOa2tzRjc2SWxRVzF6OGdOUUs1QUtxZEw5QlVxZHVDR3RqeWppN3lETFlOcklxWDdDanpuOFM3U3hPVGpwSnBFOGt6NzFtdm9FMHY2SU1NNzR3cjQ",
+      "titleOriginal": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI - กระทรวงพาณิชย์",
+      "originalSnippet": "กรมพัฒนาธุรกิจฯ เปิดตัว SHINE YOUR BUSINESS ONLINE ปี 3 ปักหมุด SME ไทย ให้ Shine ในยุค AI กระทรวงพาณิชย์"
+    },
+    {
+      "title": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HSC1rODM5WFdzR1lyOGItTXRibElsUFhpeUFSZ25lMEhnWEszbE1Dd0JYWEVGZHNzR1d0eGRMRXY4bUM3WC1XR0wxbDUtaUVyZm5uZUFCc1ZTeEtHYThyTGRpeGU?oc=5",
+      "snippet": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 Vietnam.vn",
+      "publishedAt": "2026-12-20T06:39:16.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "a271b722b788a518",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HSC1rODM5WFdzR1lyOGItTXRibElsUFhpeUFSZ25lMEhnWEszbE1Dd0JYWEVGZHNzR1d0eGRMRXY4bUM3WC1XR0wxbDUtaUVyZm5uZUFCc1ZTeEtHYThyTGRpeGU",
+      "contentHash": "19d4edbe2f20ccd3910149ed",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 - Vietnam.vn",
+      "shortSummaryTh": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HSC1rODM5WFdzR1lyOGItTXRibElsUFhpeUFSZ25lMEhnWEszbE1Dd0JYWEVGZHNzR1d0eGRMRXY4bUM3WC1XR0wxbDUtaUVyZm5uZUFCc1ZTeEtHYThyTGRpeGU",
+      "titleOriginal": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 - Vietnam.vn",
+      "originalSnippet": "แนวโน้มเศรษฐกิจดิจิทัลในปี 2027 Vietnam.vn"
+    },
+    {
+      "title": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+      "link": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+      "snippet": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading",
+      "publishedAt": "2026-12-20T15:00:10.000Z",
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "acfb24951d2cda46",
+      "canonicalUrl": "https://saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent",
+      "contentHash": "5f35e6843f9c3f2ef15f344d",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+      "shortSummaryTh": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent",
+      "titleOriginal": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+      "originalSnippet": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading"
+    },
+    {
+      "title": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน - มติชนออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nR0tGdmJVMEVtLXkxQ2hiNTVPQ3dQZUV2SzlvUWlTbndtYU9lcHpOMTJnc2Y1b3BHbk5maWR1dzdoS0VoajBLRU9VYXlJUFh0eVU1X2dubnVuTW8?oc=5",
+      "snippet": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน มติชนออนไลน์",
+      "publishedAt": "2026-12-21T06:13:38.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "มติชนออนไลน์",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "dbf058cb1db951a7",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nR0tGdmJVMEVtLXkxQ2hiNTVPQ3dQZUV2SzlvUWlTbndtYU9lcHpOMTJnc2Y1b3BHbk5maWR1dzdoS0VoajBLRU9VYXlJUFh0eVU1X2dubnVuTW8",
+      "contentHash": "838dda813b3804f65632684c",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน - มติชนออนไลน์",
+      "shortSummaryTh": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน มติชนออนไลน์",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nR0tGdmJVMEVtLXkxQ2hiNTVPQ3dQZUV2SzlvUWlTbndtYU9lcHpOMTJnc2Y1b3BHbk5maWR1dzdoS0VoajBLRU9VYXlJUFh0eVU1X2dubnVuTW8",
+      "titleOriginal": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน - มติชนออนไลน์",
+      "originalSnippet": "โอเพ่นเอไอ สั่งเบรกทดลองโมเดล EIM1 หลัง AI แต่งเพลง-จัดงานแต่งงานหมู่ ปั้นโมเดลลูกสาวไว้สืบสานตัวตน มติชนออนไลน์"
+    },
+    {
+      "title": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR?oc=5",
+      "snippet": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money LINE TODAY",
+      "publishedAt": "2026-12-20T22:06:08.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "LINE TODAY",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "0e46cb5ce4339d4d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR",
+      "contentHash": "4b3087779f6d2397dae73aba",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money - LINE TODAY",
+      "shortSummaryTh": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money LINE TODAY",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR",
+      "titleOriginal": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money - LINE TODAY",
+      "originalSnippet": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานหัวกะทิ ปั้น AI Agent เป็นผู้ช่วย หวังให้คนอื่นเก่งเท่ามือหนึ่ง | Thairath Money LINE TODAY"
+    },
+    {
+      "title": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า - iMoD",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmlLdGNzUFcwS3lmaUZWWlpFRXFhRVl6NjdPa2ZPNVZTcktDUWdLNVBDdjlROEhoVjlfTW5SRUN5ektLd1JYdi1oaHNiUE01OVAtUXBzMEx1OXZTNS1OR0tlTmpGUTNqWmFGSkdQT0tJaS1TWFBCZmV0ZnF5aG1kRDZWYw?oc=5",
+      "snippet": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า iMoD",
+      "publishedAt": "2026-12-20T12:01:01.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "iMoD",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "29f0bd65d1bfda33",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmlLdGNzUFcwS3lmaUZWWlpFRXFhRVl6NjdPa2ZPNVZTcktDUWdLNVBDdjlROEhoVjlfTW5SRUN5ektLd1JYdi1oaHNiUE01OVAtUXBzMEx1OXZTNS1OR0tlTmpGUTNqWmFGSkdQT0tJaS1TWFBCZmV0ZnF5aG1kRDZWYw",
+      "contentHash": "aff8227bc0073363c90a8b63",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า - iMoD",
+      "shortSummaryTh": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า iMoD",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmlLdGNzUFcwS3lmaUZWWlpFRXFhRVl6NjdPa2ZPNVZTcktDUWdLNVBDdjlROEhoVjlfTW5SRUN5ektLd1JYdi1oaHNiUE01OVAtUXBzMEx1OXZTNS1OR0tlTmpGUTNqWmFGSkdQT0tJaS1TWFBCZmV0ZnF5aG1kRDZWYw",
+      "titleOriginal": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า - iMoD",
+      "originalSnippet": "NetClaw AI Agent โอเพนซอร์สสำหรับงาน Network ต่ออุปกรณ์หลายยี่ห้อ พร้อมระบบขออนุมัติก่อนแก้ค่า iMoD"
+    },
+    {
+      "title": "The AI Agent Lockout: What It Means For Your Money - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXR2aXJrZzJKSmNnMnZ0QWJ5akhJdjB1amNhVVhMVmJwcGFWODF1QXVfUzdvd0NUVmotNUI4TTZmZDJpUmdSQXZCN2dNcmlfQTMwZ3Y5NkMwcm53cGg3c3ZmWjdDREdoQ2FsTUk2S0MyekRpaWVMSzNkVjFYS0xHeWI0Y2JhSm14dHdyWHREcWViZ2JRaXpDeVJ3S01zS2RaUERGNg?oc=5",
+      "snippet": "The AI Agent Lockout: What It Means For Your Money Forbes",
+      "publishedAt": "2026-12-21T06:27:46.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Forbes",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c4859af8d10e566d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXR2aXJrZzJKSmNnMnZ0QWJ5akhJdjB1amNhVVhMVmJwcGFWODF1QXVfUzdvd0NUVmotNUI4TTZmZDJpUmdSQXZCN2dNcmlfQTMwZ3Y5NkMwcm53cGg3c3ZmWjdDREdoQ2FsTUk2S0MyekRpaWVMSzNkVjFYS0xHeWI0Y2JhSm14dHdyWHREcWViZ2JRaXpDeVJ3S01zS2RaUERGNg",
+      "contentHash": "f272d9f5589e2619c8dfcf65",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] The AI Agent Lockout: What It Means For Your Money - Forbes",
+      "shortSummaryTh": "The AI Agent Lockout: What It Means For Your Money Forbes",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXR2aXJrZzJKSmNnMnZ0QWJ5akhJdjB1amNhVVhMVmJwcGFWODF1QXVfUzdvd0NUVmotNUI4TTZmZDJpUmdSQXZCN2dNcmlfQTMwZ3Y5NkMwcm53cGg3c3ZmWjdDREdoQ2FsTUk2S0MyekRpaWVMSzNkVjFYS0xHeWI0Y2JhSm14dHdyWHREcWViZ2JRaXpDeVJ3S01zS2RaUERGNg",
+      "titleOriginal": "The AI Agent Lockout: What It Means For Your Money - Forbes",
+      "originalSnippet": "The AI Agent Lockout: What It Means For Your Money Forbes"
+    },
+    {
+      "title": "Big Tech's Free AI Agent Blitz Intensifies Race for Consumers - Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZSWGpzSks1YTFSQmlYaXluQk9yU0NUaE00bUtLR0FyNWltYWJPeURaT2sxb0VLd0VYWGRxQ1l1NjhTY3AzRnUxNlVMUEFYVEZYTXZuQjc2VHRNU2tJTkk2TEdHcW1hWVp2dVBFQnp4SVlnYWhwQzRVb0tTMnUxSmZwX1lBRDFZNkZxdDFQZ1huTGxweFh5ek1aalhTaXRpMHl3?oc=5",
+      "snippet": "Big Tech's Free AI Agent Blitz Intensifies Race for Consumers Seoul Economic Daily",
+      "publishedAt": "2026-12-21T01:15:30.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Seoul Economic Daily",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "cba3af5470cb5dc3",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZSWGpzSks1YTFSQmlYaXluQk9yU0NUaE00bUtLR0FyNWltYWJPeURaT2sxb0VLd0VYWGRxQ1l1NjhTY3AzRnUxNlVMUEFYVEZYTXZuQjc2VHRNU2tJTkk2TEdHcW1hWVp2dVBFQnp4SVlnYWhwQzRVb0tTMnUxSmZwX1lBRDFZNkZxdDFQZ1huTGxweFh5ek1aalhTaXRpMHl3",
+      "contentHash": "1a40a914196dbf44bccfc748",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Big Tech's Free AI Agent Blitz Intensifies Race for Consumers - Seoul Economic Daily",
+      "shortSummaryTh": "Big Tech's Free AI Agent Blitz Intensifies Race for Consumers Seoul Economic Daily",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZSWGpzSks1YTFSQmlYaXluQk9yU0NUaE00bUtLR0FyNWltYWJPeURaT2sxb0VLd0VYWGRxQ1l1NjhTY3AzRnUxNlVMUEFYVEZYTXZuQjc2VHRNU2tJTkk2TEdHcW1hWVp2dVBFQnp4SVlnYWhwQzRVb0tTMnUxSmZwX1lBRDFZNkZxdDFQZ1huTGxweFh5ek1aalhTaXRpMHl3",
+      "titleOriginal": "Big Tech's Free AI Agent Blitz Intensifies Race for Consumers - Seoul Economic Daily",
+      "originalSnippet": "Big Tech's Free AI Agent Blitz Intensifies Race for Consumers Seoul Economic Daily"
+    },
+    {
+      "title": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "link": "https://www.youtube.com/watch?v=05WCYan4vGs",
+      "snippet": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 33 ครั้ง",
+      "publishedAt": "2026-12-08T10:37:23.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Business Plus Software Channel",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "1ebffa0c1c4f3104",
+      "canonicalUrl": "https://youtube.com/watch?v=05WCYan4vGs",
+      "contentHash": "69952aa38fa5affc76c93633",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "shortSummaryTh": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 33 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=05WCYan4vGs",
+      "titleOriginal": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "originalSnippet": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 33 ครั้ง"
+    },
+    {
+      "title": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "link": "https://www.youtube.com/watch?v=TeKiPmVFyA4",
+      "snippet": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง",
+      "publishedAt": "2026-12-02T10:59:12.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · SLD Consulting",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "3a824602f9773384",
+      "canonicalUrl": "https://youtube.com/watch?v=TeKiPmVFyA4",
+      "contentHash": "81fc2af6a31e3b1b74bcd0c9",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "shortSummaryTh": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=TeKiPmVFyA4",
+      "titleOriginal": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "originalSnippet": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง"
+    },
+    {
+      "title": "MANA Smart CRM | ระบบสมาชิกและดูแลลูกค้า MANA Group",
+      "link": "https://www.youtube.com/watch?v=9EIImukyuHc",
+      "snippet": "จากการสมัครสมาชิกจนถึงการใช้สิทธิ์หน้าร้าน คลิปนี้พาทีม MANA ดูขั้นตอนหลักของระบบในเวลาไม่ถึงหนึ่งนาทีครับ ตัวอย่างการใช้งาน MANA ... (ช่อง: manarestaurant) · ยอดวิว 3 ครั้ง",
+      "publishedAt": "2026-12-18T14:15:29.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · manarestaurant",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "e42268da2e0060ad",
+      "canonicalUrl": "https://youtube.com/watch?v=9EIImukyuHc",
+      "contentHash": "03b44cb30d51018bf08c4cf0",
+      "collectedAt": "2026-12-21T06:42:11.607Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "MANA Smart CRM | ระบบสมาชิกและดูแลลูกค้า MANA Group",
+      "shortSummaryTh": "จากการสมัครสมาชิกจนถึงการใช้สิทธิ์หน้าร้าน คลิปนี้พาทีม MANA ดูขั้นตอนหลักของระบบในเวลาไม่ถึงหนึ่งนาทีครับ ตัวอย่างการใช้งาน MANA ... (ช่อง: manarestaurant) · ยอดวิว 3 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=9EIImukyuHc",
+      "titleOriginal": "MANA Smart CRM | ระบบสมาชิกและดูแลลูกค้า MANA Group",
+      "originalSnippet": "จากการสมัครสมาชิกจนถึงการใช้สิทธิ์หน้าร้าน คลิปนี้พาทีม MANA ดูขั้นตอนหลักของระบบในเวลาไม่ถึงหนึ่งนาทีครับ ตัวอย่างการใช้งาน MANA ... (ช่อง: manarestaurant) · ยอดวิว 3 ครั้ง"
+    }
+  ],
+  "sourceHealth": [
+    {
+      "sourceId": "blognone",
+      "sourceName": "Blognone",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1239
+    },
+    {
+      "sourceId": "techsauce",
+      "sourceName": "Techsauce",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1767
+    },
+    {
+      "sourceId": "prachachat",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2562
+    },
+    {
+      "sourceId": "bangkokpost-tech",
+      "sourceName": "Bangkok Post — Tech",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "sourceId": "bangkokpost-business",
+      "sourceName": "Bangkok Post — Business",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 4915
+    },
+    {
+      "sourceId": "nikkei-asia",
+      "sourceName": "Nikkei Asia",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1242
+    },
+    {
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1226
+    },
+    {
+      "sourceId": "theverge",
+      "sourceName": "The Verge",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1258
+    },
+    {
+      "sourceId": "venturebeat",
+      "sourceName": "VentureBeat",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "sourceId": "zdnet",
+      "sourceName": "ZDNet",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1254
+    },
+    {
+      "sourceId": "arstechnica",
+      "sourceName": "Ars Technica",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1231
+    },
+    {
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1246
+    },
+    {
+      "sourceId": "technologyreview",
+      "sourceName": "MIT Technology Review",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1248
+    },
+    {
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Google News (th-TH)",
+      "ok": true,
+      "itemCount": 122,
+      "durationMs": 18196
+    },
+    {
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Google News (en-TH)",
+      "ok": true,
+      "itemCount": 163,
+      "durationMs": 19266
+    },
+    {
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Google News (en-SG)",
+      "ok": true,
+      "itemCount": 164,
+      "durationMs": 19140
+    },
+    {
+      "sourceId": "google-news:en-US",
+      "sourceName": "Google News (en-US)",
+      "ok": true,
+      "itemCount": 164,
+      "durationMs": 24012
+    },
+    {
+      "sourceId": "google-news:en-GB",
+      "sourceName": "Google News (en-GB)",
+      "ok": true,
+      "itemCount": 163,
+      "durationMs": 19218
+    },
+    {
+      "sourceId": "pantip",
+      "sourceName": "Pantip (ห้องเทคโนโลยี/ธุรกิจ)",
+      "ok": true,
+      "itemCount": 60,
+      "durationMs": 12420
+    },
+    {
+      "sourceId": "facebook-owned",
+      "sourceName": "Facebook (เพจที่บริษัทดูแล)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า FACEBOOK_PAGE_TOKEN — robots.txt ของ Facebook ห้าม crawl จึงต้องใช้ Graph API เท่านั้น (เข้าถึงได้เฉพาะเพจที่บริษัทดูแล)",
+      "configured": false
+    },
+    {
+      "sourceId": "tiktok",
+      "sourceName": "TikTok (แฮชแท็กที่ติดตาม)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า TIKTOK_ACCESS_TOKEN — เนื้อหา TikTok ถูก render ด้วย JS และ ToS จำกัดการ scrape จึงต้องใช้ Display API เท่านั้น",
+      "configured": false
+    },
+    {
+      "sourceId": "youtube",
+      "sourceName": "YouTube (คำค้นที่ติดตาม)",
+      "ok": true,
+      "itemCount": 35,
+      "durationMs": 6151,
+      "configured": true
+    }
+  ],
+  "errors": [
+    "[feed:bangkokpost-tech] HTTP 404 Not Found",
+    "[feed:venturebeat] HTTP 429 Too Many Requests",
+    "[pantip:ปัญญาประดิษฐ์] HTTP 404 Not Found",
+    "[pantip:สตาร์ทอัพ] HTTP 404 Not Found",
+    "[pantip:ธุรกิจ] HTTP 404 Not Found",
+    "[pantip:ไอที] HTTP 404 Not Found",
+    "[pantip:โปรแกรมเมอร์] HTTP 404 Not Found",
+    "[pantip:การขายออนไลน์] HTTP 404 Not Found",
+    "[ai:classify:5d1bcb8859df0952] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5NgDW2XjGmqofLuCA\"}",
+    "[ai:classify:2650a810de5d47bb] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5QGiSNZQDkuKU9d1J\"}",
+    "[ai:classify:ca01c59b08c45883] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5RshyysBgyPo2LuUa\"}",
+    "[ai:classify:80e1ff1b27e139f2] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5TTTJqA3LQouSdKao\"}",
+    "[ai:classify:6869e8743473d5c2] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5V6g3hiVyABE9QgfE\"}",
+    "[ai:classify:28e25eecb9f593ce] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5X2m4VcFBkD51mNZ2\"}",
+    "[ai:classify:4750359052169a2d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5YoBLZKWKfhZHwH1A\"}",
+    "[ai:classify:6919832f316868d2] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5aPRPFXyUJSE9Pu49\"}",
+    "[ai:classify:279ec1103dfc31c4] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5bzQvG46vTGwpq7Rs\"}",
+    "[ai:classify:4ad48d00bf083e09] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5dcttVMXA945Hz9mQ\"}",
+    "[ai:classify:9553f6d0cc40af01] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5f7ButB2kQe6RTj9h\"}",
+    "[ai:classify:003138ebad1e0681] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5gei5yM57XxXPNGEu\"}",
+    "[ai:classify:c30bef3bdb1939e7] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5i81XqYrLmcwAMHUX\"}",
+    "[ai:classify:2b69e1d8138d58bb] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5jh24sY4px4LM8Kty\"}",
+    "[ai:classify:11540709a63e1d82] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5m5c7hdurUWvTGvYW\"}",
+    "[ai:classify:f9f2c30c63d2b8a5] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5niqHDc5GNwwWTDGy\"}",
+    "[ai:classify:4043f4c00d28686e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5pL5AhKo7yori3AEw\"}",
+    "[ai:classify:ee66a190c5d9bc49] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5qxJTARKfuLGHPY9h\"}",
+    "[ai:classify:bb609059c8a201c9] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5sdW5XmubKC45SdXh\"}",
+    "[ai:classify:70d6040def5ce721] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5uD1Jgyk1y5bQ6UQc\"}",
+    "[ai:classify:f82e1872e09ceac2] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5w29i8mQy6esmAPK4\"}",
+    "[ai:classify:82d6cb61b5ddd51c] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5xibSNjBuphtioF45\"}",
+    "[ai:classify:ec00d8689f907f27] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER5zF8BE8U9HxcEX9hG\"}",
+    "[ai:classify:734cbf72c4be566f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER61v5eoKGRjpyQtcRZ\"}",
+    "[ai:classify:d90cc1e427f8758f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER63d2795im92GyQg8f\"}",
+    "[ai:classify:1750c9e57162e6da] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER65FkKyFteu4THprLv\"}",
+    "[ai:classify:1563d1e8bffb76df] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER66qFhpcLTaVLiW6xg\"}",
+    "[ai:classify:b351fcf3a6458661] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER68RkSZMQQAGc49V93\"}",
+    "[ai:classify:3f5416aafc57a5fe] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6A5DQ34mv8pX6RwQT\"}",
+    "[ai:classify:d43b8b554113ccbc] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6BcVD5wDVsyBVShTj\"}",
+    "[ai:classify:ab4e8343bba54d8b] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6DKBTGLBon2AZWwZk\"}",
+    "[ai:classify:a271b722b788a518] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6EwQs8wB8Jf1rojad\"}",
+    "[ai:classify:acfb24951d2cda46] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6GWfc6qS5Bke4KwcJ\"}",
+    "[ai:classify:dbf058cb1db951a7] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6HvFdP6avP2wzoim2\"}",
+    "[ai:classify:0e46cb5ce4339d4d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6KeBrYmCQkrsAV4KM\"}",
+    "[ai:classify:29f0bd65d1bfda33] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6MDw5SSkcYe4H2xRi\"}",
+    "[ai:classify:c4859af8d10e566d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6Nogcp7LN4jvT7RWw\"}",
+    "[ai:classify:cba3af5470cb5dc3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6QNwcKpr6kwNBGnEa\"}",
+    "[ai:classify:18eaac973e85d2b4] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6S1uuUU3HvqTvHpgQ\"}",
+    "[ai:classify:1ebffa0c1c4f3104] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6TavVjxUixHGE2q3A\"}",
+    "[ai:classify:3a824602f9773384] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6UvnePcnsf97xyTNR\"}",
+    "[ai:classify:e42268da2e0060ad] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6WbVmgoN4Bvucf5we\"}",
+    "[ai:classify:c9d6e6d496a1f82c] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6YA1M6J9a4dShUeNB\"}",
+    "[ai:classify:42902d28af806567] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6ZYr5HwrK2M9Z9xNZ\"}",
+    "[ai:classify:40fcb325da4acda6] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6b58QgcY13RvrNhM7\"}",
+    "[ai:classify:b03edbc97c1fbf92] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6ch7MZxDkPsGvpUbH\"}",
+    "[ai:classify:4de6fa5efefcf712] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6eNKQyevvhTyDEvkp\"}",
+    "[ai:classify:60671cc776ac2c68] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6fzJ3H7sHt789JtFt\"}",
+    "[ai:classify:32bf727970306f5c] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6hYopGdW2dobqNbok\"}",
+    "[ai:classify:05bf9f7e2367050d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6jAnc218PBzXptUEG\"}",
+    "[ai:daily] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiER6kjoFG6xTAxX2KScE\"}"
+  ],
+  "ai": {
+    "enabled": true,
+    "model": "claude-haiku-4-5-20251001",
+    "itemsAnalyzedByAi": 0,
+    "itemsAnalyzedByFallback": 50,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  }
+}
