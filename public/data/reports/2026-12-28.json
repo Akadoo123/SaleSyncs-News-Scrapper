@@ -1,0 +1,3572 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:39:08.971Z",
+  "timezone": "Asia/Bangkok",
+  "status": "degraded",
+  "kpi": {
+    "totalCollected": 1021,
+    "afterDedup": 428,
+    "afterPrefilter": 51,
+    "published": 45,
+    "positive": 12,
+    "neutral": 20,
+    "negative": 13,
+    "highImpact": 16,
+    "competitorAlerts": 6,
+    "evRelated": 21,
+    "international": 6,
+    "oemOpportunities": 0,
+    "b2bOpportunities": 12,
+    "b2cOpportunities": 0,
+    "o1Supporting": 12,
+    "o2Supporting": 12,
+    "socialMentions": 6,
+    "demandSignals": 0
+  },
+  "daily": {
+    "executiveSummaryTh": "วันนี้ระบบคัดกรองข่าวที่เกี่ยวข้องกับ SaleSync ได้ 45 ข่าว แบ่งเป็นเชิงบวก 12 ข่าว เป็นกลาง 20 ข่าว และเชิงลบ 13 ข่าว คะแนนผลกระทบสุทธิอยู่ที่ 1.6 ซึ่งจัดอยู่ในระดับเป็นกลางต่อธุรกิจ ข่าวเชิงบวกที่สำคัญที่สุดคือ \"[EN] Why “Generative AI Is Just SaaS” Is Wrong - Substack\" ข่าวที่ต้องเฝ้าระวังมากที่สุดคือ \"[EN] Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St\" พบความเคลื่อนไหวของคู่แข่ง 6 รายการ ควรติดตามใกล้ชิด หมายเหตุ: บทวิเคราะห์นี้สร้างโดยระบบกฎอัตโนมัติเนื่องจากไม่สามารถเรียกใช้ AI ได้",
+    "overallSentiment": "neutral",
+    "netImpactScore": 1.56,
+    "urgencyLevel": "high",
+    "opportunitySignals": [
+      {
+        "title": "[EN] Why “Generative AI Is Just SaaS” Is Wrong - Substack",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "b3338e45c0c3036d"
+        ]
+      },
+      {
+        "title": "[EN] How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra - Livemint",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "77cb772212370622"
+        ]
+      },
+      {
+        "title": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) - bangkokbiznews",
+        "detail": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "c91c3fc44763f3b1"
+        ]
+      }
+    ],
+    "riskSignals": [
+      {
+        "title": "[EN] Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St",
+        "detail": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "ba6b607030260e45"
+        ]
+      },
+      {
+        "title": "[EN] AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? - Yahoo Finance",
+        "detail": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "3413eb2f342d1425"
+        ]
+      },
+      {
+        "title": "[EN] Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% - FourWeekMBA",
+        "detail": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "02e1fc0885289039"
+        ]
+      }
+    ],
+    "actionsToday": [
+      {
+        "action": "ประเมินผลกระทบจากข่าว: [EN] Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St",
+        "owner": "Founder & Strategy",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "ba6b607030260e45"
+        ]
+      },
+      {
+        "action": "ประเมินผลกระทบจากข่าว: [EN] AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? - Yahoo Finance",
+        "owner": "Founder & Strategy",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด",
+        "relatedNewsIds": [
+          "3413eb2f342d1425"
+        ]
+      }
+    ],
+    "actionsWithin7Days": [
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: [EN] Why “Generative AI Is Just SaaS” Is Wrong - Substack",
+        "owner": "Sales & GTM",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "b3338e45c0c3036d"
+        ]
+      },
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: [EN] How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra - Livemint",
+        "owner": "Sales & GTM",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น",
+        "relatedNewsIds": [
+          "77cb772212370622"
+        ]
+      }
+    ],
+    "actionsToMonitor": [
+      {
+        "action": "ติดตามความเคลื่อนไหวของ Salesforce",
+        "owner": "Partnerships & BD",
+        "priority": "medium",
+        "deadline": "monitor",
+        "reason": "ความเคลื่อนไหวของคู่แข่งอาจกระทบส่วนแบ่งตลาด",
+        "relatedNewsIds": [
+          "ba6b607030260e45"
+        ]
+      },
+      {
+        "action": "ติดตามความเคลื่อนไหวของ Salesforce",
+        "owner": "Partnerships & BD",
+        "priority": "medium",
+        "deadline": "monitor",
+        "reason": "ความเคลื่อนไหวของคู่แข่งอาจกระทบส่วนแบ่งตลาด",
+        "relatedNewsIds": [
+          "3413eb2f342d1425"
+        ]
+      }
+    ],
+    "okrAssessment": {
+      "O1": "สัญญาณวันนี้ยังไม่ชี้ชัดต่อเป้าหมายพิสูจน์ผลและเพิ่มรายได้ภายใน Air4",
+      "O2": "ข่าวที่เกี่ยวกับการขยายเป็น vertical SaaS ภายนอกมี 45 รายการ",
+      "benefitingChannels": [
+        "SAAS"
+      ],
+      "atRiskChannels": [
+        "SAAS"
+      ],
+      "prioritisationNote": "ควรตรวจสอบด้วย AI Analysis เพื่อความแม่นยำ"
+    },
+    "ceoQuestions": [
+      "ข่าววันนี้มีรายการใดที่ควรเปลี่ยนลำดับความสำคัญของ roadmap หรือ GTM หรือไม่",
+      "มีคู่แข่งหรือแพลตฟอร์มใหญ่รายใดที่กำลังส่งสัญญาณเข้าตลาด CRM/AI ที่ต้องจับตา"
+    ]
+  },
+  "items": [
+    {
+      "title": "Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDlXYUl0dzhWTnp0YmFqbEFraFJaZWR6NU83a01XVy1DZ2FvUnduTkVMRUp1ZFUwMnZoZ3FmMFJITktTWWNzWnlmNmxzX3QzMklNYkV2UGw0dXFKTkJCd29VQ2xwVkJla2cxTVJnR3ZFZnNiMU9UcVlwQndlaHdsVVRka0R2Y0tDZmo5QmFlUUpLcS1jWlJYakpscS1oU1B2ejM1cEpFRUt1QVpYa194Nmplc2YySXBhdXdmOFJKMl8yNTNr?oc=5",
+      "snippet": "Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? Simply Wall St",
+      "publishedAt": "2026-12-28T02:06:53.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Simply Wall St",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ba6b607030260e45",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDlXYUl0dzhWTnp0YmFqbEFraFJaZWR6NU83a01XVy1DZ2FvUnduTkVMRUp1ZFUwMnZoZ3FmMFJITktTWWNzWnlmNmxzX3QzMklNYkV2UGw0dXFKTkJCd29VQ2xwVkJla2cxTVJnR3ZFZnNiMU9UcVlwQndlaHdsVVRka0R2Y0tDZmo5QmFlUUpLcS1jWlJYakpscS1oU1B2ejM1cEpFRUt1QVpYa194Nmplc2YySXBhdXdmOFJKMl8yNTNr",
+      "contentHash": "8d5b5d459207626c79772362",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 31,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St",
+      "shortSummaryTh": "Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? Simply Wall St",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDlXYUl0dzhWTnp0YmFqbEFraFJaZWR6NU83a01XVy1DZ2FvUnduTkVMRUp1ZFUwMnZoZ3FmMFJITktTWWNzWnlmNmxzX3QzMklNYkV2UGw0dXFKTkJCd29VQ2xwVkJla2cxTVJnR3ZFZnNiMU9UcVlwQndlaHdsVVRka0R2Y0tDZmo5QmFlUUpLcS1jWlJYakpscS1oU1B2ejM1cEpFRUt1QVpYa194Nmplc2YySXBhdXdmOFJKMl8yNTNr",
+      "titleOriginal": "Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? - Simply Wall St",
+      "originalSnippet": "Why Is Salesforce (CRM) Paying $3.6 Billion To Change Software Pricing? Simply Wall St"
+    },
+    {
+      "title": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlV3RDRXbUVZdERtN3VNU3B4WFN4ci1HYnJ1cWxJY0NPNTFfcXRUM1NqZDlXQ3JKRHhIeURGWnA1T3l5Z1ljeE1TcXRTbng0OEphczJUeUNwT25rQmoxSW8zNjJsajZIRkJOMFY0RTZTY19FUkdLUU5YUGdORkZ2QzNwSDhEcGJZXzdGdlpSczNYRWtHa2ZGT3E3ZG5xc0JWYUFKdA?oc=5",
+      "snippet": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? Yahoo Finance",
+      "publishedAt": "2026-12-26T17:00:02.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Yahoo Finance",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "3413eb2f342d1425",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlV3RDRXbUVZdERtN3VNU3B4WFN4ci1HYnJ1cWxJY0NPNTFfcXRUM1NqZDlXQ3JKRHhIeURGWnA1T3l5Z1ljeE1TcXRTbng0OEphczJUeUNwT25rQmoxSW8zNjJsajZIRkJOMFY0RTZTY19FUkdLUU5YUGdORkZ2QzNwSDhEcGJZXzdGdlpSczNYRWtHa2ZGT3E3ZG5xc0JWYUFKdA",
+      "contentHash": "5a75d628b954ecc7a831a7f1",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 31,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? - Yahoo Finance",
+      "shortSummaryTh": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? Yahoo Finance",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlV3RDRXbUVZdERtN3VNU3B4WFN4ci1HYnJ1cWxJY0NPNTFfcXRUM1NqZDlXQ3JKRHhIeURGWnA1T3l5Z1ljeE1TcXRTbng0OEphczJUeUNwT25rQmoxSW8zNjJsajZIRkJOMFY0RTZTY19FUkdLUU5YUGdORkZ2QzNwSDhEcGJZXzdGdlpSczNYRWtHa2ZGT3E3ZG5xc0JWYUFKdA",
+      "titleOriginal": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? - Yahoo Finance",
+      "originalSnippet": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy? Yahoo Finance"
+    },
+    {
+      "title": "Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% - FourWeekMBA",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EU0Qydl9EVVlLM1lJWjlwRnlkZ1dvU01vcktKc1lVV2hSOW9tQ1llMDJnWUM3SUo1aVFDSDJRcmRLN2dXaGtxUi1NZmxXRjNKdnhoX0NKeHo1VWRLWjUtWGkyVmx0Z3JoZWN4cTNsLW9KSjJPckZ3?oc=5",
+      "snippet": "Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% FourWeekMBA",
+      "publishedAt": "2026-12-26T08:49:34.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "FourWeekMBA",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "02e1fc0885289039",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EU0Qydl9EVVlLM1lJWjlwRnlkZ1dvU01vcktKc1lVV2hSOW9tQ1llMDJnWUM3SUo1aVFDSDJRcmRLN2dXaGtxUi1NZmxXRjNKdnhoX0NKeHo1VWRLWjUtWGkyVmx0Z3JoZWN4cTNsLW9KSjJPckZ3",
+      "contentHash": "c73578946bcdaa183caca312",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 31,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% - FourWeekMBA",
+      "shortSummaryTh": "Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% FourWeekMBA",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 100,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EU0Qydl9EVVlLM1lJWjlwRnlkZ1dvU01vcktKc1lVV2hSOW9tQ1llMDJnWUM3SUo1aVFDSDJRcmRLN2dXaGtxUi1NZmxXRjNKdnhoX0NKeHo1VWRLWjUtWGkyVmx0Z3JoZWN4cTNsLW9KSjJPckZ3",
+      "titleOriginal": "Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% - FourWeekMBA",
+      "originalSnippet": "Salesforce Stock (CRM) Is Down 40.9% in 2026; Software, 0.8% FourWeekMBA"
+    },
+    {
+      "title": "Why “Generative AI Is Just SaaS” Is Wrong - Substack",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jcGo2MWhHVGRKSXB4Q3pHSERHcmJOODJlaTNtRFhmRkUzU2JrNHU4dGRyLXJ6Q0NIRW9FeGNvR3R2TDkySzNEZWlhUVdWeXNya2F3RksxMmFHQ09TRHQtTi1pR1Y5YmhFcWc3c1oxZ0REOWFG?oc=5",
+      "snippet": "Why “Generative AI Is Just SaaS” Is Wrong Substack",
+      "publishedAt": "2026-12-27T10:04:57.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Substack",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "b3338e45c0c3036d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jcGo2MWhHVGRKSXB4Q3pHSERHcmJOODJlaTNtRFhmRkUzU2JrNHU4dGRyLXJ6Q0NIRW9FeGNvR3R2TDkySzNEZWlhUVdWeXNya2F3RksxMmFHQ09TRHQtTi1pR1Y5YmhFcWc3c1oxZ0REOWFG",
+      "contentHash": "fa4510d15ea376e7fa5780d6",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 26,
+      "matchedCategories": [
+        "AI_TECH",
+        "SAAS_CLOUD"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Why “Generative AI Is Just SaaS” Is Wrong - Substack",
+      "shortSummaryTh": "Why “Generative AI Is Just SaaS” Is Wrong Substack",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 93,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jcGo2MWhHVGRKSXB4Q3pHSERHcmJOODJlaTNtRFhmRkUzU2JrNHU4dGRyLXJ6Q0NIRW9FeGNvR3R2TDkySzNEZWlhUVdWeXNya2F3RksxMmFHQ09TRHQtTi1pR1Y5YmhFcWc3c1oxZ0REOWFG",
+      "titleOriginal": "Why “Generative AI Is Just SaaS” Is Wrong - Substack",
+      "originalSnippet": "Why “Generative AI Is Just SaaS” Is Wrong Substack"
+    },
+    {
+      "title": "How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVI4bFNCbHJTYWtEcXRxQUlkS2J2a1pWNmNuMWtfb20zaHYwWUxlRW5Uem1PRXZ3RHQtbXhUczFRWHdJeHFnWFVNVjVEeTNCeDlQc2NuanVMNmZvV1lZYWZjZEVjMDBZTmdlQXJGdDZmWkVHaVNKVjhXbFplTnVVUFBwN3N3Q0Y3STVBTWN6TDFJYlZQcXJ6S1BSZGpqMW5Ea2YxT2V5WXlyZHZWclVmY3RIeXN0ZXFlaFdJRWRCdUp0SnNxZTRWazRrZEtUdS1FdHU0WHduQ1lDUdIB3wFBVV95cUxPbnJ0TTJkNXJJcjB1VzRKWUs1WDI0T1lCamtHd0tKSVlNbFVCQ0RwNVg1TW1ROHlEbWZVM3QzN0pkUzc0M3NYelZkSTJFVk5JQV93S2ZkWHpaLUV0LVc2MkNoa2dkRDZtV2dlb2tUS2Z0V2JBSDkzZlBaUVZyejZpUnNjNE83XzZmcWxSMGZVTS1Jb0hESUdZUkpDdGxHb0kxSzk0NXhxN3poX2JyZ3ZNWnVzWmpNSlBnd3hWSThqRkstT3ItR2lkd3VVNmhXNS05RnI5MHU0ZkItMENERXFn?oc=5",
+      "snippet": "How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra Livemint",
+      "publishedAt": "2026-12-28T06:29:50.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Livemint",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "77cb772212370622",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVI4bFNCbHJTYWtEcXRxQUlkS2J2a1pWNmNuMWtfb20zaHYwWUxlRW5Uem1PRXZ3RHQtbXhUczFRWHdJeHFnWFVNVjVEeTNCeDlQc2NuanVMNmZvV1lZYWZjZEVjMDBZTmdlQXJGdDZmWkVHaVNKVjhXbFplTnVVUFBwN3N3Q0Y3STVBTWN6TDFJYlZQcXJ6S1BSZGpqMW5Ea2YxT2V5WXlyZHZWclVmY3RIeXN0ZXFlaFdJRWRCdUp0SnNxZTRWazRrZEtUdS1FdHU0WHduQ1lDUdIB3wFBVV95cUxPbnJ0TTJkNXJJcjB1VzRKWUs1WDI0T1lCamtHd0tKSVlNbFVCQ0RwNVg1TW1ROHlEbWZVM3QzN0pkUzc0M3NYelZkSTJFVk5JQV93S2ZkWHpaLUV0LVc2MkNoa2dkRDZtV2dlb2tUS2Z0V2JBSDkzZlBaUVZyejZpUnNjNE83XzZmcWxSMGZVTS1Jb0hESUdZUkpDdGxHb0kxSzk0NXhxN3poX2JyZ3ZNWnVzWmpNSlBnd3hWSThqRkstT3ItR2lkd3VVNmhXNS05RnI5MHU0ZkItMENERXFn",
+      "contentHash": "bf66209ee0687620428ccfcc",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 25,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra - Livemint",
+      "shortSummaryTh": "How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra Livemint",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 90,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVI4bFNCbHJTYWtEcXRxQUlkS2J2a1pWNmNuMWtfb20zaHYwWUxlRW5Uem1PRXZ3RHQtbXhUczFRWHdJeHFnWFVNVjVEeTNCeDlQc2NuanVMNmZvV1lZYWZjZEVjMDBZTmdlQXJGdDZmWkVHaVNKVjhXbFplTnVVUFBwN3N3Q0Y3STVBTWN6TDFJYlZQcXJ6S1BSZGpqMW5Ea2YxT2V5WXlyZHZWclVmY3RIeXN0ZXFlaFdJRWRCdUp0SnNxZTRWazRrZEtUdS1FdHU0WHduQ1lDUdIB3wFBVV95cUxPbnJ0TTJkNXJJcjB1VzRKWUs1WDI0T1lCamtHd0tKSVlNbFVCQ0RwNVg1TW1ROHlEbWZVM3QzN0pkUzc0M3NYelZkSTJFVk5JQV93S2ZkWHpaLUV0LVc2MkNoa2dkRDZtV2dlb2tUS2Z0V2JBSDkzZlBaUVZyejZpUnNjNE83XzZmcWxSMGZVTS1Jb0hESUdZUkpDdGxHb0kxSzk0NXhxN3poX2JyZ3ZNWnVzWmpNSlBnd3hWSThqRkstT3ItR2lkd3VVNmhXNS05RnI5MHU0ZkItMENERXFn",
+      "titleOriginal": "How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra - Livemint",
+      "originalSnippet": "How Agentic AI Is Rewiring India’s Supply Chain Backbone | Ritu Narang, CONCOR | Mint Techcetra Livemint"
+    },
+    {
+      "title": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) - bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBISDJzNnlTZU1XTTRKTDZsMTVYWVZGejhVeGxEOTZaQnRjZUJlMXl1T2RwSktpR1Z3UDN5TkZweUxhb3FPU0V5WmdSUGZMcWItSWZnOUVDeHZndw?oc=5",
+      "snippet": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) bangkokbiznews",
+      "publishedAt": "2026-12-28T01:15:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "bangkokbiznews",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c91c3fc44763f3b1",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBISDJzNnlTZU1XTTRKTDZsMTVYWVZGejhVeGxEOTZaQnRjZUJlMXl1T2RwSktpR1Z3UDN5TkZweUxhb3FPU0V5WmdSUGZMcWItSWZnOUVDeHZndw",
+      "contentHash": "050d89f691fe7790efc3066d",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) - bangkokbiznews",
+      "shortSummaryTh": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) bangkokbiznews",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBISDJzNnlTZU1XTTRKTDZsMTVYWVZGejhVeGxEOTZaQnRjZUJlMXl1T2RwSktpR1Z3UDN5TkZweUxhb3FPU0V5WmdSUGZMcWItSWZnOUVDeHZndw",
+      "titleOriginal": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) - bangkokbiznews",
+      "originalSnippet": "Agentic AI เก่งแค่ไหน ก็ต้องอยู่ในกรอบ (Governing Agentic AI) bangkokbiznews"
+    },
+    {
+      "title": "FEATURE - A Comparative Analysis of Public Library Generative AI Policies - Information Today, Inc.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWhMWXh0XzF3WU5rRDRUUUc1VWlBN20wUGhkbExhRGxTRDhhQm1iQ3BDY1dfTENaX25xUDU2aVVyT0RNLXAtcDJEaVlWc2RaX3oxV1lsZm9MZ3FjdDRIMzBncjBvOGNhbnJHSVhldDhnbkQ5MEwxN0prWmNQWEZ5WmhfZ1RzZ013TkVsNVpfckEzbFBUZFYtLTZ1UG8wY3cwekVjMzlVWEJUTV9PWmYtODFWOTk?oc=5",
+      "snippet": "FEATURE - A Comparative Analysis of Public Library Generative AI Policies Information Today, Inc.",
+      "publishedAt": "2026-12-27T11:10:37.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Information Today, Inc.",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "729c7f29ffd29400",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWhMWXh0XzF3WU5rRDRUUUc1VWlBN20wUGhkbExhRGxTRDhhQm1iQ3BDY1dfTENaX25xUDU2aVVyT0RNLXAtcDJEaVlWc2RaX3oxV1lsZm9MZ3FjdDRIMzBncjBvOGNhbnJHSVhldDhnbkQ5MEwxN0prWmNQWEZ5WmhfZ1RzZ013TkVsNVpfckEzbFBUZFYtLTZ1UG8wY3cwekVjMzlVWEJUTV9PWmYtODFWOTk",
+      "contentHash": "63e8669fe7b49bc6d13eafed",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] FEATURE - A Comparative Analysis of Public Library Generative AI Policies - Information Today, Inc.",
+      "shortSummaryTh": "FEATURE - A Comparative Analysis of Public Library Generative AI Policies Information Today, Inc.",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWhMWXh0XzF3WU5rRDRUUUc1VWlBN20wUGhkbExhRGxTRDhhQm1iQ3BDY1dfTENaX25xUDU2aVVyT0RNLXAtcDJEaVlWc2RaX3oxV1lsZm9MZ3FjdDRIMzBncjBvOGNhbnJHSVhldDhnbkQ5MEwxN0prWmNQWEZ5WmhfZ1RzZ013TkVsNVpfckEzbFBUZFYtLTZ1UG8wY3cwekVjMzlVWEJUTV9PWmYtODFWOTk",
+      "titleOriginal": "FEATURE - A Comparative Analysis of Public Library Generative AI Policies - Information Today, Inc.",
+      "originalSnippet": "FEATURE - A Comparative Analysis of Public Library Generative AI Policies Information Today, Inc."
+    },
+    {
+      "title": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI - Cisco Blogs",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMFVsenlZUGVxNHBKcG9KWE44TGxOUVRaeTF2T0lVRU8xNkNpb3UtNXBLbjA5cldHLS15dGluaGFfREZmMWFYWDhPbk9yQWJha3YzQzFMSnppRDNPUnowM1RHaGZROGxrQk5GNnhjZWw?oc=5",
+      "snippet": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI Cisco Blogs",
+      "publishedAt": "2026-12-26T16:30:24.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Cisco Blogs",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "97733ec486ab15f8",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMFVsenlZUGVxNHBKcG9KWE44TGxOUVRaeTF2T0lVRU8xNkNpb3UtNXBLbjA5cldHLS15dGluaGFfREZmMWFYWDhPbk9yQWJha3YzQzFMSnppRDNPUnowM1RHaGZROGxrQk5GNnhjZWw",
+      "contentHash": "04ce8ce95ebc9c6ab209d7a2",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI - Cisco Blogs",
+      "shortSummaryTh": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI Cisco Blogs",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMFVsenlZUGVxNHBKcG9KWE44TGxOUVRaeTF2T0lVRU8xNkNpb3UtNXBLbjA5cldHLS15dGluaGFfREZmMWFYWDhPbk9yQWJha3YzQzFMSnppRDNPUnowM1RHaGZROGxrQk5GNnhjZWw",
+      "titleOriginal": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI - Cisco Blogs",
+      "originalSnippet": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI Cisco Blogs"
+    },
+    {
+      "title": "Generative AI tests the boundaries of trade secret law - Daily Journal",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZRT0xLZjZVejhCX1h3Nm1nVlJ6a1Bsam82cFZlcDBJSUNELTB6bmpwRjBheUc3U0ZSR1NPSWZRS1NJMzI2Wms2bHdDZWFIMlhfMVQ2czR1c3RhM2syR01SMk5KaDh4MTVpNWJSOUgzQ1gtSzZDcFQ3OTJtQUZEaThWY3BGcm9vY0pacVRCYS1EUDQ3NFExaVZmSS1sTUE?oc=5",
+      "snippet": "Generative AI tests the boundaries of trade secret law Daily Journal",
+      "publishedAt": "2026-12-26T07:41:44.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Daily Journal",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "254e66c1b3b81add",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZRT0xLZjZVejhCX1h3Nm1nVlJ6a1Bsam82cFZlcDBJSUNELTB6bmpwRjBheUc3U0ZSR1NPSWZRS1NJMzI2Wms2bHdDZWFIMlhfMVQ2czR1c3RhM2syR01SMk5KaDh4MTVpNWJSOUgzQ1gtSzZDcFQ3OTJtQUZEaThWY3BGcm9vY0pacVRCYS1EUDQ3NFExaVZmSS1sTUE",
+      "contentHash": "65f8d02341d9ae808118da54",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Generative AI tests the boundaries of trade secret law - Daily Journal",
+      "shortSummaryTh": "Generative AI tests the boundaries of trade secret law Daily Journal",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZRT0xLZjZVejhCX1h3Nm1nVlJ6a1Bsam82cFZlcDBJSUNELTB6bmpwRjBheUc3U0ZSR1NPSWZRS1NJMzI2Wms2bHdDZWFIMlhfMVQ2czR1c3RhM2syR01SMk5KaDh4MTVpNWJSOUgzQ1gtSzZDcFQ3OTJtQUZEaThWY3BGcm9vY0pacVRCYS1EUDQ3NFExaVZmSS1sTUE",
+      "titleOriginal": "Generative AI tests the boundaries of trade secret law - Daily Journal",
+      "originalSnippet": "Generative AI tests the boundaries of trade secret law Daily Journal"
+    },
+    {
+      "title": "South Korea advises that agentic AI limit data access under new privacy guidance - MLex",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1Rob21YdWl0Mmc5OTBqbWh5NmR6WVVTRFFFNEVQOFo2N0ZZbzVmWjQtWFgxM1hFLXdpajZlT3RBcVBfYlp6dzZBc2hLRHRyUTZPVVBaSThHcWhEbjFTOVBHWmdWLU03MEdIamM4NWs4LWZmd2tSSzByTUJlYXBEcTlpWFl1Y3BXUzVBdjk4YXpvVy01VHZ6OU1FcnNncGw5ZkxYQ2Q3UEM1Rmo1TE1RdlhTQ1VtYjNBYy0xbWxMSW9TQ3lOVE5qcnVHOTlOdndsV1hhaEZVc1gweF9lOFHSAVpBVV95cUxPdGMyUkZJeUxjNTlhQUFuNG1vTzFobzE1Qzh2Y3Y4MXp1Mk1RSEJzSGVoRUZjQ2xVeWd3Q3lvbkhGYnN4RmxhVE9JTS03cXFlcXRXYXJaQ1Q1Wmc?oc=5",
+      "snippet": "South Korea advises that agentic AI limit data access under new privacy guidance MLex",
+      "publishedAt": "2026-12-28T06:59:52.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "MLex",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "95bf8d9495bb246f",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1Rob21YdWl0Mmc5OTBqbWh5NmR6WVVTRFFFNEVQOFo2N0ZZbzVmWjQtWFgxM1hFLXdpajZlT3RBcVBfYlp6dzZBc2hLRHRyUTZPVVBaSThHcWhEbjFTOVBHWmdWLU03MEdIamM4NWs4LWZmd2tSSzByTUJlYXBEcTlpWFl1Y3BXUzVBdjk4YXpvVy01VHZ6OU1FcnNncGw5ZkxYQ2Q3UEM1Rmo1TE1RdlhTQ1VtYjNBYy0xbWxMSW9TQ3lOVE5qcnVHOTlOdndsV1hhaEZVc1gweF9lOFHSAVpBVV95cUxPdGMyUkZJeUxjNTlhQUFuNG1vTzFobzE1Qzh2Y3Y4MXp1Mk1RSEJzSGVoRUZjQ2xVeWd3Q3lvbkhGYnN4RmxhVE9JTS03cXFlcXRXYXJaQ1Q1Wmc",
+      "contentHash": "84988243167dab597a03b64b",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "c8f92b8f8eb1f148",
+      "relatedCoverage": [
+        {
+          "sourceName": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3d3SDR5ZDRiVlB2NjY0U3NZUGNrVFQyanF3YXBjdEF2VzdyWTVldzNHR3dKVEluWEYxdGEzby1FUmc5bU1FQjNUMTkwYlM5TzkwYndvaFU3NzZkVXhQX20xdG5YeU43aGdJNnk1WGpqS3Ridng4d2tQbWs3Q1djYWVLM2o",
+          "tier": 2
+        }
+      ],
+      "titleTh": "[EN] South Korea advises that agentic AI limit data access under new privacy guidance - MLex",
+      "shortSummaryTh": "South Korea advises that agentic AI limit data access under new privacy guidance MLex",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU1Rob21YdWl0Mmc5OTBqbWh5NmR6WVVTRFFFNEVQOFo2N0ZZbzVmWjQtWFgxM1hFLXdpajZlT3RBcVBfYlp6dzZBc2hLRHRyUTZPVVBaSThHcWhEbjFTOVBHWmdWLU03MEdIamM4NWs4LWZmd2tSSzByTUJlYXBEcTlpWFl1Y3BXUzVBdjk4YXpvVy01VHZ6OU1FcnNncGw5ZkxYQ2Q3UEM1Rmo1TE1RdlhTQ1VtYjNBYy0xbWxMSW9TQ3lOVE5qcnVHOTlOdndsV1hhaEZVc1gweF9lOFHSAVpBVV95cUxPdGMyUkZJeUxjNTlhQUFuNG1vTzFobzE1Qzh2Y3Y4MXp1Mk1RSEJzSGVoRUZjQ2xVeWd3Q3lvbkhGYnN4RmxhVE9JTS03cXFlcXRXYXJaQ1Q1Wmc",
+      "titleOriginal": "South Korea advises that agentic AI limit data access under new privacy guidance - MLex",
+      "originalSnippet": "South Korea advises that agentic AI limit data access under new privacy guidance MLex"
+    },
+    {
+      "title": "Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 - SammyGuru",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HWTdJTzdzc3hHMTZZTlNheThzQ00zMGJsMGtsWk4zN05xcFlVcm94aGQtUlk3ajNmdmt0OFljOTFXWjE2cV84WmRYSC1YLXdoNklPNEZTZ3BlRnVlRUdGYWJrOUZWVXkxOUxTU0UycFVBdw?oc=5",
+      "snippet": "Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 SammyGuru",
+      "publishedAt": "2026-12-28T07:01:44.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "SammyGuru",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "5366fa34026385a3",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HWTdJTzdzc3hHMTZZTlNheThzQ00zMGJsMGtsWk4zN05xcFlVcm94aGQtUlk3ajNmdmt0OFljOTFXWjE2cV84WmRYSC1YLXdoNklPNEZTZ3BlRnVlRUdGYWJrOUZWVXkxOUxTU0UycFVBdw",
+      "contentHash": "a25141eb5395d2df5c066ff4",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 - SammyGuru",
+      "shortSummaryTh": "Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 SammyGuru",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HWTdJTzdzc3hHMTZZTlNheThzQ00zMGJsMGtsWk4zN05xcFlVcm94aGQtUlk3ajNmdmt0OFljOTFXWjE2cV84WmRYSC1YLXdoNklPNEZTZ3BlRnVlRUdGYWJrOUZWVXkxOUxTU0UycFVBdw",
+      "titleOriginal": "Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 - SammyGuru",
+      "originalSnippet": "Samsung Hints at Agentic AI as TV’s Next Big Step Ahead of CES 2027 SammyGuru"
+    },
+    {
+      "title": "Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap - futurumgroup.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjBiWVZfaW5MQTYwNkppdDRMQWtZenhzaDcyLWlkY2tJa29mQTV5OVZBN3NOOVJfc1hXdkc1Vm02a1UyNGV2MEdqcUFIXzlSOHd5QVBoakZEVzVwTHpWTHlYVkZVNEZCOXZGdlhLcWhuYk5DejBTSV8yNWZ4WnRyM21WTlF1ZENVeVI2NVJXT0xNQ3lRMXZIWGpuQWp6QQ?oc=5",
+      "snippet": "Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap futurumgroup.com",
+      "publishedAt": "2026-12-27T12:09:43.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "futurumgroup.com",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "842f8925fff718ec",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjBiWVZfaW5MQTYwNkppdDRMQWtZenhzaDcyLWlkY2tJa29mQTV5OVZBN3NOOVJfc1hXdkc1Vm02a1UyNGV2MEdqcUFIXzlSOHd5QVBoakZEVzVwTHpWTHlYVkZVNEZCOXZGdlhLcWhuYk5DejBTSV8yNWZ4WnRyM21WTlF1ZENVeVI2NVJXT0xNQ3lRMXZIWGpuQWp6QQ",
+      "contentHash": "2e58e3808e35ed81ee068a77",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap - futurumgroup.com",
+      "shortSummaryTh": "Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap futurumgroup.com",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjBiWVZfaW5MQTYwNkppdDRMQWtZenhzaDcyLWlkY2tJa29mQTV5OVZBN3NOOVJfc1hXdkc1Vm02a1UyNGV2MEdqcUFIXzlSOHd5QVBoakZEVzVwTHpWTHlYVkZVNEZCOXZGdlhLcWhuYk5DejBTSV8yNWZ4WnRyM21WTlF1ZENVeVI2NVJXT0xNQ3lRMXZIWGpuQWp6QQ",
+      "titleOriginal": "Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap - futurumgroup.com",
+      "originalSnippet": "Ant Group's Ling-3.3-flash: Open-Source Agentic AI Closes the Gap futurumgroup.com"
+    },
+    {
+      "title": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely - The National",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHliSzh4UTUzVjZ5VTBKWE1WNDFOOE9nV281MGMweEg2WW5OcXZvUmZCLUhMZVRfWnl4QTN2eHFEMUtmWXV0Q0VSWk03d0hqcWw0dzh4TjNCcWE3Zmcya08tekJmd1RzYzZONDFrRjd1OG1WYmdpeGhnWFN3NGtsc0xLM3pHVllFSk9CQzQzckpOTVp6MkhQcnN3eG1obUdUaklRN29fV2h4MDZpcEJxdlBDMmNXY2FURFJKZGxVVGozVUJ2ZUZQZ2Y2NlhrZ3hmOFhYY3h5alFOWnNU?oc=5",
+      "snippet": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely The National",
+      "publishedAt": "2026-12-28T04:35:36.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "The National",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "d6d9ab5361f5e8f4",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHliSzh4UTUzVjZ5VTBKWE1WNDFOOE9nV281MGMweEg2WW5OcXZvUmZCLUhMZVRfWnl4QTN2eHFEMUtmWXV0Q0VSWk03d0hqcWw0dzh4TjNCcWE3Zmcya08tekJmd1RzYzZONDFrRjd1OG1WYmdpeGhnWFN3NGtsc0xLM3pHVllFSk9CQzQzckpOTVp6MkhQcnN3eG1obUdUaklRN29fV2h4MDZpcEJxdlBDMmNXY2FURFJKZGxVVGozVUJ2ZUZQZ2Y2NlhrZ3hmOFhYY3h5alFOWnNU",
+      "contentHash": "89240080ef50421845839d6b",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely - The National",
+      "shortSummaryTh": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely The National",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHliSzh4UTUzVjZ5VTBKWE1WNDFOOE9nV281MGMweEg2WW5OcXZvUmZCLUhMZVRfWnl4QTN2eHFEMUtmWXV0Q0VSWk03d0hqcWw0dzh4TjNCcWE3Zmcya08tekJmd1RzYzZONDFrRjd1OG1WYmdpeGhnWFN3NGtsc0xLM3pHVllFSk9CQzQzckpOTVp6MkhQcnN3eG1obUdUaklRN29fV2h4MDZpcEJxdlBDMmNXY2FURFJKZGxVVGozVUJ2ZUZQZ2Y2NlhrZ3hmOFhYY3h5alFOWnNU",
+      "titleOriginal": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely - The National",
+      "originalSnippet": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely The National"
+    },
+    {
+      "title": "[Editorial] Reimagining Television in the Age of Agentic AI - samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTRGay1kcVdQSEQ3WDQ4ZnBzOWUzSmlpQmJoNEhhcE81TndFcjJwRWRhN0V5N3puZklwWXFKeEdoMnlpT2E3U0JOYlZkZ2RKejhWVFN0cThUdndrbXp3S2pGR0RISG4zbkRHTWJwNWxuellIU0t6RmtERm5YRFVGMTNkUFgtQQ?oc=5",
+      "snippet": "[Editorial] Reimagining Television in the Age of Agentic AI samsung.com",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "samsung.com",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "8197c78de9722c05",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTRGay1kcVdQSEQ3WDQ4ZnBzOWUzSmlpQmJoNEhhcE81TndFcjJwRWRhN0V5N3puZklwWXFKeEdoMnlpT2E3U0JOYlZkZ2RKejhWVFN0cThUdndrbXp3S2pGR0RISG4zbkRHTWJwNWxuellIU0t6RmtERm5YRFVGMTNkUFgtQQ",
+      "contentHash": "afba6c87d21af9a4e63aac48",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] [Editorial] Reimagining Television in the Age of Agentic AI - samsung.com",
+      "shortSummaryTh": "[Editorial] Reimagining Television in the Age of Agentic AI samsung.com",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "เทคโนโลยี AI ที่เป็นแกนของ SaleSync ได้รับการยอมรับมากขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTRGay1kcVdQSEQ3WDQ4ZnBzOWUzSmlpQmJoNEhhcE81TndFcjJwRWRhN0V5N3puZklwWXFKeEdoMnlpT2E3U0JOYlZkZ2RKejhWVFN0cThUdndrbXp3S2pGR0RISG4zbkRHTWJwNWxuellIU0t6RmtERm5YRFVGMTNkUFgtQQ",
+      "titleOriginal": "[Editorial] Reimagining Television in the Age of Agentic AI - samsung.com",
+      "originalSnippet": "[Editorial] Reimagining Television in the Age of Agentic AI samsung.com"
+    },
+    {
+      "title": "IBM, Salesforce see AI reckoning in 2027 - The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzhDX1NuV2hYRGJXbzFjMzkzbnR5N1FiMF82NEhUbUtHX1dQZW1lVG5lMGU5a0JObGVNdjlLcDVoWnpfVllMZWxvRHpJcjdjSVZCdmp6TnJ0TnRRRFB4ekVrM0dCaEFJUVpRSEpoeDVUTXg4RVBGZXJTSTVoUDNsQl9vWkdJUUFJT2w4OXpKZmJDRzBtbV9sOUtBVHJjUXpxaFV0clFjd0p1eUNfU2FreXkwS07SAboBQVVfeXFMUHlfNHF0VkRCcWNuSE41TFYxM1dqUWI1ZkI2MkZqaGlHNTJVdTRQdGhnRE56aUdXRGtyc241RlFmV1RrNlpjVlVqS2pDNmhxcU9fdGFickVGbHh1LUJEeTJKYjVkOU9rM2NlY2lINGlVZm9VdzFtX0toY3NuQmdtWEhBZ1ZoWWpUblZVa1Y5VlRMaXZHNWo3NWdXejhkXzRBS1RIUTFwVFZNTXJJMzZBLVc3OGpZSHU2a3p3?oc=5",
+      "snippet": "IBM, Salesforce see AI reckoning in 2027 The Manila Times",
+      "publishedAt": "2026-12-26T16:06:00.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "The Manila Times",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "96cd7b0232ed8b19",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzhDX1NuV2hYRGJXbzFjMzkzbnR5N1FiMF82NEhUbUtHX1dQZW1lVG5lMGU5a0JObGVNdjlLcDVoWnpfVllMZWxvRHpJcjdjSVZCdmp6TnJ0TnRRRFB4ekVrM0dCaEFJUVpRSEpoeDVUTXg4RVBGZXJTSTVoUDNsQl9vWkdJUUFJT2w4OXpKZmJDRzBtbV9sOUtBVHJjUXpxaFV0clFjd0p1eUNfU2FreXkwS07SAboBQVVfeXFMUHlfNHF0VkRCcWNuSE41TFYxM1dqUWI1ZkI2MkZqaGlHNTJVdTRQdGhnRE56aUdXRGtyc241RlFmV1RrNlpjVlVqS2pDNmhxcU9fdGFickVGbHh1LUJEeTJKYjVkOU9rM2NlY2lINGlVZm9VdzFtX0toY3NuQmdtWEhBZ1ZoWWpUblZVa1Y5VlRMaXZHNWo3NWdXejhkXzRBS1RIUTFwVFZNTXJJMzZBLVc3OGpZSHU2a3p3",
+      "contentHash": "0f9739b32286e2132f3a0cf9",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 17,
+      "matchedCategories": [
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "Salesforce"
+      ],
+      "matchedBrands": [
+        "Salesforce"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] IBM, Salesforce see AI reckoning in 2027 - The Manila Times",
+      "shortSummaryTh": "IBM, Salesforce see AI reckoning in 2027 The Manila Times",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 65,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "Salesforce"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (Salesforce) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: Salesforce"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzhDX1NuV2hYRGJXbzFjMzkzbnR5N1FiMF82NEhUbUtHX1dQZW1lVG5lMGU5a0JObGVNdjlLcDVoWnpfVllMZWxvRHpJcjdjSVZCdmp6TnJ0TnRRRFB4ekVrM0dCaEFJUVpRSEpoeDVUTXg4RVBGZXJTSTVoUDNsQl9vWkdJUUFJT2w4OXpKZmJDRzBtbV9sOUtBVHJjUXpxaFV0clFjd0p1eUNfU2FreXkwS07SAboBQVVfeXFMUHlfNHF0VkRCcWNuSE41TFYxM1dqUWI1ZkI2MkZqaGlHNTJVdTRQdGhnRE56aUdXRGtyc241RlFmV1RrNlpjVlVqS2pDNmhxcU9fdGFickVGbHh1LUJEeTJKYjVkOU9rM2NlY2lINGlVZm9VdzFtX0toY3NuQmdtWEhBZ1ZoWWpUblZVa1Y5VlRMaXZHNWo3NWdXejhkXzRBS1RIUTFwVFZNTXJJMzZBLVc3OGpZSHU2a3p3",
+      "titleOriginal": "IBM, Salesforce see AI reckoning in 2027 - The Manila Times",
+      "originalSnippet": "IBM, Salesforce see AI reckoning in 2027 The Manila Times"
+    },
+    {
+      "title": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQzExRmJIaUluQzF3aXVzWU9YT0ExT2tzbWNGOVhSR0JmNW81Vmo5OVA5RmNlRnFaSDVrVEJ5Q3FxcXpHREktUzNLbm9venJ2akxjY0Nnby1CWEhWVUtjREF1S0ZGeXJhZlNqV0JlNE9uYmIyUVgtUUZyalR4RFducVFVRUwtdGJnMm9pS0xScEt5UDZ4cFhlZC03X0xpNFY3aEdyVzZ1ckNkV2ZPTjZPOXBpVDZIcnk0ZE5fbnlZenBQVDVTLVRUVVlvMXdYUGtXa3ZjbDlzeE5vZFlvWUJvU3R6NTNHeUZLY0E0aTFDQzd5QQ?oc=5",
+      "snippet": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? The Globe and Mail",
+      "publishedAt": "2026-12-26T18:51:51.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "The Globe and Mail",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "2823387176900226",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQzExRmJIaUluQzF3aXVzWU9YT0ExT2tzbWNGOVhSR0JmNW81Vmo5OVA5RmNlRnFaSDVrVEJ5Q3FxcXpHREktUzNLbm9venJ2akxjY0Nnby1CWEhWVUtjREF1S0ZGeXJhZlNqV0JlNE9uYmIyUVgtUUZyalR4RFducVFVRUwtdGJnMm9pS0xScEt5UDZ4cFhlZC03X0xpNFY3aEdyVzZ1ckNkV2ZPTjZPOXBpVDZIcnk0ZE5fbnlZenBQVDVTLVRUVVlvMXdYUGtXa3ZjbDlzeE5vZFlvWUJvU3R6NTNHeUZLY0E0aTFDQzd5QQ",
+      "contentHash": "6aa60d837eacc01f2b1cb94d",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "monday.com"
+      ],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "2823387176900226",
+      "relatedCoverage": [
+        {
+          "sourceName": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW4wR3dJWTV3aFlFdWJhQThDemk1QnJreHZwNHY0cFFhR2tlOEhRTkZBMkxkTXIwTVdvbzFNN3k0UUpQVWprQWZhR0hpX2U4RFhzOWtlREcxRWY5M25LY1U2MDVkbncyYUdwaUFmd0szTE9qVWJJdV9Gam45cXVlZ0NpQWloTkxSc3IwWmpOcVlyN1d4b21pZGFFbHoxUQ",
+          "tier": 2
+        }
+      ],
+      "titleTh": "[EN] Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? - The Globe and Mail",
+      "shortSummaryTh": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? The Globe and Mail",
+      "classification": "negative",
+      "impactScore": -3,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "monday.com"
+      ],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "คู่แข่ง (monday.com) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: monday.com"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQzExRmJIaUluQzF3aXVzWU9YT0ExT2tzbWNGOVhSR0JmNW81Vmo5OVA5RmNlRnFaSDVrVEJ5Q3FxcXpHREktUzNLbm9venJ2akxjY0Nnby1CWEhWVUtjREF1S0ZGeXJhZlNqV0JlNE9uYmIyUVgtUUZyalR4RFducVFVRUwtdGJnMm9pS0xScEt5UDZ4cFhlZC03X0xpNFY3aEdyVzZ1ckNkV2ZPTjZPOXBpVDZIcnk0ZE5fbnlZenBQVDVTLVRUVVlvMXdYUGtXa3ZjbDlzeE5vZFlvWUJvU3R6NTNHeUZLY0E0aTFDQzd5QQ",
+      "titleOriginal": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? - The Globe and Mail",
+      "originalSnippet": "Monday.com vs. Okta: Which Tech Platform Is Seeing the Better Revenue Trend? The Globe and Mail"
+    },
+    {
+      "title": "Singapore healthcare data breach: Personal information of 1.1 million people exposed - Indiablooms",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJLS0pZZ2ZOWEEyQmNmZEdzY1ZKX010TGVjc2F5LUxBOENqemtQTnRUMEpDNGdBZDZiQkJEYmg5TGE1SHdXNkRUTEp1c1RpS2RMdE9HSkVZXzlWLThnRjYtbDFsSWpWRVZPY3c4SThoQUZBQUdIckhWN1REOWEyN2hpQm1Qd1E0b1hWdm01b2o1NGtxazlvankzVktHS3V6X0hCSDFMZFBvVzZzUGk4UGlVc2w2ZXlNSG95a0pWVXAzemM?oc=5",
+      "snippet": "Singapore healthcare data breach: Personal information of 1.1 million people exposed Indiablooms",
+      "publishedAt": "2026-12-27T15:31:06.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Indiablooms",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c1397e52da164a1f",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJLS0pZZ2ZOWEEyQmNmZEdzY1ZKX010TGVjc2F5LUxBOENqemtQTnRUMEpDNGdBZDZiQkJEYmg5TGE1SHdXNkRUTEp1c1RpS2RMdE9HSkVZXzlWLThnRjYtbDFsSWpWRVZPY3c4SThoQUZBQUdIckhWN1REOWEyN2hpQm1Qd1E0b1hWdm01b2o1NGtxazlvankzVktHS3V6X0hCSDFMZFBvVzZzUGk4UGlVc2w2ZXlNSG95a0pWVXAzemM",
+      "contentHash": "469a73ff3e5edd1b6d94477b",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "DATA_REGULATION",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "c1397e52da164a1f",
+      "relatedCoverage": [
+        {
+          "sourceName": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblV2X0Y2OHZCd2VMNktkWlBnRTRoUjNLYm81S2Y5YVJNZlZZUHNIZjFPelE5OEhxUGFnX0RMTHNweU1iY1VDbFYyNmlxU1BZTWV2Sjk4UXJCNzhtd1pnRXdydmlkeU9mc1A5YVNaZ1dWdjVNQkpEM25XMXJuSjIxRU1sVmtnZGpqeTdDWXhURDhmZ2JHSHk4cXFEQTVJaXlSVXlqTVdOYkxOaUpqMzJBbE5Sc9IBswFBVV95cUxOblV2X0Y2OHZCd2VMNktkWlBnRTRoUjNLYm81S2Y5YVJNZlZZUHNIZjFPelE5OEhxUGFnX0RMTHNweU1iY1VDbFYyNmlxU1BZTWV2Sjk4UXJCNzhtd1pnRXdydmlkeU9mc1A5YVNaZ1dWdjVNQkpEM25XMXJuSjIxRU1sVmtnZGpqeTdDWXhURDhmZ2JHSHk4cXFEQTVJaXlSVXlqTVdOYkxOaUpqMzJBbE5Scw",
+          "tier": 2
+        }
+      ],
+      "titleTh": "[EN] Singapore healthcare data breach: Personal information of 1.1 million people exposed - Indiablooms",
+      "shortSummaryTh": "Singapore healthcare data breach: Personal information of 1.1 million people exposed Indiablooms",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 55,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJLS0pZZ2ZOWEEyQmNmZEdzY1ZKX010TGVjc2F5LUxBOENqemtQTnRUMEpDNGdBZDZiQkJEYmg5TGE1SHdXNkRUTEp1c1RpS2RMdE9HSkVZXzlWLThnRjYtbDFsSWpWRVZPY3c4SThoQUZBQUdIckhWN1REOWEyN2hpQm1Qd1E0b1hWdm01b2o1NGtxazlvankzVktHS3V6X0hCSDFMZFBvVzZzUGk4UGlVc2w2ZXlNSG95a0pWVXAzemM",
+      "titleOriginal": "Singapore healthcare data breach: Personal information of 1.1 million people exposed - Indiablooms",
+      "originalSnippet": "Singapore healthcare data breach: Personal information of 1.1 million people exposed Indiablooms"
+    },
+    {
+      "title": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง - thestandard.co",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqbFd4TGQ0YnY5NFVVaXBscGViWHJpRmtfQUlvay11M1FYUm1fZ1dmQ3BiYzdMS0V4WmV0SVR0X0tsRHAtNC1xSVdyVFVIRDhNbUZyeXVONkVERXJlUmQ2SFFhUEtabjV1dHdkLQ?oc=5",
+      "snippet": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง thestandard.co",
+      "publishedAt": "2026-12-27T06:10:24.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "thestandard.co",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "4614a83e74326412",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqbFd4TGQ0YnY5NFVVaXBscGViWHJpRmtfQUlvay11M1FYUm1fZ1dmQ3BiYzdMS0V4WmV0SVR0X0tsRHAtNC1xSVdyVFVIRDhNbUZyeXVONkVERXJlUmQ2SFFhUEtabjV1dHdkLQ",
+      "contentHash": "59a5bd9f91889eb00ad9e4c7",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง - thestandard.co",
+      "shortSummaryTh": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง thestandard.co",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 58,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqbFd4TGQ0YnY5NFVVaXBscGViWHJpRmtfQUlvay11M1FYUm1fZ1dmQ3BiYzdMS0V4WmV0SVR0X0tsRHAtNC1xSVdyVFVIRDhNbUZyeXVONkVERXJlUmQ2SFFhUEtabjV1dHdkLQ",
+      "titleOriginal": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง - thestandard.co",
+      "originalSnippet": "ธ.ก.ส. แจงปมกระแสข่าวข้อมูลรั่วไหลบน Dark Web เร่งประสานผู้เชี่ยวชาญพิสูจน์ข้อเท็จจริง ย้ำเตือนลูกค้าระวังมิจฉาชีพแอบอ้าง thestandard.co"
+    },
+    {
+      "title": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 - bangkokbiznews",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBybWZsTnNuUjY3Z21tcnltM1hjTGNjM0NpZFNiV0piUmxOQmNXT1JoMUkzQUZuSGlwTVNCeG51T3NCdDBISDRLeTh4V0RHN0cxX09HWEhFVzB5c09p?oc=5",
+      "snippet": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 bangkokbiznews",
+      "publishedAt": "2026-12-28T03:36:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "bangkokbiznews",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "a36811469f25b1dc",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBybWZsTnNuUjY3Z21tcnltM1hjTGNjM0NpZFNiV0piUmxOQmNXT1JoMUkzQUZuSGlwTVNCeG51T3NCdDBISDRLeTh4V0RHN0cxX09HWEhFVzB5c09p",
+      "contentHash": "d146fcd9d4a1a68cd52ce8bc",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 - bangkokbiznews",
+      "shortSummaryTh": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 bangkokbiznews",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBybWZsTnNuUjY3Z21tcnltM1hjTGNjM0NpZFNiV0piUmxOQmNXT1JoMUkzQUZuSGlwTVNCeG51T3NCdDBISDRLeTh4V0RHN0cxX09HWEhFVzB5c09p",
+      "titleOriginal": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 - bangkokbiznews",
+      "originalSnippet": "กันข้อมูลรั่วไหล! สมอ. ดันมาตรฐานภัยทางไซเบอร์ IoT เร่งลุย 175 มอก. ปี 70 bangkokbiznews"
+    },
+    {
+      "title": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง - DroidSans",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96WENtVE05RERoSlEtX2I1c1V1anlxTVNycUhnVkpOTnZ6VGlzbU1ibndiUjkxQXFYVnJ2NWZDRUhXZjAzWnlreWNwbWRzc2otWFF0VTZvUjNmWlk2Y0FCM05pOGxySG9iWmNyOXpsMk05dkk?oc=5",
+      "snippet": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง DroidSans",
+      "publishedAt": "2026-12-28T03:34:51.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "DroidSans",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "3b76f00d56096101",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96WENtVE05RERoSlEtX2I1c1V1anlxTVNycUhnVkpOTnZ6VGlzbU1ibndiUjkxQXFYVnJ2NWZDRUhXZjAzWnlreWNwbWRzc2otWFF0VTZvUjNmWlk2Y0FCM05pOGxySG9iWmNyOXpsMk05dkk",
+      "contentHash": "65f8a8be8e046224e6435952",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "c878b5f44d91468a",
+      "relatedCoverage": [
+        {
+          "sourceName": "thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3X2k3N25wZXd0bXJtOWFYYkNyQmFqV0lROGR4RXYzd2w0UjhhNXg2VktiWm45eWVWWktWMDRjei1sY3hCekhqT1pqYTlQWnVNV1NPTVJR",
+          "tier": 2
+        },
+        {
+          "sourceName": "แนวหน้า",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tNkNWWUFFMHhlaUdEWjZQWGZqX1pDVk5QZWlHM0xnVGhta2xXZlhxUllqZzQwX1RKMGhpa1pkbGpFa3hpUHdyZ2RLX0ZNNGNFa2VXS1hR",
+          "tier": 2
+        }
+      ],
+      "titleTh": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง - DroidSans",
+      "shortSummaryTh": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง DroidSans",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96WENtVE05RERoSlEtX2I1c1V1anlxTVNycUhnVkpOTnZ6VGlzbU1ibndiUjkxQXFYVnJ2NWZDRUhXZjAzWnlreWNwbWRzc2otWFF0VTZvUjNmWlk2Y0FCM05pOGxySG9iWmNyOXpsMk05dkk",
+      "titleOriginal": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง - DroidSans",
+      "originalSnippet": "ธ.ก.ส. ชี้แจงปมข่าวข้อมูลรั่วไหล 112 ล้านรายการ บน Dark Web กำลังเร่งตรวจสอบข้อเท็จจริง DroidSans"
+    },
+    {
+      "title": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUlJ3S2lXajRTeHlZVHhkcldZZDZXOXg2Z3dxcnNIc01oQV9ObnZRTUFfMzVKbl9LcTJ1eEZJbE5fTGY4Qnpjdm1CQ051OXRRWmRMOTl3?oc=5",
+      "snippet": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว LINE TODAY",
+      "publishedAt": "2026-12-27T10:41:49.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "LINE TODAY",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "9ed26cef0ea920a0",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUlJ3S2lXajRTeHlZVHhkcldZZDZXOXg2Z3dxcnNIc01oQV9ObnZRTUFfMzVKbl9LcTJ1eEZJbE5fTGY4Qnpjdm1CQ051OXRRWmRMOTl3",
+      "contentHash": "2b846a950158905a113ebe23",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว - LINE TODAY",
+      "shortSummaryTh": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว LINE TODAY",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUlJ3S2lXajRTeHlZVHhkcldZZDZXOXg2Z3dxcnNIc01oQV9ObnZRTUFfMzVKbl9LcTJ1eEZJbE5fTGY4Qnpjdm1CQ051OXRRWmRMOTl3",
+      "titleOriginal": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว - LINE TODAY",
+      "originalSnippet": "ธ.ก.ส. แจงด่วน ปมข้อมูลรั่วไหล โผล่ประกาศขายบนดาร์กเว็บ | มุมข่าว LINE TODAY"
+    },
+    {
+      "title": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ - Matichon Online",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRXdTVWxGaUJtbVJ1X2xpWUpRcVFiRWdTTlp1SmZRM1l0XzNFMk05czg5NE9ULXA2NDlONmVzZmg1S2VicGtRTmZhcFNQVmNUZndaemNEdWstaFk?oc=5",
+      "snippet": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ Matichon Online",
+      "publishedAt": "2026-12-27T10:42:06.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Matichon Online",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "f1936e1a91640589",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRXdTVWxGaUJtbVJ1X2xpWUpRcVFiRWdTTlp1SmZRM1l0XzNFMk05czg5NE9ULXA2NDlONmVzZmg1S2VicGtRTmZhcFNQVmNUZndaemNEdWstaFk",
+      "contentHash": "a898b0c3eeb1358fdd2a03db",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ - Matichon Online",
+      "shortSummaryTh": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ Matichon Online",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRXdTVWxGaUJtbVJ1X2xpWUpRcVFiRWdTTlp1SmZRM1l0XzNFMk05czg5NE9ULXA2NDlONmVzZmg1S2VicGtRTmZhcFNQVmNUZndaemNEdWstaFk",
+      "titleOriginal": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ - Matichon Online",
+      "originalSnippet": "ธ.ก.ส.แจงข่าวข้อมูลรั่วไหล โผล่ดาร์กเว็บ ยันเร่งตรวจสอบระบบความปลอดภัย เตือนระวังมิจฉาชีพ Matichon Online"
+    },
+    {
+      "title": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร - ประชาชาติธุรกิจ",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZzQxLWdBSWVJZFJUTThjM2swWEowNDI4SHZKbjJaRlVwWk1xQ2k3eW45MktaRDlUb0pVR2hYeFBCeWdkT3paZXFLenhDRXJPc3B4RWlFVkF3Vmc?oc=5",
+      "snippet": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร ประชาชาติธุรกิจ",
+      "publishedAt": "2026-12-27T12:24:32.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c440ed084ea394cf",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZzQxLWdBSWVJZFJUTThjM2swWEowNDI4SHZKbjJaRlVwWk1xQ2k3eW45MktaRDlUb0pVR2hYeFBCeWdkT3paZXFLenhDRXJPc3B4RWlFVkF3Vmc",
+      "contentHash": "975de3fc943535eee1ad2931",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร - ประชาชาติธุรกิจ",
+      "shortSummaryTh": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร ประชาชาติธุรกิจ",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZzQxLWdBSWVJZFJUTThjM2swWEowNDI4SHZKbjJaRlVwWk1xQ2k3eW45MktaRDlUb0pVR2hYeFBCeWdkT3paZXFLenhDRXJPc3B4RWlFVkF3Vmc",
+      "titleOriginal": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร - ประชาชาติธุรกิจ",
+      "originalSnippet": "ธ.ก.ส. อัพเดตผลตรวจสอบข้อมูลรั่วไหล พบไม่ได้รั่วจากธนาคาร ประชาชาติธุรกิจ"
+    },
+    {
+      "title": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ - Thaiger",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WZDFiRS1MbzhrTHlyLWhDeFR3dk5fYjQ2dkpfZlpIajNQaXNWcUk2TWZvTEh6QmtCTUp4NUFUNTQyWUlXb2NjZlVzQUFzNi0w?oc=5",
+      "snippet": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ Thaiger",
+      "publishedAt": "2026-12-27T09:53:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Thaiger",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "cbb8a700f16eed0d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WZDFiRS1MbzhrTHlyLWhDeFR3dk5fYjQ2dkpfZlpIajNQaXNWcUk2TWZvTEh6QmtCTUp4NUFUNTQyWUlXb2NjZlVzQUFzNi0w",
+      "contentHash": "703b73c07f0eceddf3027a13",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "DATA_REGULATION"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ - Thaiger",
+      "shortSummaryTh": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ Thaiger",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "negative"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "เหตุข้อมูลรั่ว/บทลงโทษ = ความเสี่ยงด้านความเชื่อมั่นและ compliance"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WZDFiRS1MbzhrTHlyLWhDeFR3dk5fYjQ2dkpfZlpIajNQaXNWcUk2TWZvTEh6QmtCTUp4NUFUNTQyWUlXb2NjZlVzQUFzNi0w",
+      "titleOriginal": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ - Thaiger",
+      "originalSnippet": "ธ.ก.ส. แจงปมข้อมูลรั่วไหล ขายดาร์กเว็บ เร่งตรวจสอบระบบ ย้ำไม่ได้นิ่งนอนใจ Thaiger"
+    },
+    {
+      "title": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล - แนวหน้า",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Zc3Y0Y0t1U1NwSUhGMHhXRXR3YnlnTndkV0RGZkNPLVlrWXVwYzhmSFozTFU0b1VNWTV1QzBrWmlxMDRMNUlFS2FwekxxdTJUVmVXR0p5dw?oc=5",
+      "snippet": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล แนวหน้า",
+      "publishedAt": "2026-12-28T05:04:40.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "แนวหน้า",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "7ea8a187b8799e25",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Zc3Y0Y0t1U1NwSUhGMHhXRXR3YnlnTndkV0RGZkNPLVlrWXVwYzhmSFozTFU0b1VNWTV1QzBrWmlxMDRMNUlFS2FwekxxdTJUVmVXR0p5dw",
+      "contentHash": "d8d28ad7742b4286b2ea0784",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "THAI_DIGITAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล - แนวหน้า",
+      "shortSummaryTh": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล แนวหน้า",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 53,
+      "relevanceScore": 40,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "ตลาด SaaS/AI เติบโตหรือมีเงินลงทุนเข้า = อุปสงค์ต่อเครื่องมือเพิ่มขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Zc3Y0Y0t1U1NwSUhGMHhXRXR3YnlnTndkV0RGZkNPLVlrWXVwYzhmSFozTFU0b1VNWTV1QzBrWmlxMDRMNUlFS2FwekxxdTJUVmVXR0p5dw",
+      "titleOriginal": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล - แนวหน้า",
+      "originalSnippet": "DBDคาดธุรกิจตั้งใหม่ปี70โต2-3% ชี้ 6 ดาวรุ่งรับเทรนด์ AI-EV-เศรษฐกิจดิจิทัล แนวหน้า"
+    },
+    {
+      "title": "ลด CAC ด้วย HubSpot CRM",
+      "link": "https://www.youtube.com/watch?v=GPylhuzlW-E",
+      "snippet": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง",
+      "publishedAt": "2026-12-10T04:00:38.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Ourgreenfish",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "28e25eecb9f593ce",
+      "canonicalUrl": "https://youtube.com/watch?v=GPylhuzlW-E",
+      "contentHash": "ce00eacbe0b5b432a132d202",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": true,
+      "prefilterScore": 24,
+      "matchedCategories": [
+        "CRM_SALESTECH",
+        "PLATFORM",
+        "COMPETITOR"
+      ],
+      "matchedCompetitors": [
+        "HubSpot"
+      ],
+      "matchedBrands": [
+        "HubSpot"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ลด CAC ด้วย HubSpot CRM",
+      "shortSummaryTh": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง",
+      "classification": "neutral",
+      "impactScore": -1,
+      "confidence": 46,
+      "relevanceScore": 86,
+      "newsCategory": "COMPETITOR",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [
+        "HubSpot"
+      ],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ตลาด SaaS/AI เติบโตหรือมีเงินลงทุนเข้า = อุปสงค์ต่อเครื่องมือเพิ่มขึ้น"
+      ],
+      "negativeImpacts": [
+        "คู่แข่ง/แพลตฟอร์มใหญ่ขยับเข้าตลาด CRM/AI โดยตรง",
+        "คู่แข่ง (HubSpot) เคลื่อนไหวในตลาด"
+      ],
+      "reasoningSummary": [
+        "ตรวจพบคู่แข่ง: HubSpot",
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "immediate",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=GPylhuzlW-E",
+      "titleOriginal": "ลด CAC ด้วย HubSpot CRM",
+      "originalSnippet": "อยากได้ลูกค้าเพิ่มขึ้น ไม่จำเป็นต้องเพิ่มงบโฆษณาเสมอไป สำหรับธุรกิจ B2B การลด Customer Acquisition Cost (CAC) ... (ช่อง: Ourgreenfish) · ยอดวิว 9 ครั้ง"
+    },
+    {
+      "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "link": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+      "snippet": "Ask ChatGPT or Claude for the best app in Calendly’s category and Calendly comes up #1 in both. 10K, our AI VP of Revenue, gave it a 55 out of 100. An app needs a 70 to make 10K’s shortlist. We compared ChatGPT and Claude rankings with 10K’s grades for 812 B2B apps. 37 of... Continue Reading",
+      "publishedAt": "2026-12-26T15:00:26.000Z",
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c0d002998b3accdd",
+      "canonicalUrl": "https://saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them",
+      "contentHash": "4b2b22ef89931b9028ae27a2",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AI_TECH",
+        "PLATFORM"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] 37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "shortSummaryTh": "Ask ChatGPT or Claude for the best app in Calendly’s category and Calendly comes up #1 in both. 10K, our AI VP of Revenue, gave it a 55 out of 100. An app needs a 70 to make 10K’s shortlist. We compared ChatGPT and Claude rankings with 10K’s grades for 812 B2B apps. 37 of... Continue Reading",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 68,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them",
+      "titleOriginal": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "originalSnippet": "Ask ChatGPT or Claude for the best app in Calendly’s category and Calendly comes up #1 in both. 10K, our AI VP of Revenue, gave it a 55 out of 100. An app needs a 70 to make 10K’s shortlist. We compared ChatGPT and Claude rankings with 10K’s grades for 812 B2B apps. 37 of... Continue Reading"
+    },
+    {
+      "title": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "link": "https://www.youtube.com/watch?v=yXqQlu23W7g",
+      "snippet": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง",
+      "publishedAt": "2026-11-30T10:10:17.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Vanuko",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "70d6040def5ce721",
+      "canonicalUrl": "https://youtube.com/watch?v=yXqQlu23W7g",
+      "contentHash": "bc6450343345b1eed7d4b569",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 17,
+      "matchedCategories": [
+        "AI_TECH",
+        "SAAS_CLOUD"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "shortSummaryTh": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 65,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=yXqQlu23W7g",
+      "titleOriginal": "Vanuko #saas #crypto #xero #business #businessoperations #sme #automation",
+      "originalSnippet": "What's the biggest bottleneck in your current tech projects? Most companies don't struggle because they lack developers—they ... (ช่อง: Vanuko) · ยอดวิว 1 ครั้ง"
+    },
+    {
+      "title": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vbmZFUm9EZDdCckpKN1dqV2R5S0N1TmVTNWpsRENMSkdNWEJ1ZUQxVTk5SE5PaDJqeDNXdHRYMkdSRi1TZV9tNkYxN0NqaERyMnliR2NKY1U3RU3SAWBBVV95cUxNU0xzaTAzYWdrd2Q1ei1tZnpfTXlFaHpMVE1lSFFXOVA4dHRyZTA2dlRkX1BwVXU2N2U0SWhVYUFkbXg0ZENsTExsUGM3bER3endDV3N0TVpUaXdoMXJuU3k?oc=5",
+      "snippet": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ BBC",
+      "publishedAt": "2026-12-28T04:51:12.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "BBC",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "0861531999730aeb",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vbmZFUm9EZDdCckpKN1dqV2R5S0N1TmVTNWpsRENMSkdNWEJ1ZUQxVTk5SE5PaDJqeDNXdHRYMkdSRi1TZV9tNkYxN0NqaERyMnliR2NKY1U3RU3SAWBBVV95cUxNU0xzaTAzYWdrd2Q1ei1tZnpfTXlFaHpMVE1lSFFXOVA4dHRyZTA2dlRkX1BwVXU2N2U0SWhVYUFkbXg0ZENsTExsUGM3bER3endDV3N0TVpUaXdoMXJuU3k",
+      "contentHash": "8dd22dc87933b23c453becdd",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ - BBC",
+      "shortSummaryTh": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ BBC",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 62,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vbmZFUm9EZDdCckpKN1dqV2R5S0N1TmVTNWpsRENMSkdNWEJ1ZUQxVTk5SE5PaDJqeDNXdHRYMkdSRi1TZV9tNkYxN0NqaERyMnliR2NKY1U3RU3SAWBBVV95cUxNU0xzaTAzYWdrd2Q1ei1tZnpfTXlFaHpMVE1lSFFXOVA4dHRyZTA2dlRkX1BwVXU2N2U0SWhVYUFkbXg0ZENsTExsUGM3bER3endDV3N0TVpUaXdoMXJuU3k",
+      "titleOriginal": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ - BBC",
+      "originalSnippet": "เอไอจะช่วยสะสางคดีค้างศาลอินเดียกว่า 50 ล้านคดีให้ประชาชนได้รับความยุติธรรมเร็วขึ้นได้หรือไม่ BBC"
+    },
+    {
+      "title": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkVMRzNHNUIxZnF6WFF2Mnc0UDBxajk4QW51TFdwZENpWTlXRzJPUmtiSXJWZXdXR1l3S01INHVVUnNQbFlKMlhPRElGNnkxcllhTkw1MV8zNzQ3U056RmNIWkU5UzB2S24wRF8yQXZKV2hNekNGdWNBcEdBV2FTdGZLZGVXZDBMTEVPb0F2MnhITWdjQ25pcUVEbEFldGprRFhtQThwMV9OQ3N5OVQtag?oc=5",
+      "snippet": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ Vietnam.vn",
+      "publishedAt": "2026-12-28T05:40:24.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c49734da0930bab9",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkVMRzNHNUIxZnF6WFF2Mnc0UDBxajk4QW51TFdwZENpWTlXRzJPUmtiSXJWZXdXR1l3S01INHVVUnNQbFlKMlhPRElGNnkxcllhTkw1MV8zNzQ3U056RmNIWkU5UzB2S24wRF8yQXZKV2hNekNGdWNBcEdBV2FTdGZLZGVXZDBMTEVPb0F2MnhITWdjQ25pcUVEbEFldGprRFhtQThwMV9OQ3N5OVQtag",
+      "contentHash": "0c8a063ae095ba7889087473",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ - Vietnam.vn",
+      "shortSummaryTh": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 62,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkVMRzNHNUIxZnF6WFF2Mnc0UDBxajk4QW51TFdwZENpWTlXRzJPUmtiSXJWZXdXR1l3S01INHVVUnNQbFlKMlhPRElGNnkxcllhTkw1MV8zNzQ3U056RmNIWkU5UzB2S24wRF8yQXZKV2hNekNGdWNBcEdBV2FTdGZLZGVXZDBMTEVPb0F2MnhITWdjQ25pcUVEbEFldGprRFhtQThwMV9OQ3N5OVQtag",
+      "titleOriginal": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ - Vietnam.vn",
+      "originalSnippet": "จากปัญญาประดิษฐ์ (AI) เสนอสมมติฐาน ไปจนถึงนักวิทยาศาสตร์ตรวจสอบสมมติฐานเหล่านั้น: การกำหนดรูปแบบการวิจัยใหม่ Vietnam.vn"
+    },
+    {
+      "title": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? - DANAMIC",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3g3TENkcVlhSGEtMkdPUWsyRldHUkdaMS1jV25mWlNNUEFhd2t1bGpBRklnMmt2MU0xNXhqeXYyZHNtelJSSHhMajRNQXdqYlNITzQxc1ZtTTdRMXhKRml0b29uNWtiSFBPbElrZlE5NTVQSnE4VTVmUHhjbWpiUWtoZERabjRrQ1NtdlBqdGxCZU9EWl95M25BWQ?oc=5",
+      "snippet": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? DANAMIC",
+      "publishedAt": "2026-12-27T00:01:10.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "DANAMIC",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "28c4ffd0cc7f4102",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3g3TENkcVlhSGEtMkdPUWsyRldHUkdaMS1jV25mWlNNUEFhd2t1bGpBRklnMmt2MU0xNXhqeXYyZHNtelJSSHhMajRNQXdqYlNITzQxc1ZtTTdRMXhKRml0b29uNWtiSFBPbElrZlE5NTVQSnE4VTVmUHhjbWpiUWtoZERabjRrQ1NtdlBqdGxCZU9EWl95M25BWQ",
+      "contentHash": "c5e2392cdedc86ce90b3921c",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Can an AI Agent Work Out What 'Revenue' Means at Your Office? - DANAMIC",
+      "shortSummaryTh": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? DANAMIC",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 59,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3g3TENkcVlhSGEtMkdPUWsyRldHUkdaMS1jV25mWlNNUEFhd2t1bGpBRklnMmt2MU0xNXhqeXYyZHNtelJSSHhMajRNQXdqYlNITzQxc1ZtTTdRMXhKRml0b29uNWtiSFBPbElrZlE5NTVQSnE4VTVmUHhjbWpiUWtoZERabjRrQ1NtdlBqdGxCZU9EWl95M25BWQ",
+      "titleOriginal": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? - DANAMIC",
+      "originalSnippet": "Can an AI Agent Work Out What 'Revenue' Means at Your Office? DANAMIC"
+    },
+    {
+      "title": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M - PANews",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8?oc=5",
+      "snippet": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M PANews",
+      "publishedAt": "2026-12-28T03:02:00.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "PANews",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "e1a294fad13e9b51",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8",
+      "contentHash": "2a7fc34a6a0aeff2e7f5b5d8",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AI_TECH",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M - PANews",
+      "shortSummaryTh": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M PANews",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 59,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8",
+      "titleOriginal": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M - PANews",
+      "originalSnippet": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M PANews"
+    },
+    {
+      "title": "SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+      "link": "https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/",
+      "snippet": "Clarify is an AI-native CRM that builds itself from your inbox, calendar, and calls. It creates the contacts, opens the deals, moves the stages, preps the meetings, and drafts the follow-ups. Reps review the work instead of typing it in. It also doesn’t charge for seats. You can put your whole company on it, including... Continue Reading",
+      "publishedAt": "2026-12-26T12:00:44.000Z",
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "767401154611f565",
+      "canonicalUrl": "https://saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes",
+      "contentHash": "22d75d35fbee2cc847a5337f",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+      "shortSummaryTh": "Clarify is an AI-native CRM that builds itself from your inbox, calendar, and calls. It creates the contacts, opens the deals, moves the stages, preps the meetings, and drafts the follow-ups. Reps review the work instead of typing it in. It also doesn’t charge for seats. You can put your whole comp…",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 55,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes",
+      "titleOriginal": "SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+      "originalSnippet": "Clarify is an AI-native CRM that builds itself from your inbox, calendar, and calls. It creates the contacts, opens the deals, moves the stages, preps the meetings, and drafts the follow-ups. Reps review the work instead of typing it in. It also doesn’t charge for seats. You can put your whole company on it, including... Continue Reading"
+    },
+    {
+      "title": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLThQcDJSUkVVeVVTVkdKTllLQ1VpTXRHUG5HUy1UX1NndmIteVpMUU1RbWR6cl9CLUNONjF5SHBVclVaTVcwSWlYMnppemlITFhRdGVVVzM1MlV2eWtLYnlJT1hsaXcwUkVjNFphcGJKSHZLT1FyQlhrblktNmE0TldCNXZINnI5YUdzOHdJRVBCR3ZQMjRYUkxYQWREZjZ6X2NsMkVFMDdCUWplUEZ0RTlmY3lIbW9BWWU3Yktrcw?oc=5",
+      "snippet": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง Vietnam.vn",
+      "publishedAt": "2026-12-28T04:29:18.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "33b8224b3d3cb397",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLThQcDJSUkVVeVVTVkdKTllLQ1VpTXRHUG5HUy1UX1NndmIteVpMUU1RbWR6cl9CLUNONjF5SHBVclVaTVcwSWlYMnppemlITFhRdGVVVzM1MlV2eWtLYnlJT1hsaXcwUkVjNFphcGJKSHZLT1FyQlhrblktNmE0TldCNXZINnI5YUdzOHdJRVBCR3ZQMjRYUkxYQWREZjZ6X2NsMkVFMDdCUWplUEZ0RTlmY3lIbW9BWWU3Yktrcw",
+      "contentHash": "5762aabe66d90e1d6c057785",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "DATA_REGULATION",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "33b8224b3d3cb397",
+      "relatedCoverage": [],
+      "titleTh": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง - Vietnam.vn",
+      "shortSummaryTh": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 55,
+      "newsCategory": "DATA_REGULATION",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "กฎเกณฑ์ข้อมูล/AI ที่เข้มขึ้น = จุดขายของ SaleSync (PDPA-compliant, KPI โปร่งใส) และยกกำแพงกันคู่แข่งรายเล็ก"
+      ],
+      "negativeImpacts": [
+        "ต้นทุน compliance เพิ่ม และลูกค้าอาจกังวลการใช้ AI กับข้อมูลส่วนบุคคล"
+      ],
+      "reasoningSummary": [
+        "ข่าวกฎเกณฑ์ข้อมูล/AI: ผลบวก (จุดขาย compliance) หักลบผลลบ (ต้นทุน) → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLThQcDJSUkVVeVVTVkdKTllLQ1VpTXRHUG5HUy1UX1NndmIteVpMUU1RbWR6cl9CLUNONjF5SHBVclVaTVcwSWlYMnppemlITFhRdGVVVzM1MlV2eWtLYnlJT1hsaXcwUkVjNFphcGJKSHZLT1FyQlhrblktNmE0TldCNXZINnI5YUdzOHdJRVBCR3ZQMjRYUkxYQWREZjZ6X2NsMkVFMDdCUWplUEZ0RTlmY3lIbW9BWWU3Yktrcw",
+      "titleOriginal": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง - Vietnam.vn",
+      "originalSnippet": "ธุรกิจในจังหวัดฮุงเยน: ปฏิบัติตามกฎระเบียบด้านการคุ้มครองข้อมูลส่วนบุคคลและความปลอดภัยของข้อมูลอย่างจริงจัง Vietnam.vn"
+    },
+    {
+      "title": "KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints - TaxationPk",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUJxaWNlVnh2dC1ITFJfR2JTSmZiWG11RnhhTFRvckRBek11RGo3T0tFUXlfV3pXenNNa2dNTm45aFJnZkdMZzdlSDF4RDlYbWh0aXVINkk3a0ZDZ1hOTWFZUEtVaEN0QW1wMEZjdzM4RGttVnFjMEQ5d2RibUtjOUN2VTNENFM1QjR3ZkhpT3JRQjlKZmVZR1Bpaw?oc=5",
+      "snippet": "KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints TaxationPk",
+      "publishedAt": "2026-12-26T12:06:46.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "TaxationPk",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "666cd9db3494f26e",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUJxaWNlVnh2dC1ITFJfR2JTSmZiWG11RnhhTFRvckRBek11RGo3T0tFUXlfV3pXenNNa2dNTm45aFJnZkdMZzdlSDF4RDlYbWh0aXVINkk3a0ZDZ1hOTWFZUEtVaEN0QW1wMEZjdzM4RGttVnFjMEQ5d2RibUtjOUN2VTNENFM1QjR3ZkhpT3JRQjlKZmVZR1Bpaw",
+      "contentHash": "e67860aebfe373e5c202d20e",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints - TaxationPk",
+      "shortSummaryTh": "KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints TaxationPk",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 55,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUJxaWNlVnh2dC1ITFJfR2JTSmZiWG11RnhhTFRvckRBek11RGo3T0tFUXlfV3pXenNNa2dNTm45aFJnZkdMZzdlSDF4RDlYbWh0aXVINkk3a0ZDZ1hOTWFZUEtVaEN0QW1wMEZjdzM4RGttVnFjMEQ5d2RibUtjOUN2VTNENFM1QjR3ZkhpT3JRQjlKZmVZR1Bpaw",
+      "titleOriginal": "KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints - TaxationPk",
+      "originalSnippet": "KTBA Urges FBR to Integrate CRM System With IRIS for Tax Complaints TaxationPk"
+    },
+    {
+      "title": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต - posttoday",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WN21rdnRkUF9FN0lGdTFnX1B0SE92aFh5a0prUUg2UWE0RGQtSkRldnR6aFAzZlVGTU5RejdjUVVfdVB4eEJON2o3SG43cEpPaVpBcQ?oc=5",
+      "snippet": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต posttoday",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "posttoday",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "042da7039c92db48",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WN21rdnRkUF9FN0lGdTFnX1B0SE92aFh5a0prUUg2UWE0RGQtSkRldnR6aFAzZlVGTU5RejdjUVVfdVB4eEJON2o3SG43cEpPaVpBcQ",
+      "contentHash": "e7d38b1f419ad3bc36996bec",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต - posttoday",
+      "shortSummaryTh": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต posttoday",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WN21rdnRkUF9FN0lGdTFnX1B0SE92aFh5a0prUUg2UWE0RGQtSkRldnR6aFAzZlVGTU5RejdjUVVfdVB4eEJON2o3SG43cEpPaVpBcQ",
+      "titleOriginal": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต - posttoday",
+      "originalSnippet": "เปิด 5 เมกะเทรนด์ เปลี่ยนเกม SME ไทย AI-สุขภาพ-โลกร้อนกำหนดอนาคต posttoday"
+    },
+    {
+      "title": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3pQOFZQM09QRGtYdlFEaUIzNlFZVkVoOXNMd0JJX0lxY3pBUkVETGdpdTlnVTNXN1ZNMVVTamdMZ0ZpZUt1Y3VRNGtVN2lCeUtIQ09OTkF0MzhRUGpCYzZJM2VQRFF0dVBJeHRsM2JqQVU2MzRBcUlramxQVndEWVd0c0FGdTg?oc=5",
+      "snippet": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล Vietnam.vn",
+      "publishedAt": "2026-12-28T01:16:57.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "374277fe0ade7c72",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3pQOFZQM09QRGtYdlFEaUIzNlFZVkVoOXNMd0JJX0lxY3pBUkVETGdpdTlnVTNXN1ZNMVVTamdMZ0ZpZUt1Y3VRNGtVN2lCeUtIQ09OTkF0MzhRUGpCYzZJM2VQRFF0dVBJeHRsM2JqQVU2MzRBcUlramxQVndEWVd0c0FGdTg",
+      "contentHash": "f58565c85e3d44e3a0070144",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "THAI_DIGITAL",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล - Vietnam.vn",
+      "shortSummaryTh": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 52,
+      "newsCategory": "THAI_DIGITAL",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3pQOFZQM09QRGtYdlFEaUIzNlFZVkVoOXNMd0JJX0lxY3pBUkVETGdpdTlnVTNXN1ZNMVVTamdMZ0ZpZUt1Y3VRNGtVN2lCeUtIQ09OTkF0MzhRUGpCYzZJM2VQRFF0dVBJeHRsM2JqQVU2MzRBcUlramxQVndEWVd0c0FGdTg",
+      "titleOriginal": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล - Vietnam.vn",
+      "originalSnippet": "สนับสนุนผู้คนในการเริ่มต้นธุรกิจและสร้างรายได้ผ่านเศรษฐกิจดิจิทัล Vietnam.vn"
+    },
+    {
+      "title": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ - Positioningmag",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sYTE4cEs1NnJhbFFycVhvcU5zRDBZU1laWG0teGJvY25TNC1ZT19aMVZDTTFVTEJHVHczUEJGUDBqMWl2SFBrV3VNdjFYRkZqQ2M0?oc=5",
+      "snippet": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ Positioningmag",
+      "publishedAt": "2026-12-28T06:27:21.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Positioningmag",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6f132fc10aa77543",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sYTE4cEs1NnJhbFFycVhvcU5zRDBZU1laWG0teGJvY25TNC1ZT19aMVZDTTFVTEJHVHczUEJGUDBqMWl2SFBrV3VNdjFYRkZqQ2M0",
+      "contentHash": "486d00fcd534c5efb6a743d7",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ - Positioningmag",
+      "shortSummaryTh": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ Positioningmag",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sYTE4cEs1NnJhbFFycVhvcU5zRDBZU1laWG0teGJvY25TNC1ZT19aMVZDTTFVTEJHVHczUEJGUDBqMWl2SFBrV3VNdjFYRkZqQ2M0",
+      "titleOriginal": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ - Positioningmag",
+      "originalSnippet": "กระหน่ำรับวันหยุด! 'Cloudflare' เผย นับตั้งแต่ 1 ธ.ค. มียอดเรียกทีมรับมือภัยไซเบอร์พุ่ง 3,000% หลังแฮกเกอร์ใช้ AI Agent โจมตีอัตโนมัติ เจาะระบบรัฐบาล-องค์กรธุรกิจ Positioningmag"
+    },
+    {
+      "title": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ - Thunhoon",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XSlV6TFZHSVdGSDhUS1ltLXVzQ2d3VFBvUy1JQXNJMWNrU1l1ZXlaY041UFdJU2lrVGlMR1hnTjE4TzJsMHJRVWMyQUV3RDNMbGJHclBPTlc3dm1XM0U0?oc=5",
+      "snippet": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ Thunhoon",
+      "publishedAt": "2026-12-27T19:05:21.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Thunhoon",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "5910c35f5e5bbee8",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XSlV6TFZHSVdGSDhUS1ltLXVzQ2d3VFBvUy1JQXNJMWNrU1l1ZXlaY041UFdJU2lrVGlMR1hnTjE4TzJsMHJRVWMyQUV3RDNMbGJHclBPTlc3dm1XM0U0",
+      "contentHash": "ac451bff1ac8ae1856ce9d53",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ - Thunhoon",
+      "shortSummaryTh": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ Thunhoon",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XSlV6TFZHSVdGSDhUS1ltLXVzQ2d3VFBvUy1JQXNJMWNrU1l1ZXlaY041UFdJU2lrVGlMR1hnTjE4TzJsMHJRVWMyQUV3RDNMbGJHclBPTlc3dm1XM0U0",
+      "titleOriginal": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ - Thunhoon",
+      "originalSnippet": "Company Snapshot : APP ปั้นซอฟต์แวร์อัพมาร์จิ้น แผนปี 70 รุกตลาดวิชั่นเอไอ Thunhoon"
+    },
+    {
+      "title": "AutoGPT Adds Outlook, Xero and More to Power Business Automation - Kingy AI",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzRnppUWxrSkNOaGJVUEtBcVRCSjJoV01kMUhrX21HSEtSLWhyeDMxampTT0pQTzFxc0NkMlpOMkFsZ0RiYzdNOUNrX0E1Vk5HVGJxWUZ1ZHZITV95MzBVNVNUejBjZDlVOTM3V0pLWks?oc=5",
+      "snippet": "AutoGPT Adds Outlook, Xero and More to Power Business Automation Kingy AI",
+      "publishedAt": "2026-12-28T05:59:40.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Kingy AI",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "e9965d8435560dc3",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzRnppUWxrSkNOaGJVUEtBcVRCSjJoV01kMUhrX21HSEtSLWhyeDMxampTT0pQTzFxc0NkMlpOMkFsZ0RiYzdNOUNrX0E1Vk5HVGJxWUZ1ZHZITV95MzBVNVNUejBjZDlVOTM3V0pLWks",
+      "contentHash": "c3cef414e72f3c9455eae97e",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] AutoGPT Adds Outlook, Xero and More to Power Business Automation - Kingy AI",
+      "shortSummaryTh": "AutoGPT Adds Outlook, Xero and More to Power Business Automation Kingy AI",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzRnppUWxrSkNOaGJVUEtBcVRCSjJoV01kMUhrX21HSEtSLWhyeDMxampTT0pQTzFxc0NkMlpOMkFsZ0RiYzdNOUNrX0E1Vk5HVGJxWUZ1ZHZITV95MzBVNVNUejBjZDlVOTM3V0pLWks",
+      "titleOriginal": "AutoGPT Adds Outlook, Xero and More to Power Business Automation - Kingy AI",
+      "originalSnippet": "AutoGPT Adds Outlook, Xero and More to Power Business Automation Kingy AI"
+    },
+    {
+      "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Knoxville News Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPak9ZMzlKNGRkdHNiNmN0RlFuUzNOemFIcC1xTGFUUmhheFJTNldnVlJQb0xKVDM3YXRFNWlsQ1VuZ0EyWXJSN0tPaWVUZzJFdS1qd2JJVVFFYUJBbDFsdTZ5S0NtTzFTQ1lBZGNxUjRXUTMweVdzcWFKVkFpRkcwTTZCQWlWaWh0ZlMzdVBTRnNkZmI2S2c5dEdvajQtcXZxbmw5S3d0NjEyOTZSdlJrVVJR?oc=5",
+      "snippet": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales Knoxville News Sentinel",
+      "publishedAt": "2026-12-28T05:21:02.000Z",
+      "sourceId": "google-news:en-GB",
+      "sourceName": "Knoxville News Sentinel",
+      "sourceTier": 2,
+      "sourceCountry": "GB",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "7718acb91ea7d270",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPak9ZMzlKNGRkdHNiNmN0RlFuUzNOemFIcC1xTGFUUmhheFJTNldnVlJQb0xKVDM3YXRFNWlsQ1VuZ0EyWXJSN0tPaWVUZzJFdS1qd2JJVVFFYUJBbDFsdTZ5S0NtTzFTQ1lBZGNxUjRXUTMweVdzcWFKVkFpRkcwTTZCQWlWaWh0ZlMzdVBTRnNkZmI2S2c5dEdvajQtcXZxbmw5S3d0NjEyOTZSdlJrVVJR",
+      "contentHash": "f353b3e7d78450103a9fecbf",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "SAAS_CLOUD",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "265257787ca8822e",
+      "relatedCoverage": [
+        {
+          "sourceName": "Tallahassee Democrat",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVNZZE1PakhRRXlnRGQxbldPV2NZNXJ6RnBNVjlvbmFKbFlMekpjYVk1ZjhFQW42NzR3NzBra0FkSi10YzJ6akFXNTVZT0ZHLU9YQzl0TFNqbWhPWkRFLUZfdTd5bDMwaGFZZDIxb2s3N1VSbmZyVktIZS02RURRODM5TW1rZkJaVDFNZ09qODZXR1ZPNXlseHE4SlBhUVcxclNuQVUyMlo1TlFMMGt6eWliMTVrdw",
+          "tier": 2
+        },
+        {
+          "sourceName": "Detroit Free Press",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR3JtMmFwdUFWbUUxSXI4TVlTd3NJUUhNMW5DS2l3UUtPZml3YWw5WnVucmNrU3p5M0hBMERQZXE3Wlk1UUYtUVZpa2xreE5raVd0RnhpMGYxUVdYTGh3OVpaODBzLXF6UmI5U195LXcxYUhJbWZGMU84bExYNEZ4TXRaT2s5NHIyNHZRMUdKdFJ6dVcyVllJY3UydXl2MEV6YWRuaW5zZUd4RzhjMEE",
+          "tier": 2
+        },
+        {
+          "sourceName": "The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREI0NmtCSVhYQ3ltSTNNWkJzd2cxcV8zaU13Q2JaNnFYUzAxTDRNanF2VGJXdEJmLXA2bFVNVjNVVHJIMExxWXEyT2FCcHFHTnFFQzlCWFpnT0E3ZkNjYlBoLVhCS0RIdXZSWlRYMENjYTB0MWV2VEp0UzBwR1AwSEJFTXVheGRKMXJhRVMyOHJJUklBRWppeTVrRm96ak9KYTZwUkZjYzZtRW5Odmk4VGZDM2U3dw",
+          "tier": 2
+        },
+        {
+          "sourceName": "Akron Beacon Journal",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR09kT1Jhd3ZKemwybzdhWU9ua3hweUVPTkxrZ3drUl9neFJ0clZ1RVIwazFyeml0RFpMRnhDVm5kc3VZeVNlbHk3ZFFoM2JmY1V1VGduUGM1OUZDOFdtb05GZlVjcE9KaE9YMVhRaWM4TjlJZFY0eDNNOF85R1RhTUVxejB2VDhxNE83dnJoMDBmX2hTV3ZkTHB6WDVBTm1wcHhUbHF4bklKWFhLbEc2VG1IXzkteUxG",
+          "tier": 2
+        }
+      ],
+      "titleTh": "[EN] Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Knoxville News Sentinel",
+      "shortSummaryTh": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales Knoxville News Sentinel",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 46,
+      "newsCategory": "SAAS_CLOUD",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "GB"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPak9ZMzlKNGRkdHNiNmN0RlFuUzNOemFIcC1xTGFUUmhheFJTNldnVlJQb0xKVDM3YXRFNWlsQ1VuZ0EyWXJSN0tPaWVUZzJFdS1qd2JJVVFFYUJBbDFsdTZ5S0NtTzFTQ1lBZGNxUjRXUTMweVdzcWFKVkFpRkcwTTZCQWlWaWh0ZlMzdVBTRnNkZmI2S2c5dEdvajQtcXZxbmw5S3d0NjEyOTZSdlJrVVJR",
+      "titleOriginal": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Knoxville News Sentinel",
+      "originalSnippet": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales Knoxville News Sentinel"
+    },
+    {
+      "title": "Build CRM & ERP Software Without Coding Using Free AI (OpenCode)",
+      "link": "https://www.youtube.com/watch?v=HUW3y_Hu5lY",
+      "snippet": "Want to build your own CRM or ERP software without writing a single line of code? In this tutorial, I'll show you how to use ... (ช่อง: Start Coding Class) · ยอดวิว 808 ครั้ง",
+      "publishedAt": "2026-12-23T16:30:26.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Start Coding Class",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "5a394493f6008ae6",
+      "canonicalUrl": "https://youtube.com/watch?v=HUW3y_Hu5lY",
+      "contentHash": "3144e701564d48ff4aedf8d6",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Build CRM & ERP Software Without Coding Using Free AI (OpenCode)",
+      "shortSummaryTh": "Want to build your own CRM or ERP software without writing a single line of code? In this tutorial, I'll show you how to use ... (ช่อง: Start Coding Class) · ยอดวิว 808 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=HUW3y_Hu5lY",
+      "titleOriginal": "Build CRM & ERP Software Without Coding Using Free AI (OpenCode)",
+      "originalSnippet": "Want to build your own CRM or ERP software without writing a single line of code? In this tutorial, I'll show you how to use ... (ช่อง: Start Coding Class) · ยอดวิว 808 ครั้ง"
+    },
+    {
+      "title": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "link": "https://www.youtube.com/watch?v=05WCYan4vGs",
+      "snippet": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 36 ครั้ง",
+      "publishedAt": "2026-12-08T10:37:23.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Business Plus Software Channel",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "1ebffa0c1c4f3104",
+      "canonicalUrl": "https://youtube.com/watch?v=05WCYan4vGs",
+      "contentHash": "203b52d47d10261440c9b22b",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "shortSummaryTh": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 36 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=05WCYan4vGs",
+      "titleOriginal": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพิ่มลูกค้าซื้อซ้ำด้วย Bplus Loyalty CRM",
+      "originalSnippet": "ทำไมร้านค้าต้องมีระบบ Loyalty? เพราะการแข่งขันด้วยราคาอย่างเดียวอาจไม่เพียงพอ สิ่งสำคัญคือการทำให้ “ลูกค้ากลับมาซื้อซ้ำ” ... (ช่อง: Business Plus Software Channel) · ยอดวิว 36 ครั้ง"
+    },
+    {
+      "title": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "link": "https://www.youtube.com/watch?v=TeKiPmVFyA4",
+      "snippet": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง",
+      "publishedAt": "2026-12-02T10:59:12.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · SLD Consulting",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "3a824602f9773384",
+      "canonicalUrl": "https://youtube.com/watch?v=TeKiPmVFyA4",
+      "contentHash": "81fc2af6a31e3b1b74bcd0c9",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "CRM_SALESTECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "shortSummaryTh": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 46,
+      "newsCategory": "CRM_SALESTECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "CRM_CORE",
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=TeKiPmVFyA4",
+      "titleOriginal": "EP.08 For Managers: ถาม AI เช็กผลงานทีม สถานะดีล CRM ได้ทันที ไม่ต้องรอประชุมวันจันทร์ | ConnecteD",
+      "originalSnippet": "EP.08 For Managers บริหารทีมขายง่ายขึ้น ไม่ต้องรอประชุมสรุปยอดทุกเช้าวันจันทร์อีกต่อไป! ผู้จัดการทีมถาม ConnecteD ผู้ช่วยขาย AI ... (ช่อง: SLD Consulting) · ยอดวิว 2 ครั้ง"
+    },
+    {
+      "title": "ขายดีขนาดนี้ ทำไมยังขาดทุน? รู้จัก AI Agent ผู้ช่วยธุรกิจยุคใหม่",
+      "link": "https://www.youtube.com/watch?v=BcT9vDWKAlM",
+      "snippet": "ยอดขายเพิ่มขึ้น แต่ทำไมกำไรไม่เพิ่มตาม? เมื่อค่าใช้จ่ายสูงขึ้นและภาระงานมากขึ้น การทำธุรกิจแบบเดิมอาจไม่เพียงพออีกต่อไป รู้จักแนวคิด 1 ... (ช่อง: PANDA EDU INNOVATION) · ยอดวิว 29 ครั้ง",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · PANDA EDU INNOVATION",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "0a7b8a4fbeb935f5",
+      "canonicalUrl": "https://youtube.com/watch?v=BcT9vDWKAlM",
+      "contentHash": "8a1251a87cac329ec24eb54b",
+      "collectedAt": "2026-12-28T07:38:48.002Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "AI_TECH"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ขายดีขนาดนี้ ทำไมยังขาดทุน? รู้จัก AI Agent ผู้ช่วยธุรกิจยุคใหม่",
+      "shortSummaryTh": "ยอดขายเพิ่มขึ้น แต่ทำไมกำไรไม่เพิ่มตาม? เมื่อค่าใช้จ่ายสูงขึ้นและภาระงานมากขึ้น การทำธุรกิจแบบเดิมอาจไม่เพียงพออีกต่อไป รู้จักแนวคิด 1 ... (ช่อง: PANDA EDU INNOVATION) · ยอดวิว 29 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 40,
+      "newsCategory": "AI_TECH",
+      "affectedChannels": [
+        "SAAS"
+      ],
+      "affectedProducts": [
+        "AI_ENGINE"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Founder & Strategy",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=BcT9vDWKAlM",
+      "titleOriginal": "ขายดีขนาดนี้ ทำไมยังขาดทุน? รู้จัก AI Agent ผู้ช่วยธุรกิจยุคใหม่",
+      "originalSnippet": "ยอดขายเพิ่มขึ้น แต่ทำไมกำไรไม่เพิ่มตาม? เมื่อค่าใช้จ่ายสูงขึ้นและภาระงานมากขึ้น การทำธุรกิจแบบเดิมอาจไม่เพียงพออีกต่อไป รู้จักแนวคิด 1 ... (ช่อง: PANDA EDU INNOVATION) · ยอดวิว 29 ครั้ง"
+    }
+  ],
+  "sourceHealth": [
+    {
+      "sourceId": "blognone",
+      "sourceName": "Blognone",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1272
+    },
+    {
+      "sourceId": "techsauce",
+      "sourceName": "Techsauce",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1713
+    },
+    {
+      "sourceId": "prachachat",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3203
+    },
+    {
+      "sourceId": "bangkokpost-tech",
+      "sourceName": "Bangkok Post — Tech",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "sourceId": "bangkokpost-business",
+      "sourceName": "Bangkok Post — Business",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 6675
+    },
+    {
+      "sourceId": "nikkei-asia",
+      "sourceName": "Nikkei Asia",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1259
+    },
+    {
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1243
+    },
+    {
+      "sourceId": "theverge",
+      "sourceName": "The Verge",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1275
+    },
+    {
+      "sourceId": "venturebeat",
+      "sourceName": "VentureBeat",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "sourceId": "zdnet",
+      "sourceName": "ZDNet",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1265
+    },
+    {
+      "sourceId": "arstechnica",
+      "sourceName": "Ars Technica",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1237
+    },
+    {
+      "sourceId": "saastr",
+      "sourceName": "SaaStr",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1245
+    },
+    {
+      "sourceId": "technologyreview",
+      "sourceName": "MIT Technology Review",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1249
+    },
+    {
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Google News (th-TH)",
+      "ok": true,
+      "itemCount": 128,
+      "durationMs": 21608
+    },
+    {
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Google News (en-TH)",
+      "ok": true,
+      "itemCount": 160,
+      "durationMs": 19298
+    },
+    {
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Google News (en-SG)",
+      "ok": true,
+      "itemCount": 158,
+      "durationMs": 19141
+    },
+    {
+      "sourceId": "google-news:en-US",
+      "sourceName": "Google News (en-US)",
+      "ok": true,
+      "itemCount": 160,
+      "durationMs": 20519
+    },
+    {
+      "sourceId": "google-news:en-GB",
+      "sourceName": "Google News (en-GB)",
+      "ok": true,
+      "itemCount": 161,
+      "durationMs": 19206
+    },
+    {
+      "sourceId": "pantip",
+      "sourceName": "Pantip (ห้องเทคโนโลยี/ธุรกิจ)",
+      "ok": true,
+      "itemCount": 60,
+      "durationMs": 12451
+    },
+    {
+      "sourceId": "facebook-owned",
+      "sourceName": "Facebook (เพจที่บริษัทดูแล)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า FACEBOOK_PAGE_TOKEN — robots.txt ของ Facebook ห้าม crawl จึงต้องใช้ Graph API เท่านั้น (เข้าถึงได้เฉพาะเพจที่บริษัทดูแล)",
+      "configured": false
+    },
+    {
+      "sourceId": "tiktok",
+      "sourceName": "TikTok (แฮชแท็กที่ติดตาม)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า TIKTOK_ACCESS_TOKEN — เนื้อหา TikTok ถูก render ด้วย JS และ ToS จำกัดการ scrape จึงต้องใช้ Display API เท่านั้น",
+      "configured": false
+    },
+    {
+      "sourceId": "youtube",
+      "sourceName": "YouTube (คำค้นที่ติดตาม)",
+      "ok": true,
+      "itemCount": 34,
+      "durationMs": 6094,
+      "configured": true
+    }
+  ],
+  "errors": [
+    "[feed:bangkokpost-tech] HTTP 404 Not Found",
+    "[feed:venturebeat] HTTP 429 Too Many Requests",
+    "[pantip:ปัญญาประดิษฐ์] HTTP 404 Not Found",
+    "[pantip:สตาร์ทอัพ] HTTP 404 Not Found",
+    "[pantip:ธุรกิจ] HTTP 404 Not Found",
+    "[pantip:ไอที] HTTP 404 Not Found",
+    "[pantip:โปรแกรมเมอร์] HTTP 404 Not Found",
+    "[pantip:การขายออนไลน์] HTTP 404 Not Found",
+    "[ai:classify:ba6b607030260e45] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk48KkgY9tgq6Pvuadq\"}",
+    "[ai:classify:3413eb2f342d1425] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk49mKWhnvnfowxbDXE\"}",
+    "[ai:classify:02e1fc0885289039] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4CCfTk1svi1xtEegv\"}",
+    "[ai:classify:b3338e45c0c3036d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4DiSscqyJ1xi7Gq3E\"}",
+    "[ai:classify:77cb772212370622] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4FLvZf6Wm2QYmTNVy\"}",
+    "[ai:classify:28e25eecb9f593ce] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4GkkhzXnwDCy2zqc8\"}",
+    "[ai:classify:c0d002998b3accdd] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4JCa72cuWF3zQwsC6\"}",
+    "[ai:classify:c91c3fc44763f3b1] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4Kgd8anYwJBmHeDvT\"}",
+    "[ai:classify:729c7f29ffd29400] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4M7SaUj5h9PaqP329\"}",
+    "[ai:classify:97733ec486ab15f8] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4NdDzZViyhBaoTzu3\"}",
+    "[ai:classify:254e66c1b3b81add] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4Q6XmeUAP9HarSBFj\"}",
+    "[ai:classify:95bf8d9495bb246f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4Rb5Crbe1ajbzSsEV\"}",
+    "[ai:classify:5366fa34026385a3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4TCKA96BwZsuDNk7a\"}",
+    "[ai:classify:842f8925fff718ec] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4UedNVK7c3X454LLZ\"}",
+    "[ai:classify:d6d9ab5361f5e8f4] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4W9fcDFujbTdXmtEp\"}",
+    "[ai:classify:8197c78de9722c05] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4XaVDDn4BhcF53EQ7\"}",
+    "[ai:classify:96cd7b0232ed8b19] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4Z4HQSt45wRfhsNkr\"}",
+    "[ai:classify:70d6040def5ce721] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4aWr2jEzMNpx4Kg3w\"}",
+    "[ai:classify:0861531999730aeb] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4bz9e4hfta2PcGhji\"}",
+    "[ai:classify:c49734da0930bab9] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4dGYU5LjVuTcsQVdV\"}",
+    "[ai:classify:28c4ffd0cc7f4102] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4ekLwA4vqQwgtsTFF\"}",
+    "[ai:classify:e1a294fad13e9b51] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4g9vbpT4xatnSyqcW\"}",
+    "[ai:classify:767401154611f565] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4hghcWw2kQrbfoRQd\"}",
+    "[ai:classify:33b8224b3d3cb397] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4j6382NwF6LQPZkuy\"}",
+    "[ai:classify:c1397e52da164a1f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4kbZqvorWjkb5UhF7\"}",
+    "[ai:classify:666cd9db3494f26e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4n29USRGDLLhr7Scp\"}",
+    "[ai:classify:042da7039c92db48] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4pSzimc2oD3yph6SE\"}",
+    "[ai:classify:374277fe0ade7c72] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4qxnHSdEGNapQAEVK\"}",
+    "[ai:classify:6f132fc10aa77543] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4sVJvyH8khA7UKFSc\"}",
+    "[ai:classify:5910c35f5e5bbee8] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4tz6Vkkipx9BZ1p2u\"}",
+    "[ai:classify:e9965d8435560dc3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4vV8usDBks7R6Hah6\"}",
+    "[ai:classify:2823387176900226] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4wxgtbgxaGT6xX5xT\"}",
+    "[ai:classify:7718acb91ea7d270] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4yQkLcfJ3HTcDPZGX\"}",
+    "[ai:classify:5a394493f6008ae6] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk4zyWioXDEnCYM66hu\"}",
+    "[ai:classify:1ebffa0c1c4f3104] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk52TK4jHfooc8AdK5M\"}",
+    "[ai:classify:3a824602f9773384] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk53wMpnKRpWR21fefi\"}",
+    "[ai:classify:a36811469f25b1dc] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk55Mw6UwcZs4tPwznB\"}",
+    "[ai:classify:3b76f00d56096101] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk56riuizKTWyrX3LoK\"}",
+    "[ai:classify:9ed26cef0ea920a0] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk58JHg8KCtyRjENc7G\"}",
+    "[ai:classify:f1936e1a91640589] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk59nqYdFMnoD5YYmo5\"}",
+    "[ai:classify:4614a83e74326412] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5B9wEnHhHERzdiDFd\"}",
+    "[ai:classify:c440ed084ea394cf] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5CeyaHEfn57t3DJS6\"}",
+    "[ai:classify:cbb8a700f16eed0d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5E7Harj8pKzd6nvYE\"}",
+    "[ai:classify:7ea8a187b8799e25] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5FYrc9keAeHFCBtBV\"}",
+    "[ai:classify:0a7b8a4fbeb935f5] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5H39nAF3UC6zbSeJR\"}",
+    "[ai:classify:e9eea338fa5dbd50] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5JTiy4UgLMSi8E4VX\"}",
+    "[ai:classify:cdef8855868a43fc] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5KsJqmxB6ByDPSbEh\"}",
+    "[ai:classify:52460587627010c3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5MKNe7iHXrR3qhGqD\"}",
+    "[ai:classify:4a236daf34435d2d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5NjwtuvCcxnJmsUXx\"}",
+    "[ai:classify:ef1353b8a566275f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5QEVozuQ7XRuYAfbk\"}",
+    "[ai:classify:46b7a3028102e8c1] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5Rfp4S51x55D5jZnb\"}",
+    "[ai:daily] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTk5T8s9uaHhgaNRHvG6\"}"
+  ],
+  "ai": {
+    "enabled": true,
+    "model": "claude-haiku-4-5-20251001",
+    "itemsAnalyzedByAi": 0,
+    "itemsAnalyzedByFallback": 51,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  }
+}
